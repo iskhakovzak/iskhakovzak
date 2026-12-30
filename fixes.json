@@ -41,5 +41,20 @@
   "l0ng-ai/openidea#15282": "Full decoding of Go, Python and Ruby string escapes in the debugger.",
   "jeessy2/ddns-go#1804": "Webhook reporting of successful DNS updates for the name.com provider.",
   "eternnoir/pyTelegramBotAPI#2691": "Serialization of button objects passed straight to the reply keyboard constructor.",
-  "gildas-lormeau/SingleFile#2115": "Exact file names for uploads to Google Drive, Dropbox, S3 and MCP servers."
+  "gildas-lormeau/SingleFile#2115": "Exact file names for uploads to Google Drive, Dropbox, S3 and MCP servers.",
+  "agalwood/Motrix#2692": "Import of cURL commands with grouped options such as `-fsSL` and `-LO`.",
+  "jestjs/jest#16955": "Aligned output of tables, objects and stacks inside `console.group()`.",
+  "schollz/croc#1593": "Correct receive commands and links for transfers through a custom IPv6 relay.",
+  "derailed/k9s#4530": "Saved views that survive any Kubernetes context name, AWS ARNs included.",
+  "nicolargo/glances#4059": "Server list columns for Windows drives and Linux interface aliases.",
+  "PHPMailer/PHPMailer#3462": "SMTPUTF8 negotiated for each message on a reused SMTP connection.",
+  "PHPMailer/PHPMailer#3463": "Case-insensitive selection of the headers signed with DKIM.",
+  "PHPMailer/PHPMailer#3464": "Safe encoding of calendar invitations with long lines.",
+  "PHP-CS-Fixer/PHP-CS-Fixer#10228": "Operator line breaks that never change the meaning of the code.",
+  "violentmonkey/violentmonkey#2812": "Internationalized domain names in userscript match rules.",
+  "larastan/larastan#2725": "More precise static analysis of collection calls on Eloquent results.",
+  "larastan/larastan#2726": "Static analysis that understands conditional and bulk column changes in Laravel migrations.",
+  "symfony/symfony#71035": "Complete ASCII transliteration of Serbian, Thai and Urdu letters for slugs.",
+  "symfony/symfony#71038": "Lossless export of exception chains in VarExporter, used by the file caches.",
+  "pcottle/learnGitBranching#1570": "`git checkout -` that follows real Git after a rebase or a deleted branch."
 }
