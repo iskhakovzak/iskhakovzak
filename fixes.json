@@ -1,0 +1,16 @@
+{
+  "harry0703/MoneyPrinterTurbo#2088": "Captions broke after “Dr.” and “U.S.”, and in Chinese and Japanese inside numbers such as 3.14.",
+  "thedotmack/claude-mem#8521": "Windows paths and tabs hid that an agent wrote a prompt, so it was exported as the owner’s words.",
+  "zhayujie/CowAgent#4786": "Japanese and UTF-16 text files came back as gibberish, with a success status.",
+  "react-hook-form/react-hook-form#14304": "An option passed as `undefined` replaced its default, so an error stayed on screen while the user corrected the field.",
+  "linshenkx/prompt-optimizer#428": "Editing a multi-line value in the table removed its line breaks and saved it as one line.",
+  "vuetifyjs/vuetify#23590": "The one-time-code field never reported that it was complete with some mobile keyboards.",
+  "pcottle/learnGitBranching#1568": "Amending a merge commit turned it into an ordinary one, so the merged branch dropped out of the history.",
+  "symfony/symfony#71018": "The URL check refused Thai, Hindi and other scripts with combining marks in the query and the fragment.",
+  "MagicMirrorOrg/MagicMirror#4462": "The weather showed a north wind when the direction was unknown.",
+  "gildas-lormeau/SingleFile#2114": "One invalid pattern in the settings stopped every page from being saved.",
+  "caronc/apprise#2109": "HTML messages without a `<body>` tag lost their text or were not sent at all.",
+  "electerm/electerm#5180": "An XMODEM upload over a noisy line could leave a damaged file while both sides reported success.",
+  "kellyjonbrazil/jc#1122": "Crontab variables that start with a digit were read as schedules.",
+  "dolanmiu/docx#4130": "In LaTeX formulas, `\\dots` between operators was written on the baseline instead of centered."
+}
