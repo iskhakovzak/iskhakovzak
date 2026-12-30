@@ -9,7 +9,7 @@
 
 ### I design AI systems and build the whole product around them.
 
-Agents, data, backend, interface, servers: I take a product from the first schema to production. I have worked with AI for the last 5 years and took part in the ChatGPT beta test.
+Agents, data, backend, interface, servers: I take a product from the first schema to production. I have worked with AI for the last 5 years and have been a ChatGPT beta tester since 2022.
 
 ## Products
 
@@ -58,7 +58,7 @@ A CRM for companies that sell, ship and manufacture. The request, the invoice, t
 
 ## Open source
 
-So far <!-- count -->58<!-- /count --> of my pull requests are accepted in <!-- projects -->47<!-- /projects --> projects, <!-- ai -->11<!-- /ai --> of them in AI. TypeScript, JavaScript, Python, PHP, Go, Ruby, C and C++.
+So far <!-- count -->64<!-- /count --> of my pull requests are accepted in <!-- projects -->51<!-- /projects --> projects, <!-- ai -->11<!-- /ai --> of them in AI. TypeScript, JavaScript, Python, PHP, Go, Ruby, C and C++.
 
 <div>
 <picture>
@@ -80,10 +80,12 @@ So far <!-- count -->58<!-- /count --> of my pull requests are accepted in <!-- 
 - **react-hook-form** ★ 44k<br>Option resolution in the core of `useForm`, so wrappers can forward optional props and keep the defaults. [#14304](https://github.com/react-hook-form/react-hook-form/pull/14304)
 - **prompt-optimizer** ★ 44k<br>Lossless editing of multi-line prompt variables. [#428](https://github.com/linshenkx/prompt-optimizer/pull/428)
 
-<details><summary>39 more projects</summary>
+<details><summary>43 more projects</summary>
 
+- **black** ★ 42k<br>Grammar support for Python 3.15 unpacking in generators and dict comprehensions (PEP 798). [#6049](https://github.com/psf/black/pull/6049)
 - **croc** ★ 41k<br>Correct receive commands and links for transfers through a custom IPv6 relay. [#1593](https://github.com/schollz/croc/pull/1593)
 - **vuetify** ★ 41k<br>Text composition in `VOtpInput`, so one-time codes submit from mobile keyboards. [#23590](https://github.com/vuetifyjs/vuetify/pull/23590)
+- **seaweedfs** ★ 36k<br>Safe `fs.mv` and `fs.mkdir` for paths with a trailing slash, so no file is lost in a move. [#15053](https://github.com/seaweedfs/seaweedfs/pull/15053)
 - **kitty** ★ 36k<br>Ignore patterns that match exactly as Git does, with literal hyphens and POSIX classes. [#11286](https://github.com/kovidgoyal/kitty/pull/11286)
 - **OCRmyPDF** ★ 35k<br>Isolated plugin options for every OCR run, so changed settings always take effect. [#1881](https://github.com/ocrmypdf/OCRmyPDF/pull/1881)
 - **k9s** ★ 35k<br>Saved views that survive any Kubernetes context name, AWS ARNs included. [#4530](https://github.com/derailed/k9s/pull/4530)
@@ -91,7 +93,7 @@ So far <!-- count -->58<!-- /count --> of my pull requests are accepted in <!-- 
 - **learnGitBranching** ★ 34k<br>`git checkout -` that follows real Git after a rebase or a deleted branch. [#1570](https://github.com/pcottle/learnGitBranching/pull/1570)<br>Amending merge commits in the Git engine with every parent kept, as real Git does. [#1568](https://github.com/pcottle/learnGitBranching/pull/1568)
 - **glances** ★ 34k<br>Server list columns for Windows drives and Linux interface aliases. [#4059](https://github.com/nicolargo/glances/pull/4059)
 - **oh-my-codex** ★ 34k<br>Exact Git status parsing behind the automatic checkpoints of agent teams. [#5080](https://github.com/Yeachan-Heo/oh-my-codex/pull/5080)
-- **symfony** ★ 31k<br>Lossless export of exception chains in VarExporter, used by the file caches. [#71038](https://github.com/symfony/symfony/pull/71038)<br>Complete ASCII transliteration of Serbian, Thai and Urdu letters for slugs. [#71035](https://github.com/symfony/symfony/pull/71035)<br>Case-insensitive `startsWith()` and `endsWith()` that compare by code points, not bytes. [#71033](https://github.com/symfony/symfony/pull/71033)<br>Unicode-aware word boundaries in `title()`. [#71031](https://github.com/symfony/symfony/pull/71031)<br>Correct void elements in the HTML output of the pseudo-localization translator. [#71029](https://github.com/symfony/symfony/pull/71029)<br>Unicode-aware `camel()`, `pascal()`, `snake()` and `kebab()` in the String component. [#71027](https://github.com/symfony/symfony/pull/71027)<br>URL validation for scripts with combining marks, such as Thai, Hindi and Arabic. [#71018](https://github.com/symfony/symfony/pull/71018)
+- **symfony** ★ 31k<br>More accurate English, French and Spanish plurals in the String component. [#71049](https://github.com/symfony/symfony/pull/71049)<br>Lossless export of exception chains in VarExporter, used by the file caches. [#71038](https://github.com/symfony/symfony/pull/71038)<br>Complete ASCII transliteration of Serbian, Thai and Urdu letters for slugs. [#71035](https://github.com/symfony/symfony/pull/71035)<br>Case-insensitive `startsWith()` and `endsWith()` that compare by code points, not bytes. [#71033](https://github.com/symfony/symfony/pull/71033)<br>Unicode-aware word boundaries in `title()`. [#71031](https://github.com/symfony/symfony/pull/71031)<br>Correct void elements in the HTML output of the pseudo-localization translator. [#71029](https://github.com/symfony/symfony/pull/71029)<br>Unicode-aware `camel()`, `pascal()`, `snake()` and `kebab()` in the String component. [#71027](https://github.com/symfony/symfony/pull/71027)<br>URL validation for scripts with combining marks, such as Thai, Hindi and Arabic. [#71018](https://github.com/symfony/symfony/pull/71018)
 - **claude-hud** ★ 29k<br>Complete Git file counts in the status line of Claude Code, intent-to-add files and renames included. [#935](https://github.com/jarrodwatts/claude-hud/pull/935)
 - **Wox** ★ 27k<br>Significant-digit formatting in the currency and unit converter, down to fractions of a bitcoin. [#4928](https://github.com/Wox-launcher/Wox/pull/4928)
 - **calibre** ★ 26k<br>Full identifier support when metadata is written to HTMLZ and TXTZ books, on par with EPUB. [#3713](https://github.com/kovidgoyal/calibre/pull/3713)
@@ -99,7 +101,7 @@ So far <!-- count -->58<!-- /count --> of my pull requests are accepted in <!-- 
 - **pulumi** ★ 26k<br>Unicode-safe truncation of long values in diffs and stack outputs. [#26390](https://github.com/pulumi/pulumi/pull/26390)
 - **homebridge** ★ 25k<br>Port validation for child bridges, so accessories never compete for the same port. [#4091](https://github.com/homebridge/homebridge/pull/4091)
 - **coc.nvim** ★ 25k<br>Snippet transforms that keep every regex flag and option when an update is cancelled. [#5844](https://github.com/neoclide/coc.nvim/pull/5844)
-- **MagicMirror** ★ 24k<br>Wind direction handling across the weather providers, with unknown and true north told apart. [#4462](https://github.com/MagicMirrorOrg/MagicMirror/pull/4462)
+- **MagicMirror** ★ 24k<br>Daily forecast from weather.gov that takes every period of the day into account. [#4464](https://github.com/MagicMirrorOrg/MagicMirror/pull/4464)<br>Wind direction handling across the weather providers, with unknown and true north told apart. [#4462](https://github.com/MagicMirrorOrg/MagicMirror/pull/4462)
 - **air** ★ 24k<br>File watching for build rules in directories outside the main walk. [#1016](https://github.com/air-verse/air/pull/1016)
 - **buzz** ★ 23k<br>Title-based names for transcripts and AI summaries of links, so batch imports keep every file. [#1809](https://github.com/chidiwilliams/buzz/pull/1809)
 - **SingleFile** ★ 23k<br>Exact file names for uploads to Google Drive, Dropbox, S3 and MCP servers. [#2115](https://github.com/gildas-lormeau/SingleFile/pull/2115)<br>Fault isolation in the rules engine, so one invalid pattern cannot stop every save. [#2114](https://github.com/gildas-lormeau/SingleFile/pull/2114)
@@ -119,8 +121,10 @@ So far <!-- count -->58<!-- /count --> of my pull requests are accepted in <!-- 
 - **violentmonkey** ★ 9.4k<br>Internationalized domain names in userscript match rules. [#2812](https://github.com/violentmonkey/violentmonkey/pull/2812)
 - **pyTelegramBotAPI** ★ 8.8k<br>Serialization of button objects passed straight to the reply keyboard constructor. [#2691](https://github.com/eternnoir/pyTelegramBotAPI/pull/2691)
 - **jc** ★ 8.7k<br>Environment names that start with a digit in both crontab parsers. [#1122](https://github.com/kellyjonbrazil/jc/pull/1122)
+- **folium** ★ 7.4k<br>Plain text popups on GeoJson map layers. [#2574](https://github.com/python-visualization/folium/pull/2574)
 - **larastan** ★ 6.6k<br>Static analysis that understands conditional and bulk column changes in Laravel migrations. [#2726](https://github.com/larastan/larastan/pull/2726)<br>More precise static analysis of collection calls on Eloquent results. [#2725](https://github.com/larastan/larastan/pull/2725)
 - **docx** ★ 6k<br>Context-aware `\dots` in the LaTeX math parser, matching KaTeX and MathJax. [#4130](https://github.com/dolanmiu/docx/pull/4130)
+- **gofakeit** ★ 5.4k<br>Java date patterns for weekdays, fractional seconds and time zones, mapped to exact Go layouts. [#513](https://github.com/brianvoe/gofakeit/pull/513)
 
 </details>
 

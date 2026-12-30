@@ -56,5 +56,11 @@
   "larastan/larastan#2726": "Static analysis that understands conditional and bulk column changes in Laravel migrations.",
   "symfony/symfony#71035": "Complete ASCII transliteration of Serbian, Thai and Urdu letters for slugs.",
   "symfony/symfony#71038": "Lossless export of exception chains in VarExporter, used by the file caches.",
-  "pcottle/learnGitBranching#1570": "`git checkout -` that follows real Git after a rebase or a deleted branch."
+  "pcottle/learnGitBranching#1570": "`git checkout -` that follows real Git after a rebase or a deleted branch.",
+  "seaweedfs/seaweedfs#15053": "Safe `fs.mv` and `fs.mkdir` for paths with a trailing slash, so no file is lost in a move.",
+  "psf/black#6049": "Grammar support for Python 3.15 unpacking in generators and dict comprehensions (PEP 798).",
+  "brianvoe/gofakeit#513": "Java date patterns for weekdays, fractional seconds and time zones, mapped to exact Go layouts.",
+  "python-visualization/folium#2574": "Plain text popups on GeoJson map layers.",
+  "MagicMirrorOrg/MagicMirror#4464": "Daily forecast from weather.gov that takes every period of the day into account.",
+  "symfony/symfony#71049": "More accurate English, French and Spanish plurals in the String component."
 }
