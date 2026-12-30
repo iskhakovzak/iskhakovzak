@@ -28,5 +28,7 @@
   "sweetalert2/sweetalert2#2998": "The same validation flow for the deny button as for confirm.",
   "ocrmypdf/OCRmyPDF#1881": "Isolated plugin options for every OCR run, so changed settings always take effect.",
   "TheAlgorithms/C-Plus-Plus#3360": "Overflow-safe dynamic programming for coin change in C++.",
-  "jarrodwatts/claude-hud#935": "Complete Git file counts in the status line of Claude Code, intent-to-add files and renames included."
+  "jarrodwatts/claude-hud#935": "Complete Git file counts in the status line of Claude Code, intent-to-add files and renames included.",
+  "kovidgoyal/calibre#3713": "Full identifier support when metadata is written to HTMLZ and TXTZ books, on par with EPUB.",
+  "chidiwilliams/buzz#1809": "Title-based names for transcripts and AI summaries of links, so batch imports keep every file."
 }

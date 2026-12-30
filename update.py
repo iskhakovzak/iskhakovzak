@@ -17,7 +17,7 @@ LOGIN = "iskhakovzak"
 VISIBLE = 8  # projects; the rest is folded
 # marked red on the map; add new AI projects by hand
 AI = {"harry0703/MoneyPrinterTurbo", "thedotmack/claude-mem", "zhayujie/CowAgent", "linshenkx/prompt-optimizer",
-      "Yeachan-Heo/oh-my-codex", "modelscope/FunASR", "jarrodwatts/claude-hud"}
+      "Yeachan-Heo/oh-my-codex", "modelscope/FunASR", "jarrodwatts/claude-hud", "chidiwilliams/buzz"}
 README = Path(__file__).with_name("README.md")
 QUERY = """query($q: String!, $after: String) {
   search(query: $q, type: ISSUE, first: 100, after: $after) {
