@@ -1,4 +1,4 @@
-"""Refreshes the merged pull requests and the numbers in README.md and assets/numbers-*.svg.
+"""Refreshes the merged pull requests in README.md and the pictures in assets.
 
 Only merged pull requests in other people's public repositories count.
 fixes.json holds a sentence for each; a new one shows its own title until it gets a sentence.
@@ -7,12 +7,15 @@ Run: python update.py (needs the GitHub CLI, signed in or with GH_TOKEN)
 import json
 import re
 import subprocess
-from datetime import date
 from pathlib import Path
 
+import draw
+
 LOGIN = "iskhakovzak"
-VISIBLE = 20  # projects; the rest is folded
-AI_SINCE = 2021
+VISIBLE = 8  # projects; the rest is folded
+# marked red on the map; add new AI projects by hand
+AI = {"harry0703/MoneyPrinterTurbo", "thedotmack/claude-mem", "zhayujie/CowAgent", "linshenkx/prompt-optimizer",
+      "Yeachan-Heo/oh-my-codex"}
 README = Path(__file__).with_name("README.md")
 QUERY = """query($q: String!, $after: String) {
   search(query: $q, type: ISSUE, first: 100, after: $after) {
@@ -73,28 +76,22 @@ def main():
     for p in sorted(prs, key=lambda p: -p["number"]):
         projects.setdefault(p["repository"]["nameWithOwner"], []).append(p)
     ranked = sorted(projects.items(), key=lambda item: (-item[1][0]["repository"]["stargazerCount"], item[0]))
-    lines = []
+    rows, drawn = [], []
     for full, group in ranked:
         repo = group[0]["repository"]
         done = "<br>".join(f"{words.get(f'{full}#{p['number']}') or plain(p['title'])} [#{p['number']}]({p['url']})"
                            for p in group)
-        lines.append(f"- **{repo['name']}** ★ {stars(repo['stargazerCount'])}<br>{done}")
-    total = stars(sum(group[0]["repository"]["stargazerCount"] for group in projects.values()))
-    figures = {"stars": total, "projects": str(len(projects)), "years": str(date.today().year - AI_SINCE)}
+        rows.append(f"- **{repo['name']}** ★ {stars(repo['stargazerCount'])}<br>{done}")
+        drawn.append((repo["name"], repo["stargazerCount"], full in AI))
     text = put(text, "count", str(len(prs)))
-    text = put(text, "projects", figures["projects"])
-    text = put(text, "stars", total)
-    listed = "\n".join(lines[:VISIBLE])
-    if lines[VISIBLE:]:
-        listed += (f"\n\n<details><summary>{len(lines) - VISIBLE} more</summary>\n\n"
-                   + "\n".join(lines[VISIBLE:]) + "\n\n</details>")
+    text = put(text, "projects", str(len(projects)))
+    text = put(text, "ai", str(sum(ai for _, _, ai in drawn)))
+    listed = "\n".join(rows[:VISIBLE])
+    if rows[VISIBLE:]:
+        listed += (f"\n\n<details><summary>{len(rows) - VISIBLE} more projects</summary>\n\n"
+                   + "\n".join(rows[VISIBLE:]) + "\n\n</details>")
     text = put(text, "list", f"\n\n{listed}\n\n")
-    for path in README.parent.glob("assets/numbers-*.svg"):
-        svg = path.read_text(encoding="utf-8")
-        step = 23.4 if "phone" in path.name else 53.9  # width of one digit
-        for name, value in figures.items():
-            svg = put(svg, name, "".join(f'<use href="#g{ch}" x="{i * step:.1f}"/>' for i, ch in enumerate(value)))
-        path.write_text(svg, encoding="utf-8", newline="\n")
+    draw.everything(drawn, stars)
     README.write_text(text, encoding="utf-8", newline="\n")
 
 

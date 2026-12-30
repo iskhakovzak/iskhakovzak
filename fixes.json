@@ -17,5 +17,9 @@
   "electerm/electerm#5180": "XMODEM retransmission of the last block, which prevents corrupted uploads over noisy serial lines.",
   "avwo/whistle#1402": "HTTP suffix ranges (`bytes=-N`) for local content, per RFC 9110.",
   "kellyjonbrazil/jc#1122": "Environment names that start with a digit in both crontab parsers.",
-  "dolanmiu/docx#4130": "Context-aware `\\dots` in the LaTeX math parser, matching KaTeX and MathJax."
+  "dolanmiu/docx#4130": "Context-aware `\\dots` in the LaTeX math parser, matching KaTeX and MathJax.",
+  "kovidgoyal/kitty#11286": "Ignore patterns that match exactly as Git does, with literal hyphens and POSIX classes.",
+  "neoclide/coc.nvim#5844": "Snippet transforms that keep every regex flag and option when an update is cancelled.",
+  "rubocop/rubocop#16819": "Language server diagnostics for any file path, with spaces, brackets and non-ASCII letters included.",
+  "symfony/symfony#71031": "Unicode-aware word boundaries in `title()`."
 }
