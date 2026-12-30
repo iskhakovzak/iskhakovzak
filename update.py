@@ -17,7 +17,8 @@ LOGIN = "iskhakovzak"
 VISIBLE = 8  # projects; the rest is folded
 # marked red on the map; add new AI projects by hand
 AI = {"harry0703/MoneyPrinterTurbo", "thedotmack/claude-mem", "zhayujie/CowAgent", "linshenkx/prompt-optimizer",
-      "Yeachan-Heo/oh-my-codex", "modelscope/FunASR", "jarrodwatts/claude-hud", "chidiwilliams/buzz"}
+      "Yeachan-Heo/oh-my-codex", "modelscope/FunASR", "jarrodwatts/claude-hud", "chidiwilliams/buzz",
+      "infiniflow/ragflow", "micro/go-micro", "l0ng-ai/openidea"}
 README = Path(__file__).with_name("README.md")
 QUERY = """query($q: String!, $after: String) {
   search(query: $q, type: ISSUE, first: 100, after: $after) {
@@ -66,7 +67,7 @@ def merged():
 
 def stars(n):
     if n >= 1_000_000:
-        return f"{n / 1_000_000:.1f}M"
+        return f"{n // 100_000 / 10}M"
     if n < 1000:
         return str(n)
     return f"{n / 1000:.1f}".removesuffix(".0") + "k" if n < 10_000 else f"{n // 1000}k"

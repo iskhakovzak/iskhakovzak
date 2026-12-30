@@ -58,7 +58,7 @@ A CRM for companies that sell, ship and manufacture. The request, the invoice, t
 
 ## Open source
 
-So far <!-- count -->32<!-- /count --> of my pull requests are accepted in <!-- projects -->28<!-- /projects --> projects, <!-- ai -->8<!-- /ai --> of them in AI. TypeScript, JavaScript, Python, PHP, Go, Ruby and C++.
+So far <!-- count -->43<!-- /count --> of my pull requests are accepted in <!-- projects -->38<!-- /projects --> projects, <!-- ai -->11<!-- /ai --> of them in AI. TypeScript, JavaScript, Python, PHP, Go, Ruby, C and C++.
 
 <div>
 <picture>
@@ -73,15 +73,16 @@ So far <!-- count -->32<!-- /count --> of my pull requests are accepted in <!-- 
 
 - **MoneyPrinterTurbo** ★ 151k<br>Sentence segmentation for Whisper captions: abbreviations, decimals and times stay whole in English, Chinese and Japanese. [#2088](https://github.com/harry0703/MoneyPrinterTurbo/pull/2088)
 - **claude-mem** ★ 124k<br>Separating agent-written prompts from the owner’s by decoding serialized tool calls correctly, Windows paths and Unicode escapes included. [#8521](https://github.com/thedotmack/claude-mem/pull/8521)
+- **ragflow** ★ 97k<br>BigQuery as a working data source for RAG: validation and row loading against the real Go client. [#24532](https://github.com/infiniflow/ragflow/pull/24532)
 - **CowAgent** ★ 48k<br>Encoding detection in the agent’s web tool, so the model reads Shift_JIS and UTF-16 files as real text. [#4786](https://github.com/zhayujie/CowAgent/pull/4786)
 - **react-hook-form** ★ 44k<br>Option resolution in the core of `useForm`, so wrappers can forward optional props and keep the defaults. [#14304](https://github.com/react-hook-form/react-hook-form/pull/14304)
 - **prompt-optimizer** ★ 44k<br>Lossless editing of multi-line prompt variables. [#428](https://github.com/linshenkx/prompt-optimizer/pull/428)
 - **vuetify** ★ 41k<br>Text composition in `VOtpInput`, so one-time codes submit from mobile keyboards. [#23590](https://github.com/vuetifyjs/vuetify/pull/23590)
 - **kitty** ★ 36k<br>Ignore patterns that match exactly as Git does, with literal hyphens and POSIX classes. [#11286](https://github.com/kovidgoyal/kitty/pull/11286)
+
+<details><summary>30 more projects</summary>
+
 - **OCRmyPDF** ★ 35k<br>Isolated plugin options for every OCR run, so changed settings always take effect. [#1881](https://github.com/ocrmypdf/OCRmyPDF/pull/1881)
-
-<details><summary>20 more projects</summary>
-
 - **C-Plus-Plus** ★ 35k<br>Overflow-safe dynamic programming for coin change in C++. [#3360](https://github.com/TheAlgorithms/C-Plus-Plus/pull/3360)
 - **learnGitBranching** ★ 34k<br>Amending merge commits in the Git engine with every parent kept, as real Git does. [#1568](https://github.com/pcottle/learnGitBranching/pull/1568)
 - **oh-my-codex** ★ 34k<br>Exact Git status parsing behind the automatic checkpoints of agent teams. [#5080](https://github.com/Yeachan-Heo/oh-my-codex/pull/5080)
@@ -89,17 +90,26 @@ So far <!-- count -->32<!-- /count --> of my pull requests are accepted in <!-- 
 - **claude-hud** ★ 29k<br>Complete Git file counts in the status line of Claude Code, intent-to-add files and renames included. [#935](https://github.com/jarrodwatts/claude-hud/pull/935)
 - **Wox** ★ 27k<br>Significant-digit formatting in the currency and unit converter, down to fractions of a bitcoin. [#4928](https://github.com/Wox-launcher/Wox/pull/4928)
 - **calibre** ★ 26k<br>Full identifier support when metadata is written to HTMLZ and TXTZ books, on par with EPUB. [#3713](https://github.com/kovidgoyal/calibre/pull/3713)
+- **Babylon.js** ★ 26k<br>OBJ model parsing that accepts any whitespace between values, tabs included. [#19648](https://github.com/BabylonJS/Babylon.js/pull/19648)
+- **pulumi** ★ 26k<br>Unicode-safe truncation of long values in diffs and stack outputs. [#26390](https://github.com/pulumi/pulumi/pull/26390)
+- **homebridge** ★ 25k<br>Port validation for child bridges, so accessories never compete for the same port. [#4091](https://github.com/homebridge/homebridge/pull/4091)
 - **coc.nvim** ★ 25k<br>Snippet transforms that keep every regex flag and option when an update is cancelled. [#5844](https://github.com/neoclide/coc.nvim/pull/5844)
 - **MagicMirror** ★ 24k<br>Wind direction handling across the weather providers, with unknown and true north told apart. [#4462](https://github.com/MagicMirrorOrg/MagicMirror/pull/4462)
+- **air** ★ 24k<br>File watching for build rules in directories outside the main walk. [#1016](https://github.com/air-verse/air/pull/1016)
 - **buzz** ★ 23k<br>Title-based names for transcripts and AI summaries of links, so batch imports keep every file. [#1809](https://github.com/chidiwilliams/buzz/pull/1809)
-- **SingleFile** ★ 23k<br>Fault isolation in the rules engine, so one invalid pattern cannot stop every save. [#2114](https://github.com/gildas-lormeau/SingleFile/pull/2114)
+- **SingleFile** ★ 23k<br>Exact file names for uploads to Google Drive, Dropbox, S3 and MCP servers. [#2115](https://github.com/gildas-lormeau/SingleFile/pull/2115)<br>Fault isolation in the rules engine, so one invalid pattern cannot stop every save. [#2114](https://github.com/gildas-lormeau/SingleFile/pull/2114)
+- **go-micro** ★ 23k<br>Consistent config state across sync, load and live source changes. [#5167](https://github.com/micro/go-micro/pull/5167)
 - **FunASR** ★ 21k<br>Correct digit mapping in the scoring of speech recognition for the Fun-ASR-Nano model. [#4496](https://github.com/modelscope/FunASR/pull/4496)
 - **apprise** ★ 18k<br>HTML conversion for messages without a `<body>` tag, for ntfy, Gotify and Discord. [#2109](https://github.com/caronc/apprise/pull/2109)
+- **ImageMagick** ★ 18k<br>Correct color handling when a frame is added to a grayscale image, in the C core. [#9351](https://github.com/ImageMagick/ImageMagick/pull/9351)
 - **sweetalert2** ★ 18k<br>The same validation flow for the deny button as for confirm. [#2998](https://github.com/sweetalert2/sweetalert2/pull/2998)
+- **openidea** ★ 18k<br>Full decoding of Go, Python and Ruby string escapes in the debugger. [#15282](https://github.com/l0ng-ai/openidea/pull/15282)
+- **ddns-go** ★ 17k<br>Webhook reporting of successful DNS updates for the name.com provider. [#1804](https://github.com/jeessy2/ddns-go/pull/1804)
 - **electerm** ★ 16k<br>XMODEM retransmission of the last block, which prevents corrupted uploads over noisy serial lines. [#5180](https://github.com/electerm/electerm/pull/5180)
 - **whistle** ★ 15k<br>HTTP suffix ranges (`bytes=-N`) for local content, per RFC 9110. [#1402](https://github.com/avwo/whistle/pull/1402)
 - **rubocop** ★ 12k<br>Language server diagnostics for any file path, with spaces, brackets and non-ASCII letters included. [#16819](https://github.com/rubocop/rubocop/pull/16819)
 - **fq** ★ 10k<br>ASN.1 BER decoding of zero-length elements, so certificate requests are read to the end. [#1585](https://github.com/wader/fq/pull/1585)
+- **pyTelegramBotAPI** ★ 8.8k<br>Serialization of button objects passed straight to the reply keyboard constructor. [#2691](https://github.com/eternnoir/pyTelegramBotAPI/pull/2691)
 - **jc** ★ 8.7k<br>Environment names that start with a digit in both crontab parsers. [#1122](https://github.com/kellyjonbrazil/jc/pull/1122)
 - **docx** ★ 6k<br>Context-aware `\dots` in the LaTeX math parser, matching KaTeX and MathJax. [#4130](https://github.com/dolanmiu/docx/pull/4130)
 

@@ -30,5 +30,16 @@
   "TheAlgorithms/C-Plus-Plus#3360": "Overflow-safe dynamic programming for coin change in C++.",
   "jarrodwatts/claude-hud#935": "Complete Git file counts in the status line of Claude Code, intent-to-add files and renames included.",
   "kovidgoyal/calibre#3713": "Full identifier support when metadata is written to HTMLZ and TXTZ books, on par with EPUB.",
-  "chidiwilliams/buzz#1809": "Title-based names for transcripts and AI summaries of links, so batch imports keep every file."
+  "chidiwilliams/buzz#1809": "Title-based names for transcripts and AI summaries of links, so batch imports keep every file.",
+  "infiniflow/ragflow#24532": "BigQuery as a working data source for RAG: validation and row loading against the real Go client.",
+  "BabylonJS/Babylon.js#19648": "OBJ model parsing that accepts any whitespace between values, tabs included.",
+  "pulumi/pulumi#26390": "Unicode-safe truncation of long values in diffs and stack outputs.",
+  "homebridge/homebridge#4091": "Port validation for child bridges, so accessories never compete for the same port.",
+  "air-verse/air#1016": "File watching for build rules in directories outside the main walk.",
+  "micro/go-micro#5167": "Consistent config state across sync, load and live source changes.",
+  "ImageMagick/ImageMagick#9351": "Correct color handling when a frame is added to a grayscale image, in the C core.",
+  "l0ng-ai/openidea#15282": "Full decoding of Go, Python and Ruby string escapes in the debugger.",
+  "jeessy2/ddns-go#1804": "Webhook reporting of successful DNS updates for the name.com provider.",
+  "eternnoir/pyTelegramBotAPI#2691": "Serialization of button objects passed straight to the reply keyboard constructor.",
+  "gildas-lormeau/SingleFile#2115": "Exact file names for uploads to Google Drive, Dropbox, S3 and MCP servers."
 }
