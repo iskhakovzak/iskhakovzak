@@ -1,4 +1,4 @@
-"""Draws the header and the proof strips of the profile README as SVG.
+"""Draws the header, the numbers and the product diagrams of the profile README as SVG.
 
 Letters become outlines, so the pictures look the same on every device.
 Needs `pip install uharfbuzz` and the fonts named in FONTS (they ship with Windows 11).
@@ -10,10 +10,10 @@ import uharfbuzz as hb
 
 OUT = Path(__file__).parent
 FONT_DIR = Path("C:/Windows/Fonts")
-FONTS = {"mono": "CascadiaMono.ttf", "thai": "LeelawUI.ttf", "pen": "segoeprb.ttf"}
+FONTS = {"mono": "CascadiaMono.ttf"}
 THEMES = {
-    "light": dict(ink="#1f2328", soft="#59636e", line="#d1d9e0", pen="#d92d1a"),
-    "dark": dict(ink="#e6edf3", soft="#9198a1", line="#3d444d", pen="#ff6b57"),
+    "light": dict(ink="#1f2328", soft="#59636e", line="#afb8c1", pen="#d92d1a", on="#ffffff"),
+    "dark": dict(ink="#e6edf3", soft="#9198a1", line="#59636e", pen="#ff6b57", on="#0d1117"),
 }
 _faces = {}
 
@@ -89,147 +89,98 @@ class Sheet:
             f'role="img"><title>{title}</title>{"".join(self.items)}</svg>\n', encoding="utf-8", newline="\n")
 
 
-# One pen mark per case. x, y: start of the baseline; s: letter size; a: letter width.
-
-def captions(p, x, y, s, a):
-    p.text("Dr", x, y, s)
-    p.text("Smith moved to the U.S", x + 5 * a, y, s)
-    l, r = x + 2.5 * a, x + 4.75 * a
-    p.stroke(f"M{x + 2.2 * a:.1f} {y - 1:.1f}l.6 .4", s * .2)
-    p.stroke(f"M{l:.1f} {y - s * .62:.1f}Q{(l + r) / 2:.1f} {y - s * 1.08:.1f} {r:.1f} {y - s * .6:.1f}")
-    p.stroke(f"M{l + 1:.1f} {y + s * .22:.1f}Q{(l + r) / 2:.1f} {y + s * .62:.1f} {r:.1f} {y + s * .2:.1f}")
-    p.stroke(f"M{x + 27.2 * a:.1f} {y - 1:.1f}l.6 .4", s * .2)
-
-
-def path_letter(p, x, y, s, a):
-    p.text("C:\\", x, y, s)
-    p.text("ew\\tasks", x + 4.4 * a, y, s)
-    m = x + 3.7 * a
-    p.stroke(f"M{m - s * .3:.1f} {y + s * .42:.1f}L{m:.1f} {y + s * .02:.1f}L{m + s * .32:.1f} {y + s * .44:.1f}")
-    p.text("n", m - s * .34, y - s * .12, s * 1.05, "pen", "pen")
-
-
-def line_break(p, x, y, s, a):
-    p.text("Tone: formal", x, y, s)
-    m = x + 12 * a + 3
-    p.text("Length: short", m + 3, y, s)
-    p.stroke(f"M{m + 1:.1f} {y - s * 1.02:.1f}Q{m - 1:.1f} {y - s * .4:.1f} {m:.1f} {y + s * .42:.1f}"
-             f"L{m - 4.6 * a:.1f} {y + s * .46:.1f}")
-    e = m - 4.6 * a
-    p.stroke(f"M{e + s * .3:.1f} {y + s * .24:.1f}L{e:.1f} {y + s * .46:.1f}L{e + s * .32:.1f} {y + s * .7:.1f}")
-
-
-def merge_parent(p, x, y, s, a):
-    r = s * .72
-    top, low = y - s * .95, y + s * .62
-    mid = (top + low) / 2
-    x1, x2 = x + r + 2, x + r + 2 + s * 3.6
-    p.stroke(f"M{x1 + r:.1f} {top + 2:.1f}L{x2 - r:.1f} {mid - 3:.1f}", 2, "ink")
-    p.stroke(f"M{x1 + r + 1:.1f} {low - 1:.1f}Q{(x1 + x2) / 2:.1f} {low + 1:.1f} {x2 - r + 1:.1f} {mid + 6:.1f}", 3)
-    for cx, cy, name in ((x1, top, "C3"), (x1, low, "C2"), (x2, mid, "C4'")):
-        p.items.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r:.1f}" fill="none" stroke="{p.c["ink"]}" stroke-width="2"/>')
-        t = s * .56
-        p.text(name, cx - len(name) * ADV * t / 2, cy + t * .35, t, weight=600)
-    p.text("commit --amend", x2 + r + a, mid + s * .3, s * .92)
-
-
-def strike(p, x, y, s, a):
-    end = p.text("?q=", x, y, s)
-    end = p.text("คนแซ่ลี้", end, y, s * 1.12, name="thai") + 1.6 * a
-    p.text("invalid", end, y, s)
-    l, r = end - 3, end + 2.05 * a
-    p.stroke(f"M{l:.1f} {y - s * .2:.1f}Q{(l + r) / 2:.1f} {y - s * .34:.1f} {r:.1f} {y - s * .36:.1f}"
-             f"C{r + s * .5:.1f} {y - s * .5:.1f} {r + s * .5:.1f} {y - s * 1.25:.1f} {r + s * .12:.1f} {y - s * 1.12:.1f}"
-             f"C{r - s * .2:.1f} {y - s:.1f} {r + s * .1:.1f} {y - s * .75:.1f} {r + s * .75:.1f} {y - s * 1.2:.1f}")
-
-
-def raise_dots(p, x, y, s, a):
-    p.text("1 + 2 + … + n", x, y, s)
-    m = x + 8.5 * a
-    p.stroke(f"M{m - a * .85:.1f} {y - s * .08:.1f}C{m - a * .8:.1f} {y - s * .34:.1f} {m + a * .9:.1f} {y - s * .36:.1f} "
-             f"{m + a * .9:.1f} {y - s * .04:.1f}C{m + a * .85:.1f} {y + s * .26:.1f} {m - a * .95:.1f} {y + s * .24:.1f} "
-             f"{m - a * .8:.1f} {y - s * .12:.1f}")
-    p.stroke(f"M{m:.1f} {y - s * .42:.1f}Q{m + 1.5:.1f} {y - s * .8:.1f} {m:.1f} {y - s * 1.2:.1f}")
-    p.stroke(f"M{m - s * .22:.1f} {y - s * .94:.1f}L{m:.1f} {y - s * 1.22:.1f}L{m + s * .24:.1f} {y - s * .92:.1f}")
-
-
-STRIPS = [
-    ("moneyprinterturbo", "MoneyPrinterTurbo", "#2088", captions,
-     "Captions broke after “Dr.” and “U.S.”, in the middle of a sentence."),
-    ("learngitbranching", "learnGitBranching", "#1568", merge_parent,
-     "Amending a merge commit dropped its second parent."),
-    ("prompt-optimizer", "prompt-optimizer", "#428", line_break,
-     "Editing a value in the table glued its lines together."),
-    ("symfony", "Symfony", "#71018", strike,
-     "URLs with Thai, Hindi or Arabic marks in the query were refused."),
-    ("claude-mem", "claude-mem", "#8521", path_letter,
-     "A lost letter made an agent’s prompt pass for the owner’s."),
-    ("docx", "docx", "#4130", raise_dots,
-     "The dots sat on the baseline, not in the middle of the line."),
+PRODUCTS = [
+    ("ws-office", "WS Office", "AI employees",
+     ["Telegram", "WhatsApp", "Instagram", "Phone calls"], ["Deals", "Bookings", "Payments", "Reports"],
+     "AI employees that answer clients, qualify leads and book them, in one inbox for every messenger. "
+     "Voice, company knowledge and an MCP server on one database."),
+    ("atlas", "Atlas Market", "Import by link",
+     ["Amazon", "eBay", "Nike", "230+ stores"], ["Local price", "Checkout", "Customs", "Delivery"],
+     "A marketplace that brings 230+ foreign stores to Uzbekistan. Paste a link, see the price in soums, "
+     "get the parcel in Tashkent."),
+    ("ws-lexx", "WS_LEXX", "AI trade review",
+     ["Trades", "Market data", "Playbook"], ["Journal", "Analytics", "Curator"],
+     "The operating platform of a prop trading desk: journal, analytics, live sessions "
+     "and an AI that reviews trades in market context."),
+    ("ws-crm", "WS_CRM", "One deal",
+     ["Messengers", "Calls", "Email"], ["Invoice", "Payment", "Shipping"],
+     "A CRM for companies that sell, ship and manufacture. Request, invoice, payment "
+     "and shipping run as one flow."),
 ]
 
 
-def strips():
+def diagram(p, core, left, right, x0, x1, b0, b1, x2, y, size, gap):
+    """Inputs end at x1, the box spans b0..b1, outputs start at x2; y is the middle."""
+    a = size * ADV
+    for names, side in ((left, 0), (right, 1)):
+        for i, name in enumerate(names):
+            cy = y + (i - (len(names) - 1) / 2) * gap
+            p.text(name, x2 if side else x1 - len(name) * a, cy + size * .35, size)
+            s, e = (b1, x2 - 8) if side else (x1 + 8, b0)
+            m, (sy, ey) = (s + e) / 2, ((y, cy) if side else (cy, y))
+            p.stroke(f"M{s:.1f} {sy:.1f}C{m:.1f} {sy:.1f} {m:.1f} {ey:.1f} {e:.1f} {ey:.1f}", 1.5, "line")
+    h = size * 3.2
+    p.items.append(f'<rect x="{b0}" y="{y - h / 2:.1f}" width="{b1 - b0}" height="{h:.1f}" rx="3" fill="{p.c["pen"]}"/>')
+    p.text(core, (b0 + b1 - len(core) * a) / 2, y + size * .35, size, "on", weight=700)
+
+
+def products():
     for theme in THEMES:
-        for slug, name, number, draw, words in STRIPS:
+        for slug, name, core, left, right, words in PRODUCTS:
             p = Sheet(800, theme)
-            p.stroke("M0 .5H800", 1, "line")
-            p.text(name, 0, 60, 16, weight=700)
-            p.text(number, 0, 84, 14, "soft")
-            tall = 18 if draw is merge_parent else 0
-            draw(p, 215, 62 + tall / 2, 26, 26 * ADV)
-            end = p.paragraph(words, 215, 110 + tall, 14, 585, 21)
-            p.save(f"{slug}-{theme}.svg", end + 28, f"{name} {number}")
+            p.text(name, 0, 42, 24, weight=700)
+            p.paragraph(words, 0, 72, 14, 335, 21)
+            diagram(p, core, left, right, 380, 490, 528, 662, 700, 90, 13, 34)
+            p.save(f"{slug}-{theme}.svg", 184, name)
 
             p = Sheet(340, theme)
-            p.stroke("M0 .5H340", 1, "line")
-            end = p.text(name, 0, 30, 14, weight=700)
-            p.text(number, end + 9, 30, 13, "soft")
-            draw(p, 0, 78 + tall / 2, 20, 20 * ADV)
-            end = p.paragraph(words, 0, 114 + tall * 1.5, 12.5, 338, 19)
-            p.save(f"{slug}-phone-{theme}.svg", end + 24, f"{name} {number}")
+            p.text(name, 0, 28, 19, weight=700)
+            diagram(p, core, left, right, 0, 78, 109, 221, 252, 102, 10.5, 27)
+            end = p.paragraph(words, 0, 184, 12.5, 338, 19)
+            p.save(f"{slug}-phone-{theme}.svg", end + 26, name)
+
+
+def numbers():
+    """The big figures. update.py fills in the digits, so the file carries their outlines."""
+    for theme, c in THEMES.items():
+        for phone in (False, True):
+            size, label, width = (40, 10.5, 340) if phone else (92, 15, 800)
+            top, step = size * .92, width / 3
+            defs = "".join(f'<path id="g{ch}" d="{outline(ch, 0, 0, size, weight=700)[0]}"/>' for ch in "0123456789kM.")
+            p = Sheet(width, theme)
+            for i, lines in enumerate((("stars on projects", "with my code"), ("projects merged", "my pull requests"),
+                                       ("years of work", "with AI"))):
+                for j, line in enumerate(lines):
+                    p.text(line, i * step, top + label * (1.9 + 1.4 * j), label, "soft")
+            slots = "".join(f'<g fill="{c["pen" if i == 0 else "ink"]}" transform="translate({i * step:.1f} {top:.1f})">'
+                            f'<!-- {key} --><!-- /{key} --></g>' for i, key in enumerate(("stars", "projects", "years")))
+            p.items += [f"<defs>{defs}</defs>", slots]
+            p.save(f"numbers{'-phone' if phone else ''}-{theme}.svg", top + label * 4.2, "Numbers")
 
 
 def header():
-    size, base, left = 282, 226, 0
+    size, base = 272, 198
     step = size * ADV
     for theme, c in THEMES.items():
-        letters = {ch: outline(ch, left + i * step, base, size, weight=700)[0] for i, ch in enumerate("WSZR")}
-        a, b, m = left + 2 * step, left + 4 * step, left + 3 * step
-        loop = (f"M{a + 2:.0f} 150C{a - 4:.0f} 60 {a + 30:.0f} 10 {a + step * .52:.0f} 11"
-                f"C{m - 14:.0f} 13 {m - 2:.0f} 70 {m:.0f} 128C{m + 3:.0f} 196 {m + 22:.0f} 247 {m + step * .5:.0f} 248"
-                f"C{b - 24:.0f} 249 {b + 6:.0f} 200 {b + 1:.0f} 112")
-        x = b + 34
-        mark = outline("tr", x + 10, 142, 58, "pen")[0]
-        ring = f"M{x + 74:.0f} 86C{x + 40:.0f} 70 {x - 6:.0f} 88 {x - 2:.0f} 124C{x + 2:.0f} 164 {x + 84:.0f} 166 {x + 90:.0f} 126C{x + 94:.0f} 96 {x + 62:.0f} 78 {x + 34:.0f} 84"
-        tick = f"M{x + 6:.0f} 128Q{x + 22:.0f} 138 {x + 32:.0f} 160Q{x + 50:.0f} 104 {x + 92:.0f} 70"
-        css = f"""
-.pen{{fill:none;stroke:{c['pen']};stroke-width:7;stroke-linecap:round;stroke-linejoin:round}}
-.gone{{opacity:0}}
-@media (prefers-reduced-motion:no-preference){{
-.z{{animation:z .8s cubic-bezier(.6,0,.2,1) 3s both}}
-.r{{animation:r .8s cubic-bezier(.6,0,.2,1) 3s both}}
-.loop{{stroke-dasharray:1;animation:draw 1s cubic-bezier(.5,0,.3,1) 1s both,hide .4s linear 3.7s forwards}}
-.ring{{stroke-dasharray:1;animation:draw .5s ease-out 2.3s both,hide .3s linear 3.7s forwards}}
-.tr{{animation:show .2s linear 2.05s both,hide .3s linear 3.7s forwards}}
-.tick{{stroke-dasharray:1;animation:draw .35s ease-out 4.2s both}}
-}}
-@keyframes z{{0%{{transform:translate({step:.1f}px,0)}}50%{{transform:translate({step / 2:.1f}px,14px)}}100%{{transform:none}}}}
-@keyframes r{{0%{{transform:translate(-{step:.1f}px,0)}}50%{{transform:translate(-{step / 2:.1f}px,-14px)}}100%{{transform:none}}}}
-@keyframes draw{{0%{{stroke-dashoffset:1;opacity:0}}1%{{opacity:1}}100%{{stroke-dashoffset:0;opacity:1}}}}
-@keyframes show{{from{{opacity:0}}to{{opacity:1}}}}
-@keyframes hide{{from{{opacity:1}}to{{opacity:0}}}}
-"""
-        body = "".join(f'<path class="{ch.lower()}" fill="{c["ink"]}" d="{d}"/>' for ch, d in letters.items())
+        letters = "".join(f'<path fill="{c["ink"]}" d="{outline(ch, i * step, base, size, weight=700)[0]}"/>'
+                          for i, ch in enumerate("WS_ZR") if ch != "_")
+        p = Sheet(800, theme)
+        p.text("Senior Software Engineer", 4, 256, 28, weight=600)
+        end = 796 - 9 * ADV * 28
+        p.text("AI Expert", end, 256, 28, "pen", weight=700)
+        css = """@media (prefers-reduced-motion:no-preference){
+.bar{transform-origin:%.0fpx 0;animation:grow .7s cubic-bezier(.2,.7,.1,1) .5s both,blink 1s steps(1) 1.4s 2}
+}
+@keyframes grow{from{transform:scaleX(0)}to{transform:none}}
+@keyframes blink{0%%,100%%{opacity:1}50%%{opacity:0}}""" % (2 * step + 8)
         (OUT / f"header-{theme}.svg").write_text(
-            f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 262" role="img"><title>WSZR</title>'
-            f'<style>{css}</style>{body}'
-            f'<path class="pen gone loop" pathLength="1" d="{loop}"/>'
-            f'<path class="gone tr" fill="{c["pen"]}" d="{mark}"/>'
-            f'<path class="pen gone ring" style="stroke-width:5" pathLength="1" d="{ring}"/>'
-            f'<path class="pen tick" pathLength="1" d="{tick}"/></svg>\n', encoding="utf-8", newline="\n")
+            f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 272" role="img"><title>WS_ZR</title>'
+            f'<style>{css}</style>{letters}<rect class="bar" x="{2 * step + 8:.1f}" y="{base - 26}" '
+            f'width="{step - 16:.1f}" height="26" fill="{c["pen"]}"/>{"".join(p.items)}</svg>\n',
+            encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":
-    strips()
     header()
+    numbers()
+    products()

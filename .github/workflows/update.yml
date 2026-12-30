@@ -20,8 +20,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
       - run: |
-          git diff --quiet README.md && exit 0
+          git diff --quiet README.md assets && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update merged pull requests" README.md
+          git commit -m "Update merged pull requests" README.md assets
           git push
