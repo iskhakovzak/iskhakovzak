@@ -27,5 +27,6 @@
   "wader/fq#1585": "ASN.1 BER decoding of zero-length elements, so certificate requests are read to the end.",
   "sweetalert2/sweetalert2#2998": "The same validation flow for the deny button as for confirm.",
   "ocrmypdf/OCRmyPDF#1881": "Isolated plugin options for every OCR run, so changed settings always take effect.",
-  "TheAlgorithms/C-Plus-Plus#3360": "Overflow-safe dynamic programming for coin change in C++."
+  "TheAlgorithms/C-Plus-Plus#3360": "Overflow-safe dynamic programming for coin change in C++.",
+  "jarrodwatts/claude-hud#935": "Complete Git file counts in the status line of Claude Code, intent-to-add files and renames included."
 }

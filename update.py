@@ -1,12 +1,14 @@
-"""Refreshes the merged pull requests in README.md and the pictures in assets.
+"""Refreshes the accepted pull requests in README.md and the pictures in assets.
 
-Only merged pull requests in other people's public repositories count.
+Only pull requests in other people's public repositories count: merged ones, and closed ones whose change
+a maintainer put on the main branch under the same title and author.
 fixes.json holds a sentence for each; a new one shows its own title until it gets a sentence.
 Run: python update.py (needs the GitHub CLI, signed in or with GH_TOKEN)
 """
 import json
 import re
 import subprocess
+from datetime import datetime, timedelta
 from pathlib import Path
 
 import draw
@@ -15,25 +17,25 @@ LOGIN = "iskhakovzak"
 VISIBLE = 8  # projects; the rest is folded
 # marked red on the map; add new AI projects by hand
 AI = {"harry0703/MoneyPrinterTurbo", "thedotmack/claude-mem", "zhayujie/CowAgent", "linshenkx/prompt-optimizer",
-      "Yeachan-Heo/oh-my-codex", "modelscope/FunASR"}
+      "Yeachan-Heo/oh-my-codex", "modelscope/FunASR", "jarrodwatts/claude-hud"}
 README = Path(__file__).with_name("README.md")
 QUERY = """query($q: String!, $after: String) {
   search(query: $q, type: ISSUE, first: 100, after: $after) {
     issueCount
     pageInfo { hasNextPage endCursor }
     nodes { ... on PullRequest {
-      number title url
+      number title url closedAt
       repository { name nameWithOwner stargazerCount isPrivate }
     } }
   }
 }"""
 
 
-def merged():
+def search(state):
     found, after = [], None
     while True:
         args = ["gh", "api", "graphql", "-f", f"query={QUERY}",
-                "-f", f"q=is:pr is:merged is:public author:{LOGIN} -user:{LOGIN}"]
+                "-f", f"q=is:pr {state} is:public author:{LOGIN} -user:{LOGIN}"]
         if after:
             args += ["-f", f"after={after}"]
         out = subprocess.run(args, check=True, capture_output=True, encoding="utf-8").stdout
@@ -42,6 +44,24 @@ def merged():
         if not page["pageInfo"]["hasNextPage"]:
             return found
         after = page["pageInfo"]["endCursor"]
+
+
+def landed(pr):
+    """Is the change of this closed pull request on the main branch, with LOGIN as its author?"""
+    closed = datetime.fromisoformat(pr["closedAt"])
+    since, until = (f"{closed + timedelta(days=d):%Y-%m-%dT%H:%M:%SZ}" for d in (-1, 2))
+    # GitHub's own ?author= filter misses new commits, so the author is compared here
+    path = f"repos/{pr['repository']['nameWithOwner']}/commits?since={since}&until={until}&per_page=100"
+    out = subprocess.run(["gh", "api", "--paginate", "--slurp", path],
+                         check=True, capture_output=True, encoding="utf-8").stdout
+    title = pr["title"].replace("`", "").casefold()
+    return any((c["author"] or {}).get("login") == LOGIN
+               and c["commit"]["message"].replace("`", "").casefold().startswith(title)
+               for page in json.loads(out) for c in page)
+
+
+def merged():
+    return search("is:merged") + [pr for pr in search("is:closed is:unmerged") if landed(pr)]
 
 
 def stars(n):

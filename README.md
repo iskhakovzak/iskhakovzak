@@ -58,7 +58,7 @@ A CRM for companies that sell, ship and manufacture. The request, the invoice, t
 
 ## Open source
 
-So far <!-- count -->29<!-- /count --> of my pull requests are merged in <!-- projects -->25<!-- /projects --> projects, <!-- ai -->6<!-- /ai --> of them in AI. TypeScript, JavaScript, Python, PHP, Go, Ruby and C++.
+So far <!-- count -->30<!-- /count --> of my pull requests are accepted in <!-- projects -->26<!-- /projects --> projects, <!-- ai -->7<!-- /ai --> of them in AI. TypeScript, JavaScript, Python, PHP, Go, Ruby and C++.
 
 <div>
 <picture>
@@ -80,12 +80,13 @@ So far <!-- count -->29<!-- /count --> of my pull requests are merged in <!-- pr
 - **kitty** ★ 36k<br>Ignore patterns that match exactly as Git does, with literal hyphens and POSIX classes. [#11286](https://github.com/kovidgoyal/kitty/pull/11286)
 - **OCRmyPDF** ★ 35k<br>Isolated plugin options for every OCR run, so changed settings always take effect. [#1881](https://github.com/ocrmypdf/OCRmyPDF/pull/1881)
 
-<details><summary>17 more projects</summary>
+<details><summary>18 more projects</summary>
 
 - **C-Plus-Plus** ★ 35k<br>Overflow-safe dynamic programming for coin change in C++. [#3360](https://github.com/TheAlgorithms/C-Plus-Plus/pull/3360)
 - **learnGitBranching** ★ 34k<br>Amending merge commits in the Git engine with every parent kept, as real Git does. [#1568](https://github.com/pcottle/learnGitBranching/pull/1568)
 - **oh-my-codex** ★ 34k<br>Exact Git status parsing behind the automatic checkpoints of agent teams. [#5080](https://github.com/Yeachan-Heo/oh-my-codex/pull/5080)
 - **symfony** ★ 31k<br>Case-insensitive `startsWith()` and `endsWith()` that compare by code points, not bytes. [#71033](https://github.com/symfony/symfony/pull/71033)<br>Unicode-aware word boundaries in `title()`. [#71031](https://github.com/symfony/symfony/pull/71031)<br>Correct void elements in the HTML output of the pseudo-localization translator. [#71029](https://github.com/symfony/symfony/pull/71029)<br>Unicode-aware `camel()`, `pascal()`, `snake()` and `kebab()` in the String component. [#71027](https://github.com/symfony/symfony/pull/71027)<br>URL validation for scripts with combining marks, such as Thai, Hindi and Arabic. [#71018](https://github.com/symfony/symfony/pull/71018)
+- **claude-hud** ★ 29k<br>Complete Git file counts in the status line of Claude Code, intent-to-add files and renames included. [#935](https://github.com/jarrodwatts/claude-hud/pull/935)
 - **Wox** ★ 27k<br>Significant-digit formatting in the currency and unit converter, down to fractions of a bitcoin. [#4928](https://github.com/Wox-launcher/Wox/pull/4928)
 - **coc.nvim** ★ 25k<br>Snippet transforms that keep every regex flag and option when an update is cancelled. [#5844](https://github.com/neoclide/coc.nvim/pull/5844)
 - **MagicMirror** ★ 24k<br>Wind direction handling across the weather providers, with unknown and true north told apart. [#4462](https://github.com/MagicMirrorOrg/MagicMirror/pull/4462)
@@ -104,7 +105,7 @@ So far <!-- count -->29<!-- /count --> of my pull requests are merged in <!-- pr
 
 <!-- /list -->
 
-The map and the list update themselves every day from [GitHub search](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aiskhakovzak+-user%3Aiskhakovzak&type=pullrequests).
+The map and the list update themselves every three hours from [GitHub search](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aiskhakovzak+-user%3Aiskhakovzak&type=pullrequests).
 
 ## What I work with
 

@@ -63,7 +63,7 @@ def header(theme, phone, stars, projects):
 .bar{{transform-origin:{left:.0f}px 0;animation:grow .7s cubic-bezier(.2,.7,.1,1) .5s both,blink 1s steps(1) 1.4s 2}}}}
 @keyframes grow{{from{{transform:scaleX(0)}}to{{transform:none}}}}
 @keyframes blink{{0%,100%{{opacity:1}}50%{{opacity:0}}}}"""
-    facts = ((stars, "stars on projects", "with my code"), (projects, "projects merged", "my pull requests"))
+    facts = ((stars, "stars on projects", "with my code"), (projects, "projects accepted", "my pull requests"))
     if phone:
         p.text("Senior Software Engineer", 2, base + 34, 16.5, weight="b")
         p.text("AI Expert", 2, base + 56, 16.5, "pen", weight="b")
@@ -175,11 +175,9 @@ def squares(values, x, y, w, h):
 
 def treemap(theme, phone, projects, short):
     """projects: (name, stars, is it an AI project), largest first."""
-    w, h, gap = (340, 440, 3) if phone else (800, 400, 4)
-    most = 12 if phone else 24
-    shown, rest = projects[:most], projects[most:]
-    if rest:
-        shown = shown + [(f"+{len(rest)} more", sum(s for _, s, _ in rest), False)]
+    w, h, gap = (340, 520, 3) if phone else (800, 400, 4)
+    most = 18 if phone else 30
+    shown, rest = projects[:most], len(projects[most:])
     p = Sheet(w, theme)
     for (name, stars, ai), (x, y, bw, bh) in zip(shown, squares([s for _, s, _ in shown], 0, 0, w + gap, h + gap)):
         bw, bh = bw - gap, bh - gap
@@ -208,6 +206,9 @@ def treemap(theme, phone, projects, short):
     p.box(0, y - size * .8, size * .9, size * .9, "red", 2)
     p.text("AI projects", size * 1.6, y, size, "soft")
     p.text("area = GitHub stars", w, y, size, "soft", anchor="end")
+    if rest:
+        y += size * 1.7
+        p.text(f"+{rest} more in the list below", 0, y, size, "soft")
     p.save(f"projects{'-phone' if phone else ''}-{theme}.svg", y + 10, "Open-source projects with my code")
 
 
