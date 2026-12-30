@@ -7,9 +7,12 @@ OUT = Path(__file__).with_name("assets")
 GLYPHS = json.loads((OUT / "glyphs.json").read_text(encoding="utf-8"))
 ADV = 1200 / 2048  # width of every letter at size 1
 THEMES = {
-    "light": dict(ink="#1f2328", soft="#59636e", line="#afb8c1", fill="#e8ecf0", pen="#d92d1a", on="#ffffff"),
-    "dark": dict(ink="#e6edf3", soft="#9198a1", line="#59636e", fill="#262c36", pen="#ff6b57", on="#0d1117"),
+    "light": dict(ink="#1f2328", soft="#59636e", line="#afb8c1", pen="#d92d1a"),
+    "dark": dict(ink="#e6edf3", soft="#9198a1", line="#59636e", pen="#f4503d"),
 }
+# the filled blocks look the same in both themes
+for colors in THEMES.values():
+    colors.update(red="#d92d1a", on="#ffffff", tile="#e8ecf0", name="#1f2328", stars="#59636e")
 
 
 class Sheet:
@@ -55,7 +58,7 @@ def header(theme, phone, stars, projects):
     bar = size * .095
     left = 2 * step + step * .05
     p.items.append(f'<rect class="bar" x="{left:.1f}" y="{base - bar:.1f}" width="{step * .9:.1f}" height="{bar:.1f}" '
-                   f'fill="{p.c["pen"]}"/>')
+                   f'fill="{p.c["red"]}"/>')
     css = f"""@media (prefers-reduced-motion:no-preference){{
 .bar{{transform-origin:{left:.0f}px 0;animation:grow .7s cubic-bezier(.2,.7,.1,1) .5s both,blink 1s steps(1) 1.4s 2}}}}
 @keyframes grow{{from{{transform:scaleX(0)}}to{{transform:none}}}}
@@ -105,7 +108,7 @@ def agent(theme, phone):
             x = 41 + i * 86
             p.text(name, x, 16, 11.5, anchor="middle")
             curve(p, x, 25, 170, 62, True)
-        p.box(0, 62, 340, 112, "pen")
+        p.box(0, 62, 340, 112, "red")
         p.text("AI employee", 18, 93, 19, "on", "b")
         for i, step in enumerate(STEPS):
             p.text(step, 18, 117 + i * 19, 13, "on")
@@ -133,7 +136,7 @@ def agent(theme, phone):
                 else:
                     p.text(name, 148, y + 5, 15, anchor="end")
                     curve(p, 160, y, l, mid)
-        p.box(l, top, r - l, tall, "pen")
+        p.box(l, top, r - l, tall, "red")
         p.text("AI employee", l + 28, top + 48, 26, "on", "b")
         for i, step in enumerate(STEPS):
             p.text(step, l + 28, top + 82 + i * 25, 15, "on")
@@ -180,7 +183,7 @@ def treemap(theme, phone, projects, short):
     p = Sheet(w, theme)
     for (name, stars, ai), (x, y, bw, bh) in zip(shown, squares([s for _, s, _ in shown], 0, 0, w + gap, h + gap)):
         bw, bh = bw - gap, bh - gap
-        p.box(x, y, bw, bh, "pen" if ai else "fill", 3)
+        p.box(x, y, bw, bh, "red" if ai else "tile", 3)
         pad = min(14, bw * .08)
         large = (17 if phone else 26) if bw * bh > w * h * .1 else (11.5 if phone else 15)
         lines = [name]
@@ -192,17 +195,17 @@ def treemap(theme, phone, projects, short):
             size = min((bw - 2 * pad) / (max(map(len, lines)) * ADV), large)
         if size < 6.5:
             continue
-        color = "on" if ai else "ink"
+        color = "on" if ai else "name"
         for i, part in enumerate(lines):
             p.text(part, x + pad, y + pad + size * (.8 + 1.15 * i), size, color, "b")
         y += size * 1.15 * (len(lines) - 1)
         bh -= size * 1.15 * (len(lines) - 1)
         small = max(size * .8, 8)
         if bh > pad * 2 + size + small * 1.3:
-            p.text(short(stars), x + pad, y + pad + size * .8 + small * 1.5, small, color if ai else "soft")
+            p.text(short(stars), x + pad, y + pad + size * .8 + small * 1.5, small, color if ai else "stars")
     y = h + (24 if phone else 28)
     size = 11.5 if phone else 14
-    p.box(0, y - size * .8, size * .9, size * .9, "pen", 2)
+    p.box(0, y - size * .8, size * .9, size * .9, "red", 2)
     p.text("AI projects", size * 1.6, y, size, "soft")
     p.text("area = GitHub stars", w, y, size, "soft", anchor="end")
     p.save(f"projects{'-phone' if phone else ''}-{theme}.svg", y + 10, "Open-source projects with my code")

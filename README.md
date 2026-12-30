@@ -13,9 +13,20 @@ Agents, data, backend, interface, servers: I take a product from the first schem
 
 ## Products
 
-### WS Office
+### [WS Office](https://app.atlasmarket.uz)
 
 AI employees for small businesses. They answer clients in every messenger and on the phone, book, sell and send the payment link, on one database with the CRM. Claude does the thinking, and any spending or public post waits for a person’s approval. It also works as an MCP server, so other AI assistants can run the office.
+
+<div>
+<a href="https://app.atlasmarket.uz"><picture>
+  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/ws-office-phone-dark.webp">
+  <source media="(max-width: 900px)" srcset="assets/ws-office-phone-light.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ws-office-dark.webp">
+  <img src="assets/ws-office-light.webp" width="100%" alt="WS Office with demo data: an AI employee named Nova sells headphones in Uzbek in a chat, and the lead board on a phone.">
+</picture></a>
+</div>
+
+The screens show demo data: the AI employee sells in Uzbek, agrees on delivery and offers ways to pay. This is what happens behind each message:
 
 <div>
 <picture>
@@ -47,7 +58,7 @@ A CRM for companies that sell, ship and manufacture. The request, the invoice, t
 
 ## Open source
 
-So far <!-- count -->23<!-- /count --> of my pull requests are merged in <!-- projects -->20<!-- /projects --> projects, <!-- ai -->5<!-- /ai --> of them in AI. TypeScript, JavaScript, Python, PHP, Go and Ruby.
+So far <!-- count -->29<!-- /count --> of my pull requests are merged in <!-- projects -->25<!-- /projects --> projects, <!-- ai -->6<!-- /ai --> of them in AI. TypeScript, JavaScript, Python, PHP, Go, Ruby and C++.
 
 <div>
 <picture>
@@ -67,20 +78,25 @@ So far <!-- count -->23<!-- /count --> of my pull requests are merged in <!-- pr
 - **prompt-optimizer** ★ 44k<br>Lossless editing of multi-line prompt variables. [#428](https://github.com/linshenkx/prompt-optimizer/pull/428)
 - **vuetify** ★ 41k<br>Text composition in `VOtpInput`, so one-time codes submit from mobile keyboards. [#23590](https://github.com/vuetifyjs/vuetify/pull/23590)
 - **kitty** ★ 36k<br>Ignore patterns that match exactly as Git does, with literal hyphens and POSIX classes. [#11286](https://github.com/kovidgoyal/kitty/pull/11286)
+- **OCRmyPDF** ★ 35k<br>Isolated plugin options for every OCR run, so changed settings always take effect. [#1881](https://github.com/ocrmypdf/OCRmyPDF/pull/1881)
+
+<details><summary>17 more projects</summary>
+
+- **C-Plus-Plus** ★ 35k<br>Overflow-safe dynamic programming for coin change in C++. [#3360](https://github.com/TheAlgorithms/C-Plus-Plus/pull/3360)
 - **learnGitBranching** ★ 34k<br>Amending merge commits in the Git engine with every parent kept, as real Git does. [#1568](https://github.com/pcottle/learnGitBranching/pull/1568)
-
-<details><summary>12 more projects</summary>
-
 - **oh-my-codex** ★ 34k<br>Exact Git status parsing behind the automatic checkpoints of agent teams. [#5080](https://github.com/Yeachan-Heo/oh-my-codex/pull/5080)
-- **symfony** ★ 31k<br>Unicode-aware word boundaries in `title()`. [#71031](https://github.com/symfony/symfony/pull/71031)<br>Correct void elements in the HTML output of the pseudo-localization translator. [#71029](https://github.com/symfony/symfony/pull/71029)<br>Unicode-aware `camel()`, `pascal()`, `snake()` and `kebab()` in the String component. [#71027](https://github.com/symfony/symfony/pull/71027)<br>URL validation for scripts with combining marks, such as Thai, Hindi and Arabic. [#71018](https://github.com/symfony/symfony/pull/71018)
+- **symfony** ★ 31k<br>Case-insensitive `startsWith()` and `endsWith()` that compare by code points, not bytes. [#71033](https://github.com/symfony/symfony/pull/71033)<br>Unicode-aware word boundaries in `title()`. [#71031](https://github.com/symfony/symfony/pull/71031)<br>Correct void elements in the HTML output of the pseudo-localization translator. [#71029](https://github.com/symfony/symfony/pull/71029)<br>Unicode-aware `camel()`, `pascal()`, `snake()` and `kebab()` in the String component. [#71027](https://github.com/symfony/symfony/pull/71027)<br>URL validation for scripts with combining marks, such as Thai, Hindi and Arabic. [#71018](https://github.com/symfony/symfony/pull/71018)
 - **Wox** ★ 27k<br>Significant-digit formatting in the currency and unit converter, down to fractions of a bitcoin. [#4928](https://github.com/Wox-launcher/Wox/pull/4928)
 - **coc.nvim** ★ 25k<br>Snippet transforms that keep every regex flag and option when an update is cancelled. [#5844](https://github.com/neoclide/coc.nvim/pull/5844)
 - **MagicMirror** ★ 24k<br>Wind direction handling across the weather providers, with unknown and true north told apart. [#4462](https://github.com/MagicMirrorOrg/MagicMirror/pull/4462)
 - **SingleFile** ★ 23k<br>Fault isolation in the rules engine, so one invalid pattern cannot stop every save. [#2114](https://github.com/gildas-lormeau/SingleFile/pull/2114)
+- **FunASR** ★ 21k<br>Correct digit mapping in the scoring of speech recognition for the Fun-ASR-Nano model. [#4496](https://github.com/modelscope/FunASR/pull/4496)
 - **apprise** ★ 18k<br>HTML conversion for messages without a `<body>` tag, for ntfy, Gotify and Discord. [#2109](https://github.com/caronc/apprise/pull/2109)
+- **sweetalert2** ★ 18k<br>The same validation flow for the deny button as for confirm. [#2998](https://github.com/sweetalert2/sweetalert2/pull/2998)
 - **electerm** ★ 16k<br>XMODEM retransmission of the last block, which prevents corrupted uploads over noisy serial lines. [#5180](https://github.com/electerm/electerm/pull/5180)
 - **whistle** ★ 15k<br>HTTP suffix ranges (`bytes=-N`) for local content, per RFC 9110. [#1402](https://github.com/avwo/whistle/pull/1402)
 - **rubocop** ★ 12k<br>Language server diagnostics for any file path, with spaces, brackets and non-ASCII letters included. [#16819](https://github.com/rubocop/rubocop/pull/16819)
+- **fq** ★ 10k<br>ASN.1 BER decoding of zero-length elements, so certificate requests are read to the end. [#1585](https://github.com/wader/fq/pull/1585)
 - **jc** ★ 8.7k<br>Environment names that start with a digit in both crontab parsers. [#1122](https://github.com/kellyjonbrazil/jc/pull/1122)
 - **docx** ★ 6k<br>Context-aware `\dots` in the LaTeX math parser, matching KaTeX and MathJax. [#4130](https://github.com/dolanmiu/docx/pull/4130)
 
@@ -100,4 +116,4 @@ The map and the list update themselves every day from [GitHub search](https://gi
 
 ## Contact
 
-Telegram [@ws_zr](https://t.me/ws_zr) · [atlasmarket.uz](https://atlasmarket.uz)
+Telegram [@ws_zr](https://t.me/ws_zr) · [app.atlasmarket.uz](https://app.atlasmarket.uz) · [atlasmarket.uz](https://atlasmarket.uz)
