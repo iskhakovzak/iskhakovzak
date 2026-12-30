@@ -58,7 +58,7 @@ A CRM for companies that sell, ship and manufacture. The request, the invoice, t
 
 ## Open source
 
-So far <!-- count -->64<!-- /count --> of my pull requests are accepted in <!-- projects -->51<!-- /projects --> projects, <!-- ai -->11<!-- /ai --> of them in AI. TypeScript, JavaScript, Python, PHP, Go, Ruby, C and C++.
+So far <!-- count -->68<!-- /count --> of my pull requests are accepted in <!-- projects -->52<!-- /projects --> projects, <!-- ai -->11<!-- /ai --> of them in AI. TypeScript, JavaScript, Python, PHP, Go, Ruby, C and C++.
 
 <div>
 <picture>
@@ -80,10 +80,11 @@ So far <!-- count -->64<!-- /count --> of my pull requests are accepted in <!-- 
 - **react-hook-form** ★ 44k<br>Option resolution in the core of `useForm`, so wrappers can forward optional props and keep the defaults. [#14304](https://github.com/react-hook-form/react-hook-form/pull/14304)
 - **prompt-optimizer** ★ 44k<br>Lossless editing of multi-line prompt variables. [#428](https://github.com/linshenkx/prompt-optimizer/pull/428)
 
-<details><summary>43 more projects</summary>
+<details><summary>44 more projects</summary>
 
 - **black** ★ 42k<br>Grammar support for Python 3.15 unpacking in generators and dict comprehensions (PEP 798). [#6049](https://github.com/psf/black/pull/6049)
 - **croc** ★ 41k<br>Correct receive commands and links for transfers through a custom IPv6 relay. [#1593](https://github.com/schollz/croc/pull/1593)
+- **fiber** ★ 41k<br>Keep Set-Cookie lines apart in Append [#5319](https://github.com/gofiber/fiber/pull/5319)
 - **vuetify** ★ 41k<br>Text composition in `VOtpInput`, so one-time codes submit from mobile keyboards. [#23590](https://github.com/vuetifyjs/vuetify/pull/23590)
 - **seaweedfs** ★ 36k<br>Safe `fs.mv` and `fs.mkdir` for paths with a trailing slash, so no file is lost in a move. [#15053](https://github.com/seaweedfs/seaweedfs/pull/15053)
 - **kitty** ★ 36k<br>Ignore patterns that match exactly as Git does, with literal hyphens and POSIX classes. [#11286](https://github.com/kovidgoyal/kitty/pull/11286)
@@ -115,11 +116,11 @@ So far <!-- count -->64<!-- /count --> of my pull requests are accepted in <!-- 
 - **ddns-go** ★ 17k<br>Webhook reporting of successful DNS updates for the name.com provider. [#1804](https://github.com/jeessy2/ddns-go/pull/1804)
 - **electerm** ★ 16k<br>XMODEM retransmission of the last block, which prevents corrupted uploads over noisy serial lines. [#5180](https://github.com/electerm/electerm/pull/5180)
 - **whistle** ★ 15k<br>HTTP suffix ranges (`bytes=-N`) for local content, per RFC 9110. [#1402](https://github.com/avwo/whistle/pull/1402)
-- **PHP-CS-Fixer** ★ 13k<br>Operator line breaks that never change the meaning of the code. [#10228](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10228)
-- **rubocop** ★ 12k<br>Language server diagnostics for any file path, with spaces, brackets and non-ASCII letters included. [#16819](https://github.com/rubocop/rubocop/pull/16819)
+- **PHP-CS-Fixer** ★ 13k<br>\`ClassAttributesSeparationFixer\`, \`ModifierKeywordsFixer\`, \`SingleClassElementPerStatementFixer\` - handle names relative to the current namespace [#10232](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10232)<br>Operator line breaks that never change the meaning of the code. [#10228](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10228)
+- **rubocop** ★ 12k<br>Fix the LSP "Disable for this line" quick fix on lines that already have a directive [#16820](https://github.com/rubocop/rubocop/pull/16820)<br>Language server diagnostics for any file path, with spaces, brackets and non-ASCII letters included. [#16819](https://github.com/rubocop/rubocop/pull/16819)
 - **fq** ★ 10k<br>ASN.1 BER decoding of zero-length elements, so certificate requests are read to the end. [#1585](https://github.com/wader/fq/pull/1585)
 - **violentmonkey** ★ 9.4k<br>Internationalized domain names in userscript match rules. [#2812](https://github.com/violentmonkey/violentmonkey/pull/2812)
-- **pyTelegramBotAPI** ★ 8.8k<br>Serialization of button objects passed straight to the reply keyboard constructor. [#2691](https://github.com/eternnoir/pyTelegramBotAPI/pull/2691)
+- **pyTelegramBotAPI** ★ 8.8k<br>Return False from filters when a callback query has no data or message [#2692](https://github.com/eternnoir/pyTelegramBotAPI/pull/2692)<br>Serialization of button objects passed straight to the reply keyboard constructor. [#2691](https://github.com/eternnoir/pyTelegramBotAPI/pull/2691)
 - **jc** ★ 8.7k<br>Environment names that start with a digit in both crontab parsers. [#1122](https://github.com/kellyjonbrazil/jc/pull/1122)
 - **folium** ★ 7.4k<br>Plain text popups on GeoJson map layers. [#2574](https://github.com/python-visualization/folium/pull/2574)
 - **larastan** ★ 6.6k<br>Static analysis that understands conditional and bulk column changes in Laravel migrations. [#2726](https://github.com/larastan/larastan/pull/2726)<br>More precise static analysis of collection calls on Eloquent results. [#2725](https://github.com/larastan/larastan/pull/2725)
