@@ -109,7 +109,7 @@ A CRM for companies that sell, ship and manufacture. The request, the invoice, t
 
 ## Open source
 
-So far <!-- count -->107<!-- /count --> of my pull requests are accepted in <!-- projects -->82<!-- /projects --> projects, <!-- ai -->16<!-- /ai --> of them in AI. <!-- waiting -->192<!-- /waiting --> more are in review now. This is the whole map:
+So far <!-- count -->108<!-- /count --> of my pull requests are accepted in <!-- projects -->83<!-- /projects --> projects, <!-- ai -->17<!-- /ai --> of them in AI. <!-- waiting -->191<!-- /waiting --> more are in review now. This is the whole map:
 
 <div>
 <picture>
@@ -134,7 +134,7 @@ The languages of these projects, one brick for each project:
 <!-- list -->
 
 - **orca** ★ 228k<br>Bold italics from AI agents shown properly in Telegram and iMessage, without stray marks. [#99378](https://github.com/stablyai/orca/pull/99378)
-- **claw-code** ★ 194k<br>Keep the file extension given to /export [#4283](https://github.com/ultraworkers/claw-code/pull/4283)
+- **claw-code** ★ 194k<br>Conversations with an AI coding agent exported under the file name you typed, `.md` and `.json` included. [#4283](https://github.com/ultraworkers/claw-code/pull/4283)
 - **MoneyPrinterTurbo** ★ 151k<br>Sentence segmentation for Whisper captions: abbreviations, decimals and times stay whole in English, Chinese and Japanese. [#2088](https://github.com/harry0703/MoneyPrinterTurbo/pull/2088)
 - **claude-mem** ★ 124k<br>Archived Codex sessions included when the owner’s goals are collected. [#8713](https://github.com/thedotmack/claude-mem/pull/8713)<br>Separating agent-written prompts from the owner’s by decoding serialized tool calls correctly, Windows paths and Unicode escapes included. [#8521](https://github.com/thedotmack/claude-mem/pull/8521)
 - **ragflow** ★ 97k<br>BigQuery as a working data source for RAG: validation and row loading against the real Go client. [#24532](https://github.com/infiniflow/ragflow/pull/24532)
@@ -142,7 +142,7 @@ The languages of these projects, one brick for each project:
 - **Pake** ★ 64k<br>Custom tray icons packaged into the Windows installer. [#1499](https://github.com/tw93/Pake/pull/1499)
 - **Motrix** ★ 60k<br>Import of cURL commands with grouped options such as `-fsSL` and `-LO`. [#2692](https://github.com/agalwood/Motrix/pull/2692)
 
-<details><summary>74 more projects</summary>
+<details><summary>75 more projects</summary>
 
 - **3x-ui** ★ 52k<br>Client search by comment as well as e-mail, with a search box that fits all 14 languages. [#7913](https://github.com/MHSanaei/3x-ui/pull/7913)
 - **CowAgent** ★ 48k<br>Encoding detection in the agent’s web tool, so the model reads Shift_JIS and UTF-16 files as real text. [#4786](https://github.com/zhayujie/CowAgent/pull/4786)
@@ -191,13 +191,14 @@ The languages of these projects, one brick for each project:
 - **voice-changer** ★ 21k<br>Model identity in the voice engine: a new model never inherits the voice of a deleted one. [#1714](https://github.com/w-okada/voice-changer/pull/1714)
 - **FunASR** ★ 21k<br>Correct digit mapping in the scoring of speech recognition for the Fun-ASR-Nano model. [#4496](https://github.com/modelscope/FunASR/pull/4496)
 - **grpc-gateway** ★ 20k<br>Complete query parameters in generated OpenAPI specs when the body is a nested field. [#7959](https://github.com/grpc-ecosystem/grpc-gateway/pull/7959)
+- **kivy** ★ 19k<br>Finger moves and releases that reach the page being touched, so drawing works inside a swipeable layout. [#9780](https://github.com/kivy/kivy/pull/9780)
 - **Nim** ★ 18k<br>Word wrapping in the standard library without a stray first line break. [#27190](https://github.com/nim-lang/Nim/pull/27190)
 - **apprise** ★ 18k<br>HTML conversion for messages without a `<body>` tag, for ntfy, Gotify and Discord. [#2109](https://github.com/caronc/apprise/pull/2109)
 - **openidea** ★ 18k<br>Full decoding of Go, Python and Ruby string escapes in the debugger. [#15282](https://github.com/l0ng-ai/openidea/pull/15282)
 - **ImageMagick** ★ 18k<br>Correct color handling when a frame is added to a grayscale image, in the C core. [#9351](https://github.com/ImageMagick/ImageMagick/pull/9351)
 - **sweetalert2** ★ 18k<br>The same validation flow for the deny button as for confirm. [#2998](https://github.com/sweetalert2/sweetalert2/pull/2998)
 - **ddns-go** ★ 17k<br>Webhook reporting of successful DNS updates for the name.com provider. [#1804](https://github.com/jeessy2/ddns-go/pull/1804)
-- **websocketd** ★ 17k<br>Log everything a program writes to stderr as it exits [#488](https://github.com/joewalnes/websocketd/pull/488)
+- **websocketd** ★ 17k<br>The last error lines of a program kept in the log, even when it exits right after writing them. [#488](https://github.com/joewalnes/websocketd/pull/488)
 - **electerm** ★ 16k<br>XMODEM retransmission of the last block, which prevents corrupted uploads over noisy serial lines. [#5180](https://github.com/electerm/electerm/pull/5180)
 - **whistle** ★ 15k<br>HTTP suffix ranges (`bytes=-N`) for local content, per RFC 9110. [#1402](https://github.com/avwo/whistle/pull/1402)
 - **druid** ★ 14k<br>`NULL` kept by `TIME_FLOOR` and `TIME_CEIL` when the period or time zone comes from a column. [#21375](https://github.com/apache/druid/pull/21375)

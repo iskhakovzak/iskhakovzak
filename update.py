@@ -23,7 +23,7 @@ AI = {"harry0703/MoneyPrinterTurbo", "thedotmack/claude-mem", "zhayujie/CowAgent
       "Yeachan-Heo/oh-my-codex", "modelscope/FunASR", "jarrodwatts/claude-hud", "chidiwilliams/buzz",
       "infiniflow/ragflow", "micro/go-micro", "l0ng-ai/openidea",
       "HKUDS/RAG-Anything", "w-okada/voice-changer", "harvard-edge/cs249r_book",
-      "OthmanAdi/planning-with-files", "stablyai/orca"}
+      "OthmanAdi/planning-with-files", "stablyai/orca", "ultraworkers/claw-code"}
 README = Path(__file__).with_name("README.md")
 QUERY = """query($q: String!, $after: String) {
   search(query: $q, type: ISSUE, first: 100, after: $after) {

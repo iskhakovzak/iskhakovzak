@@ -103,5 +103,8 @@
   "filamentphp/filament#21628": "Empty rich content rendered as an empty string instead of a crashed page.",
   "OthmanAdi/planning-with-files#437": "Separate plans for tasks named in non-Latin scripts in the Hermes agent plugin.",
   "twigphp/Twig#5169": "Number and currency filters that take `null` without a PHP deprecation.",
-  "stablyai/orca#99378": "Bold italics from AI agents shown properly in Telegram and iMessage, without stray marks."
+  "stablyai/orca#99378": "Bold italics from AI agents shown properly in Telegram and iMessage, without stray marks.",
+  "ultraworkers/claw-code#4283": "Conversations with an AI coding agent exported under the file name you typed, `.md` and `.json` included.",
+  "joewalnes/websocketd#488": "The last error lines of a program kept in the log, even when it exits right after writing them.",
+  "kivy/kivy#9780": "Finger moves and releases that reach the page being touched, so drawing works inside a swipeable layout."
 }
