@@ -1,154 +1,172 @@
-<div>
+<p>
 <picture>
   <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/header-phone-dark.svg">
   <source media="(max-width: 900px)" srcset="assets/header-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
   <img src="assets/header-light.svg" width="100%" alt="WS_ZR, in letters made of code from my accepted pull requests. Senior Software Engineer, AI Expert">
 </picture>
-</div>
+</p>
 
-<div>
+<p>
 <picture>
   <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/board-phone-dark.svg">
   <source media="(max-width: 900px)" srcset="assets/board-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/board-dark.svg">
   <img src="assets/board-light.svg" width="100%" alt="A split-flap board with the projects that accepted my code last: name, language and stars. All of them are in the list below.">
 </picture>
-</div>
+</p>
 
 ### I design AI systems and build the whole product around them.
 
-Agents, data, backend, interface, servers: I take a product from the first schema to production. I have been building software for 9 years and working with AI for the last 5, and have been a ChatGPT beta tester since 2022.
+Agents, data, backend, interface, servers: I take a product from the first schema to production.
 
 On GitHub for 7 years. My first account is lost, so the history here starts in 2025.
 
-## The whole stack
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-stack-dark.svg"><img src="assets/title-stack-light.svg" width="288" alt="The whole stack"></picture></h2>
 
 A request comes in at the top and lands on every layer on its way down. I work on all five.
 
-<div>
+<p>
 <picture>
   <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/stack-phone-dark.svg">
   <source media="(max-width: 900px)" srcset="assets/stack-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" width="100%" alt="My technologies as a staircase, a step for each layer. Interface: React, Next.js, TypeScript, JavaScript, Vite, Tailwind, Capacitor. Services: Python, FastAPI, Node.js, Hono, Express, Rust, Go, PHP. AI: Claude, OpenAI, MCP, LangChain, PyTorch, Hugging Face. Data: PostgreSQL, Redis, MongoDB, Drizzle. Cloud: Docker, Kubernetes, Terraform, Actions, AWS, Azure, Google Cloud, Cloudflare, Linux.">
+  <img src="assets/stack-light.svg" width="100%" alt="My technologies, a step for each layer. Interface: React, Next.js, TypeScript, JavaScript, Vite, Tailwind, Capacitor. Services: Python, FastAPI, Node.js, Hono, Express, Rust, Go, PHP. AI: Claude, OpenAI, MCP, LangChain, PyTorch, Hugging Face. Data: PostgreSQL, Redis, MongoDB, Drizzle. Cloud: Docker, Kubernetes, Terraform, Actions, AWS, Azure, Google Cloud, Cloudflare, Linux.">
 </picture>
-</div>
+</p>
 
-Beyond the staircase: agents with tools and approvals, search over documents, voice calls, Android and iOS, encrypted backups and health monitoring. Integrations with Telegram, WhatsApp, Instagram, telephony, Payme, Click, YooKassa and e-invoicing.
+Beyond these: agents with tools and approvals, search over documents, voice calls, Android and iOS, encrypted backups and health monitoring. Integrations with Telegram, WhatsApp, Instagram, telephony, Payme, Click, YooKassa and e‑invoicing.
 
-## Products
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-products-dark.svg"><img src="assets/title-products-light.svg" width="165" alt="Products"></picture></h2>
 
-Five products, and AI works inside every one of them.
+Five products, and AI works inside every one of them. In the drawings its part is red.
 
-### [WS Office](https://app.atlasmarket.uz)
+<h3><a href="https://app.atlasmarket.uz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/name-ws-office-dark.svg"><img src="assets/name-ws-office-light.svg" width="237" alt="WS Office, app.atlasmarket.uz"></picture></a></h3>
 
 AI employees for small businesses. They answer clients in every messenger and on the phone, book, sell and send the payment link, on one database with the CRM.
 
-**AI inside:** Claude does the thinking, and any spending or public post waits for a person’s approval. The office is also an MCP server, so other AI assistants can run it.
+<img src="assets/ai.svg" width="34" align="absmiddle" alt="AI inside:"> Claude does the thinking, and any spending or public post waits for a person’s approval. The office is also an MCP server, so other AI assistants can run it.
 
-<div>
+<p>
 <a href="https://app.atlasmarket.uz"><picture>
   <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/ws-office-phone-dark.webp">
   <source media="(max-width: 900px)" srcset="assets/ws-office-phone-light.webp">
   <source media="(prefers-color-scheme: dark)" srcset="assets/ws-office-dark.webp">
   <img src="assets/ws-office-light.webp" width="100%" alt="WS Office with demo data: an AI employee named Nova sells headphones in Uzbek in a chat, and the lead board on a phone.">
 </picture></a>
-</div>
+</p>
 
 The screens show demo data: the AI employee sells in Uzbek, agrees on delivery and offers ways to pay. This is what happens behind each message:
 
-<div>
+<p>
 <picture>
   <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/agent-phone-dark.svg">
   <source media="(max-width: 900px)" srcset="assets/agent-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/agent-dark.svg">
   <img src="assets/agent-light.svg" width="100%" alt="A message from Telegram, WhatsApp, Instagram or a phone call reaches the AI employee. It reads the conversation, searches company knowledge and works through its tools: free slots, booking, lead in CRM, payment link. Then it answers, asks for approval or hands over to a person.">
 </picture>
-</div>
+</p>
 
-### [Atlas Market](https://atlasmarket.uz)
+<h3><a href="https://atlasmarket.uz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/name-atlas-dark.svg"><img src="assets/name-atlas-light.svg" width="242" alt="Atlas Market, atlasmarket.uz"></picture></a></h3>
 
 A marketplace that opens 230+ stores in the US, Europe and China to Uzbekistan. The customer pastes a product link and gets a full bill in soums: price, delivery, customs and tax. Atlas buys the item and brings it to Tashkent.
 
-**AI inside:** in support, Claude can draft the reply for the operator or take a simple question itself, while money, refunds and complaints always go to a person. An open MCP server at `atlasmarket.uz/api/mcp` lets AI assistants total up an order draft.
+<img src="assets/ai.svg" width="34" align="absmiddle" alt="AI inside:"> In support, Claude can draft the reply for the operator or take a simple question itself, while money, refunds and complaints always go to a person. An open MCP server at `atlasmarket.uz/api/mcp` lets AI assistants total up an order draft.
 
-<div>
+<p>
 <a href="https://atlasmarket.uz"><picture>
   <source media="(max-width: 900px)" srcset="assets/atlas-phone.webp">
   <img src="assets/atlas.webp" width="100%" alt="Atlas Market: a field for a product link and an itemised bill in soums">
 </picture></a>
-</div>
+</p>
 
-### [BAESILVY FIT](https://baesilvy.com)
+<h3><a href="https://baesilvy.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/name-baesilvy-dark.svg"><img src="assets/name-baesilvy-light.svg" width="242" alt="BAESILVY FIT, baesilvy.com"></picture></a></h3>
 
 An online fitness course with its own storefront and its own app. The site sells the course, in full or in three payments. The training happens in a [Telegram Mini App](https://t.me/baesilvy_fit_bot): 18 workouts by week, a food diary with local recipes, quests and a participants’ chat. In Russian, Uzbek and English.
 
-**AI inside:** a coach on Claude answers around the clock about the programme, technique and the app, in the language of the question. Pain, injuries and health go to a human coach.
+<img src="assets/ai.svg" width="34" align="absmiddle" alt="AI inside:"> A coach on Claude answers around the clock about the programme, technique and the app, in the language of the question. Pain, injuries and health go to a human coach.
 
-<div>
+<p>
 <a href="https://baesilvy.com"><picture>
   <source media="(max-width: 900px)" srcset="assets/baesilvy-today-phone.webp">
   <img src="assets/baesilvy-today.webp" width="100%" alt="BAESILVY FIT: the home page of the course and the Today screen of the app with the next workout, shown with a test account">
 </picture></a>
-</div>
+</p>
 
 A second Mini App of the brand, [for fans](https://t.me/baesilvy_bot), opens soon: gifts, a wishlist and a monthly rating.
 
-### [WS_LEXX](https://github.com/iskhakovzak/WS_LEXX-public)
+<h3><a href="https://github.com/iskhakovzak/WS_LEXX-public"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/name-lexx-dark.svg"><img src="assets/name-lexx-light.svg" width="220" alt="WS_LEXX, source on GitHub"></picture></a></h3>
 
 The operating platform of a prop trading desk: trade journal, playbook, performance analytics, live sessions and an options calculator. In Russian, English and Uzbek.
 
-**AI inside:** Claude reviews each trade against a snapshot of the market.
+<img src="assets/ai.svg" width="34" align="absmiddle" alt="AI inside:"> Claude goes over every trade: it compares it with the market of that day, the trader’s own statistics and the playbook, gives a grade and says what to do next time.
 
-### WS_CRM
+<p>
+<picture>
+  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/lexx-phone-dark.svg">
+  <source media="(max-width: 900px)" srcset="assets/lexx-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/lexx-dark.svg">
+  <img src="assets/lexx-light.svg" width="100%" alt="An example. A red plane goes over the chart of a finished trade from entry to exit. Claude checks the market that day, your own statistics, your playbook, risk and emotions, and gives a grade from A to F with strengths, mistakes and what to do next time.">
+</picture>
+</p>
 
-A CRM for companies that sell, ship and manufacture. The request, the invoice, the payment and the shipment are one flow, with telephony, messengers, e-invoicing and local taxes built in.
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/name-crm-dark.svg"><img src="assets/name-crm-light.svg" width="219" alt="WS_CRM, private repository"></picture></h3>
 
-**AI inside:** Claude answers clients in chats and hands over to a manager when one is needed. It also turns a plain message to the staff bot into a deal, a task or an invoice, fills in product cards and writes client summaries.
+A CRM for companies that sell, ship and manufacture. The request, the invoice, the payment and the shipment are one flow, with telephony, messengers, e‑invoicing and local taxes built in.
 
-## Open source
+<img src="assets/ai.svg" width="34" align="absmiddle" alt="AI inside:"> Claude answers clients in chats and hands over to a manager when one is needed. It also turns a plain message to the staff bot into a deal, a task or an invoice, fills in product cards and writes client summaries.
 
-So far <!-- count -->108<!-- /count --> of my pull requests are accepted in <!-- projects -->83<!-- /projects --> projects, <!-- ai -->17<!-- /ai --> of them in AI. <!-- waiting -->191<!-- /waiting --> more are in review now. This is the whole map:
+<p>
+<picture>
+  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/crm-phone-dark.svg">
+  <source media="(max-width: 900px)" srcset="assets/crm-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/crm-dark.svg">
+  <img src="assets/crm-light.svg" width="100%" alt="One flow on five keys: a message, which Claude reads, then the deal, the invoice, the payment and the shipment.">
+</picture>
+</p>
 
-<div>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-source-dark.svg"><img src="assets/title-source-light.svg" width="217" alt="Open source"></picture></h2>
+
+So far <!-- count -->109<!-- /count --> of my pull requests are accepted in <!-- projects -->84<!-- /projects --> projects, <!-- ai -->17<!-- /ai --> of them in AI. <!-- waiting -->191<!-- /waiting --> more are in review now. Every project is a key here, pressed in the order in which my code was accepted:
+
+<p>
 <picture>
   <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/projects-phone-dark.svg">
   <source media="(max-width: 900px)" srcset="assets/projects-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg">
-  <img src="assets/projects-light.svg" width="100%" alt="Map of the open-source projects with my code, sized by GitHub stars. The same projects are listed below.">
+  <img src="assets/projects-light.svg" width="100%" alt="The open-source projects with my code as the keys of a keyboard: the larger the key, the more GitHub stars, and the higher, the more accepted pull requests. AI projects are red. The same projects are listed below.">
 </picture>
-</div>
+</p>
 
-The languages of these projects, one brick for each project:
+And the languages they are written in:
 
-<div>
+<p>
 <picture>
   <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/languages-phone-dark.svg">
   <source media="(max-width: 900px)" srcset="assets/languages-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
-  <img src="assets/languages-light.svg" width="100%" alt="Towers of bricks, one tower for each programming language of the projects that accepted my code.">
+  <img src="assets/languages-light.svg" width="100%" alt="Towers of bricks, one tower for each programming language of the projects that accepted my code, a brick for each project.">
 </picture>
-</div>
+</p>
 
 <!-- list -->
 
-- **orca** ★ 228k<br>Bold italics from AI agents shown properly in Telegram and iMessage, without stray marks. [#99378](https://github.com/stablyai/orca/pull/99378)
-- **claw-code** ★ 194k<br>Conversations with an AI coding agent exported under the file name you typed, `.md` and `.json` included. [#4283](https://github.com/ultraworkers/claw-code/pull/4283)
-- **MoneyPrinterTurbo** ★ 151k<br>Sentence segmentation for Whisper captions: abbreviations, decimals and times stay whole in English, Chinese and Japanese. [#2088](https://github.com/harry0703/MoneyPrinterTurbo/pull/2088)
-- **claude-mem** ★ 124k<br>Archived Codex sessions included when the owner’s goals are collected. [#8713](https://github.com/thedotmack/claude-mem/pull/8713)<br>Separating agent-written prompts from the owner’s by decoding serialized tool calls correctly, Windows paths and Unicode escapes included. [#8521](https://github.com/thedotmack/claude-mem/pull/8521)
-- **ragflow** ★ 97k<br>BigQuery as a working data source for RAG: validation and row loading against the real Go client. [#24532](https://github.com/infiniflow/ragflow/pull/24532)
+- **orca** ★ 228k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Bold italics from AI agents shown properly in Telegram and iMessage, without stray marks. [#99378](https://github.com/stablyai/orca/pull/99378)
+- **claw-code** ★ 194k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Conversations with an AI coding agent exported under the file name you typed, `.md` and `.json` included. [#4283](https://github.com/ultraworkers/claw-code/pull/4283)
+- **MoneyPrinterTurbo** ★ 151k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Sentence segmentation for Whisper captions: abbreviations, decimals and times stay whole in English, Chinese and Japanese. [#2088](https://github.com/harry0703/MoneyPrinterTurbo/pull/2088)
+- **claude-mem** ★ 124k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Archived Codex sessions included when the owner’s goals are collected. [#8713](https://github.com/thedotmack/claude-mem/pull/8713)<br>Separating agent-written prompts from the owner’s by decoding serialized tool calls correctly, Windows paths and Unicode escapes included. [#8521](https://github.com/thedotmack/claude-mem/pull/8521)
+- **ragflow** ★ 97k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>BigQuery as a working data source for RAG: validation and row loading against the real Go client. [#24532](https://github.com/infiniflow/ragflow/pull/24532)
 - **memos** ★ 65k<br>Tag filters that work with invisible Unicode characters, such as the joiners in Persian. [#6980](https://github.com/usememos/memos/pull/6980)
 - **Pake** ★ 64k<br>Custom tray icons packaged into the Windows installer. [#1499](https://github.com/tw93/Pake/pull/1499)
 - **Motrix** ★ 60k<br>Import of cURL commands with grouped options such as `-fsSL` and `-LO`. [#2692](https://github.com/agalwood/Motrix/pull/2692)
 
-<details><summary>75 more projects</summary>
+<details><summary>76 more projects</summary>
 
 - **3x-ui** ★ 52k<br>Client search by comment as well as e-mail, with a search box that fits all 14 languages. [#7913](https://github.com/MHSanaei/3x-ui/pull/7913)
-- **CowAgent** ★ 48k<br>Encoding detection in the agent’s web tool, so the model reads Shift_JIS and UTF-16 files as real text. [#4786](https://github.com/zhayujie/CowAgent/pull/4786)
+- **CowAgent** ★ 48k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Encoding detection in the agent’s web tool, so the model reads Shift_JIS and UTF-16 files as real text. [#4786](https://github.com/zhayujie/CowAgent/pull/4786)
 - **jest** ★ 45k<br>Aligned output of tables, objects and stacks inside `console.group()`. [#16955](https://github.com/jestjs/jest/pull/16955)
 - **react-hook-form** ★ 44k<br>Option resolution in the core of `useForm`, so wrappers can forward optional props and keep the defaults. [#14304](https://github.com/react-hook-form/react-hook-form/pull/14304)
-- **prompt-optimizer** ★ 44k<br>One shared length limit for prompt variables, so long values can be saved. [#429](https://github.com/linshenkx/prompt-optimizer/pull/429)<br>Lossless editing of multi-line prompt variables. [#428](https://github.com/linshenkx/prompt-optimizer/pull/428)
+- **prompt-optimizer** ★ 44k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>One shared length limit for prompt variables, so long values can be saved. [#429](https://github.com/linshenkx/prompt-optimizer/pull/429)<br>Lossless editing of multi-line prompt variables. [#428](https://github.com/linshenkx/prompt-optimizer/pull/428)
 - **black** ★ 42k<br>Grammar support for Python 3.15 unpacking in generators and dict comprehensions (PEP 798). [#6049](https://github.com/psf/black/pull/6049)
 - **croc** ★ 41k<br>Correct receive commands and links for transfers through a custom IPv6 relay. [#1593](https://github.com/schollz/croc/pull/1593)
 - **fiber** ★ 41k<br>Separate `Set-Cookie` lines in `Append`, so clients keep every cookie. [#5319](https://github.com/gofiber/fiber/pull/5319)
@@ -162,20 +180,21 @@ The languages of these projects, one brick for each project:
 - **zxing** ★ 34k<br>QR codes for e-mail and SMS read with field names in any letter case, as the RFCs require. [#2265](https://github.com/zxing/zxing/pull/2265)
 - **learnGitBranching** ★ 34k<br>`git checkout -` that follows real Git after a rebase or a deleted branch. [#1570](https://github.com/pcottle/learnGitBranching/pull/1570)<br>Amending merge commits in the Git engine with every parent kept, as real Git does. [#1568](https://github.com/pcottle/learnGitBranching/pull/1568)
 - **glances** ★ 34k<br>Server list columns for Windows drives and Linux interface aliases. [#4059](https://github.com/nicolargo/glances/pull/4059)
-- **oh-my-codex** ★ 34k<br>Exact Git status parsing behind the automatic checkpoints of agent teams. [#5080](https://github.com/Yeachan-Heo/oh-my-codex/pull/5080)
+- **oh-my-codex** ★ 34k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Exact Git status parsing behind the automatic checkpoints of agent teams. [#5080](https://github.com/Yeachan-Heo/oh-my-codex/pull/5080)
 - **vue-vben-admin** ★ 34k<br>Pinned tabs that stay open when a route reaches its tab limit. [#8612](https://github.com/vbenjs/vue-vben-admin/pull/8612)
 - **filament** ★ 32k<br>Empty rich content rendered as an empty string instead of a crashed page. [#21628](https://github.com/filamentphp/filament/pull/21628)
 - **jumpserver** ★ 32k<br>Lossless CSV import in UTF-8 and GBK, down to the last character. [#18697](https://github.com/jumpserver/jumpserver/pull/18697)
 - **symfony** ★ 31k<br>Console table titles whose style ends with the title, even when it is cut to fit. [#71169](https://github.com/symfony/symfony/pull/71169)<br>Money fields that survive page encodings without the currency’s characters. [#71157](https://github.com/symfony/symfony/pull/71157)<br>Currency symbols with a space inside, such as `F CFA`, shown in money fields. [#71151](https://github.com/symfony/symfony/pull/71151)<br>Trailing slashes matched the same way for required route parameters such as `{!path}`. [#71150](https://github.com/symfony/symfony/pull/71150)<br>More accurate English, French and Spanish plurals in the String component. [#71049](https://github.com/symfony/symfony/pull/71049)<br>Lossless export of exception chains in VarExporter, used by the file caches. [#71038](https://github.com/symfony/symfony/pull/71038)<br>Complete ASCII transliteration of Serbian, Thai and Urdu letters for slugs. [#71035](https://github.com/symfony/symfony/pull/71035)<br>Case-insensitive `startsWith()` and `endsWith()` that compare by code points, not bytes. [#71033](https://github.com/symfony/symfony/pull/71033)<br>Unicode-aware word boundaries in `title()`. [#71031](https://github.com/symfony/symfony/pull/71031)<br>Correct void elements in the HTML output of the pseudo-localization translator. [#71029](https://github.com/symfony/symfony/pull/71029)<br>Unicode-aware `camel()`, `pascal()`, `snake()` and `kebab()` in the String component. [#71027](https://github.com/symfony/symfony/pull/71027)<br>URL validation for scripts with combining marks, such as Thai, Hindi and Arabic. [#71018](https://github.com/symfony/symfony/pull/71018)
-- **cs249r_book** ★ 30k<br>Completion dates for course modules, recorded and synced in Harvard’s TinyTorch. [#2262](https://github.com/harvard-edge/cs249r_book/pull/2262)
+- **cs249r_book** ★ 30k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Completion dates for course modules, recorded and synced in Harvard’s TinyTorch. [#2262](https://github.com/harvard-edge/cs249r_book/pull/2262)
 - **gopeed** ★ 30k<br>Download names decoded from GBK, Shift_JIS and other charsets. [#1894](https://github.com/GopeedLab/gopeed/pull/1894)
-- **claude-hud** ★ 29k<br>Complete Git file counts in the status line of Claude Code, intent-to-add files and renames included. [#935](https://github.com/jarrodwatts/claude-hud/pull/935)
-- **planning-with-files** ★ 28k<br>Separate plans for tasks named in non-Latin scripts in the Hermes agent plugin. [#437](https://github.com/OthmanAdi/planning-with-files/pull/437)
+- **claude-hud** ★ 29k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Complete Git file counts in the status line of Claude Code, intent-to-add files and renames included. [#935](https://github.com/jarrodwatts/claude-hud/pull/935)
+- **planning-with-files** ★ 28k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Separate plans for tasks named in non-Latin scripts in the Hermes agent plugin. [#437](https://github.com/OthmanAdi/planning-with-files/pull/437)
 - **Wox** ★ 27k<br>Significant-digit formatting in the currency and unit converter, down to fractions of a bitcoin. [#4928](https://github.com/Wox-launcher/Wox/pull/4928)
 - **calibre** ★ 26k<br>Full identifier support when metadata is written to HTMLZ and TXTZ books, on par with EPUB. [#3713](https://github.com/kovidgoyal/calibre/pull/3713)
 - **Babylon.js** ★ 26k<br>OBJ model parsing that accepts any whitespace between values, tabs included. [#19648](https://github.com/BabylonJS/Babylon.js/pull/19648)
 - **pulumi** ★ 26k<br>Unicode-safe truncation of long values in diffs and stack outputs. [#26390](https://github.com/pulumi/pulumi/pull/26390)
-- **RAG-Anything** ★ 25k<br>Reasoning-model output handling: drafts inside `<think>` never reach the knowledge base. [#655](https://github.com/HKUDS/RAG-Anything/pull/655)
+- **RAG-Anything** ★ 25k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Reasoning-model output handling: drafts inside `<think>` never reach the knowledge base. [#655](https://github.com/HKUDS/RAG-Anything/pull/655)
+- **nsq** ★ 25k<br>64-bit ids that survive JSON filtering between message queues, with every digit kept. [#1567](https://github.com/nsqio/nsq/pull/1567)
 - **homebridge** ★ 25k<br>Port validation for child bridges, so accessories never compete for the same port. [#4091](https://github.com/homebridge/homebridge/pull/4091)
 - **coc.nvim** ★ 25k<br>Snippet transforms that keep every regex flag and option when an update is cancelled. [#5844](https://github.com/neoclide/coc.nvim/pull/5844)
 - **skywalking** ★ 25k<br>OpenAPI endpoint grouping for paths that start with a variable. [#14587](https://github.com/apache/skywalking/pull/14587)
@@ -183,18 +202,18 @@ The languages of these projects, one brick for each project:
 - **air** ★ 24k<br>File watching for build rules in directories outside the main walk. [#1016](https://github.com/air-verse/air/pull/1016)
 - **akshare** ★ 24k<br>Correct trading dates for the Shanghai gold and silver benchmark prices. [#7553](https://github.com/akfamily/akshare/pull/7553)
 - **witr** ★ 23k<br>Process tracing that recognizes Nushell, Elvish, Xonsh, mksh and PowerShell. [#304](https://github.com/pranshuparmar/witr/pull/304)
-- **buzz** ★ 23k<br>Title-based names for transcripts and AI summaries of links, so batch imports keep every file. [#1809](https://github.com/chidiwilliams/buzz/pull/1809)
+- **buzz** ★ 23k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Title-based names for transcripts and AI summaries of links, so batch imports keep every file. [#1809](https://github.com/chidiwilliams/buzz/pull/1809)
 - **fasthttp** ★ 23k<br>Range requests for empty files that no longer fail with a 416. [#2832](https://github.com/valyala/fasthttp/pull/2832)
 - **SingleFile** ★ 23k<br>Exact file names for uploads to Google Drive, Dropbox, S3 and MCP servers. [#2115](https://github.com/gildas-lormeau/SingleFile/pull/2115)<br>Fault isolation in the rules engine, so one invalid pattern cannot stop every save. [#2114](https://github.com/gildas-lormeau/SingleFile/pull/2114)
-- **go-micro** ★ 23k<br>Consistent config state across sync, load and live source changes. [#5167](https://github.com/micro/go-micro/pull/5167)
+- **go-micro** ★ 23k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Consistent config state across sync, load and live source changes. [#5167](https://github.com/micro/go-micro/pull/5167)
 - **PHPMailer** ★ 22k<br>Safe encoding of calendar invitations with long lines. [#3464](https://github.com/PHPMailer/PHPMailer/pull/3464)<br>Case-insensitive selection of the headers signed with DKIM. [#3463](https://github.com/PHPMailer/PHPMailer/pull/3463)<br>SMTPUTF8 negotiated for each message on a reused SMTP connection. [#3462](https://github.com/PHPMailer/PHPMailer/pull/3462)
-- **voice-changer** ★ 21k<br>Model identity in the voice engine: a new model never inherits the voice of a deleted one. [#1714](https://github.com/w-okada/voice-changer/pull/1714)
-- **FunASR** ★ 21k<br>Correct digit mapping in the scoring of speech recognition for the Fun-ASR-Nano model. [#4496](https://github.com/modelscope/FunASR/pull/4496)
+- **voice-changer** ★ 21k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Model identity in the voice engine: a new model never inherits the voice of a deleted one. [#1714](https://github.com/w-okada/voice-changer/pull/1714)
+- **FunASR** ★ 21k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Correct digit mapping in the scoring of speech recognition for the Fun-ASR-Nano model. [#4496](https://github.com/modelscope/FunASR/pull/4496)
 - **grpc-gateway** ★ 20k<br>Complete query parameters in generated OpenAPI specs when the body is a nested field. [#7959](https://github.com/grpc-ecosystem/grpc-gateway/pull/7959)
 - **kivy** ★ 19k<br>Finger moves and releases that reach the page being touched, so drawing works inside a swipeable layout. [#9780](https://github.com/kivy/kivy/pull/9780)
 - **Nim** ★ 18k<br>Word wrapping in the standard library without a stray first line break. [#27190](https://github.com/nim-lang/Nim/pull/27190)
 - **apprise** ★ 18k<br>HTML conversion for messages without a `<body>` tag, for ntfy, Gotify and Discord. [#2109](https://github.com/caronc/apprise/pull/2109)
-- **openidea** ★ 18k<br>Full decoding of Go, Python and Ruby string escapes in the debugger. [#15282](https://github.com/l0ng-ai/openidea/pull/15282)
+- **openidea** ★ 18k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Full decoding of Go, Python and Ruby string escapes in the debugger. [#15282](https://github.com/l0ng-ai/openidea/pull/15282)
 - **ImageMagick** ★ 18k<br>Correct color handling when a frame is added to a grayscale image, in the C core. [#9351](https://github.com/ImageMagick/ImageMagick/pull/9351)
 - **sweetalert2** ★ 18k<br>The same validation flow for the deny button as for confirm. [#2998](https://github.com/sweetalert2/sweetalert2/pull/2998)
 - **ddns-go** ★ 17k<br>Webhook reporting of successful DNS updates for the name.com provider. [#1804](https://github.com/jeessy2/ddns-go/pull/1804)
@@ -224,14 +243,18 @@ The languages of these projects, one brick for each project:
 
 <!-- /list -->
 
-The letters at the top, the board, the map, the towers, the list and the stars by the button update themselves every three hours from [GitHub search](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aiskhakovzak+-user%3Aiskhakovzak&type=pullrequests).
-
-## The red button
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-button-dark.svg"><img src="assets/title-button-light.svg" width="270" alt="The red button"></picture></h2>
 
 Press it, submit the form that opens, and you are counted within a few minutes. One press per person.
 
+<p>
 <a href="https://github.com/iskhakovzak/iskhakovzak/issues/new?title=Press%20the%20red%20button&body=Submit%20this%20form%20as%20it%20is%2C%20and%20your%20press%20is%20counted."><picture><source media="(max-width: 900px)" srcset="assets/press-phone.svg"><img src="assets/press.svg" width="100%" alt="A red button next to the exact number of stars on the projects with my code. Below: how many people have pressed the button."></picture></a>
+</p>
 
-## Contact
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-contact-dark.svg"><img src="assets/title-contact-light.svg" width="147" alt="Contact"></picture></h2>
 
-<a href="https://t.me/ws_zr"><img src="assets/key-telegram.svg" width="260" alt="Telegram: @ws_zr"></a> <a href="https://app.atlasmarket.uz"><img src="assets/key-ws-office.svg" width="260" alt="WS Office: app.atlasmarket.uz"></a> <a href="https://atlasmarket.uz"><img src="assets/key-atlas.svg" width="260" alt="Atlas Market: atlasmarket.uz"></a>
+<p>
+<a href="https://t.me/ws_zr"><picture><source media="(max-width: 900px)" srcset="assets/contact-phone.svg"><img src="assets/contact.svg" width="100%" alt="Write to me on Telegram: @ws_zr"></picture></a>
+</p>
+
+Apart from the screenshots, every picture here is drawn by <!-- lines -->1,520<!-- /lines --> lines of Python in [this repository](https://github.com/iskhakovzak/iskhakovzak). The numbers come from [GitHub search](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aiskhakovzak+-user%3Aiskhakovzak&type=pullrequests) every three hours.

@@ -33,9 +33,9 @@ def draw(count):
     for phone in (False, True):
         width, height = (340, 262) if phone else (800, 212)
         p = Sheet(width, "dark")
-        p.c.update(face="#f0f3f6", low="#9198a1", digit="#ff6a55")
-        p.items.append(f'<rect width="{width}" height="{height}" rx="12" fill="#05070a"/>'
-                       f'<rect width="{width}" height="{height - 8}" rx="12" fill="#14181d"/>')
+        p.c.update(face="#f0f3f6", low="#9198a1", digit="#f0f3f6")
+        p.items.append(f'<rect width="{width}" height="{height}" rx="10" fill="#05070a"/>'
+                       f'<rect width="{width}" height="{height - 7}" rx="10" fill="#14181d"/>')
         # the flaps, with a wider gap before every three digits
         left, top, room = (20, 44, 300) if phone else (248, 50, 524)
         wide = 8 if phone else 16

@@ -1,10 +1,13 @@
 """Draws the technologies as a staircase: a step for each layer, and one request that jumps down through all of them.
 
+The step of AI is red, as everything on the page that AI does.
+
 The logos in logos.json come from Simple Icons (CC0). Run after a change: python stairs.py
 """
 import json
 
 from draw import ADV, OUT, THEMES, Sheet
+from iso import C, LEFT, RIGHT, S, TOP, Space, on, shade, write
 
 LOGOS = json.loads((OUT / "logos.json").read_text(encoding="utf-8"))
 LAYERS = [
@@ -16,30 +19,7 @@ LAYERS = [
 ]
 ROUTE = [1, 1, 0, 0, 1]  # the technology of each layer that the request lands on
 STONE = {"light": ("#f1f4f7", "#dde3e9", "#c9d1d9"), "dark": ("#262c34", "#1a1f26", "#12161b")}
-C, S = 3 ** .5 / 2, .5  # isometric axes: x goes right and down, y goes left and down
-
-
-def shade(color, k):
-    return "#" + "".join(f"{round(int(color[i:i + 2], 16) * k):02x}" for i in (0, 2, 4))
-
-
-def on(color):
-    r, g, b = (int(color[i:i + 2], 16) for i in (0, 2, 4))
-    return "#ffffff" if .299 * r + .587 * g + .114 * b < 165 else "#1f2328"
-
-
-def write(sheet, string, size, weight, fill, matrix, middle=False):
-    """A line of text laid on a surface."""
-    uses, x = [], -len(string) * ADV * 50 if middle else 0
-    sheet.text(string, 0, 0, size, "ink", weight)  # registers the letters
-    sheet.items.pop()
-    for i, ch in enumerate(string):
-        if ch != " ":
-            uses.append(f'<use href="#{weight}{ord(ch)}" x="{x + i * ADV * 100:.1f}"/>')
-    k = size / 100
-    a, b, c, d, e, f = matrix
-    return (f'<g fill="{fill}" transform="matrix({a * k:.4f} {b * k:.4f} {c * k:.4f} {d * k:.4f} {e:.1f} {f:.1f})">'
-            f'{"".join(uses)}</g>')
+RED = ("#d92d1a", "#a82214", "#7d180d")
 
 
 def logo(sheet, name, size, fill, matrix):
@@ -59,44 +39,33 @@ def isometric(theme):
     pitch, tile, deep, rise, thick = 60, 53, 74, 42, 13
     long = max(len(names) for _, names in LAYERS) * pitch + 16
     p = Sheet(800, theme)
-    ox, oy = 5 * deep * C + 52, 5 * rise + 34
-
-    def at(x, y, z):
-        return ox + (x - y) * C, oy + (x + y) * S - z
-
-    def face(points, fill, extra=""):
-        d = "L".join(f"{x:.1f} {y:.1f}" for x, y in points)
-        return f'<path d="M{d}Z" fill="{fill}"{extra}/>'
-
-    def block(x, y, z, w, d, h, colors, extra=""):
-        t = z + h
-        return (face([at(x, y + d, t), at(x + w, y + d, t), at(x + w, y + d, z), at(x, y + d, z)], colors[1], extra)
-                + face([at(x + w, y, t), at(x + w, y + d, t), at(x + w, y + d, z), at(x + w, y, z)], colors[2], extra)
-                + face([at(x, y, t), at(x + w, y, t), at(x + w, y + d, t), at(x, y + d, t)], colors[0], extra))
-
+    oy = 5 * rise + 34
+    space = Space(5 * deep * C + 52, oy)
     stops, order = [], 0
     for i, (layer, names) in enumerate(LAYERS):
         z = (5 - i) * rise
         edge = f' stroke="{p.c["edge"]}" stroke-width=".7" stroke-linejoin="round"'
         length = len(names) * pitch + 16
-        p.items.append(block(0, i * deep, 0, length, deep, z, STONE[theme], edge))
+        red = layer == "AI"
+        p.items.append(space.block(0, i * deep, 0, length, deep, z, RED if red else STONE[theme], edge))
         # the name of the layer is written on the end of its step
-        p.items.append(write(p, layer, 13.5, "b", p.c["ink"], (C, -S, 0, 1, *at(length, (i + .5) * deep, z - 23)), True))
+        p.items.append(write(p, layer, 12.4, "b", "#ffffff" if red else p.c["ink"],
+                             (*RIGHT, *space.at(length, (i + .5) * deep, z - 23)), True))
         for j, name in enumerate(names):
             color = LOGOS[name][0]
             x, y = 12 + j * pitch, i * deep + (deep - tile) / 2 - 3
             colors = ("#" + color, shade(color, .74), shade(color, .56))
             if color == "000000" or color == "0A0A0A":
                 colors = ("#0a0a0a", "#2b2f35", "#1d2025")
-            cx, cy = at(x + tile / 2, y + tile / 2, z + thick)
-            fx, fy = at(x + tile / 2, y + tile, z + 3.6)
+            cx, cy = space.at(x + tile / 2, y + tile / 2, z + thick)
+            fx, fy = space.at(x + tile / 2, y + tile, z + 3.6)
             size = min(9, (tile - 5) / (len(name) * ADV))
             hit = f" hit{i}" if ROUTE[i] == j else ""
             p.items.append(
                 f'<g class="key" style="animation-delay:{.25 + order * .028:.2f}s"><g class="top{hit}">'
-                + block(x, y, z, tile, tile, thick, colors)
-                + logo(p, name, 31, on(color), (C, S, -C, S, cx, cy))
-                + write(p, name, size, "b", "#ffffff" if on(color) == "#ffffff" else "#1f2328", (C, S, 0, 1, fx, fy), True)
+                + space.block(x, y, z, tile, tile, thick, colors, edge if colors[0] == "#0a0a0a" and theme == "dark" else "")
+                + logo(p, name, 31, on(color), (*TOP, cx, cy))
+                + write(p, name, size, "b", "#ffffff" if on(color) == "#ffffff" else "#1f2328", (*LEFT, fx, fy), True)
                 + "</g></g>")
             order += 1
             if hit:
@@ -136,25 +105,31 @@ def motion(stops, seconds=7):
 
 
 def bricks(theme):
-    """For phones: the same layers seen from the front."""
+    """For phones: the same layers seen from the front; every row fills the whole width."""
     p = Sheet(340, theme)
-    y, gap, across = 0, 6, 4
-    wide = (340 - gap * (across - 1)) / across
+    y, gap = 0, 6
     for layer, names in LAYERS:
-        p.text(layer, 0, y + 17, 17, weight="b")
+        if layer == "AI":
+            p.box(0, y + 2.5, 15, 17, "redside", 3)
+            p.box(0, y + 2.5, 15, 14, "red", 3)
+        p.text(layer, 22 if layer == "AI" else 0, y + 17, 17, weight="b")
         y += 29
-        for j, name in enumerate(names):
-            color = LOGOS[name][0]
-            x, top = j % across * (wide + gap), y + j // across * 68
-            dark = color in ("000000", "0A0A0A")
-            p.items.append(f'<rect x="{x:.1f}" y="{top:.1f}" width="{wide:.1f}" height="61" rx="5" '
-                           f'fill="{"#2b2f35" if dark else shade(color, .74)}"/>'
-                           f'<rect x="{x:.1f}" y="{top:.1f}" width="{wide:.1f}" height="43" rx="5" '
-                           f'fill="{"#0a0a0a" if dark else "#" + color}"/>')
-            p.items.append(logo(p, name, 25, on(color), (1, 0, 0, 1, x + wide / 2, top + 21.5)))
-            size = min(10.5, (wide - 8) / (len(name) * ADV))
-            p.items.append(write(p, name, size, "b", on(color), (1, 0, 0, 1, x + wide / 2, top + 55.5), True))
-        y += (len(names) + across - 1) // across * 68 + 12
+        rows = -(-len(names) // 4)
+        for n in range(rows):
+            row = names[n * len(names) // rows:(n + 1) * len(names) // rows]
+            wide = (340 - gap * (len(row) - 1)) / len(row)
+            for j, name in enumerate(row):
+                color = LOGOS[name][0]
+                x, dark = j * (wide + gap), color in ("000000", "0A0A0A")
+                p.items.append(f'<rect x="{x:.1f}" y="{y:.1f}" width="{wide:.1f}" height="61" rx="6" '
+                               f'fill="{"#2b2f35" if dark else shade(color, .74)}"/>'
+                               f'<rect x="{x:.1f}" y="{y:.1f}" width="{wide:.1f}" height="43" rx="6" '
+                               f'fill="{"#0a0a0a" if dark else "#" + color}"/>')
+                p.items.append(logo(p, name, 25, on(color), (1, 0, 0, 1, x + wide / 2, y + 21.5)))
+                size = min(10.5, (wide - 8) / (len(name) * ADV))
+                p.items.append(write(p, name, size, "b", on(color), (1, 0, 0, 1, x + wide / 2, y + 55.5), True))
+            y += 68
+        y += 12
     return p, y - 16
 
 
