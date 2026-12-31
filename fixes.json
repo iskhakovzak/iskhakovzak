@@ -88,5 +88,6 @@
   "apache/opendal#10628": "WebDAV listing for servers that escape paths differently, such as Nextcloud.",
   "benjamn/recast#1605": "Valid output for bounded Flow type parameters in the code printer.",
   "apache/hop#10331": "Exact products of large decimal numbers in data pipelines, with every digit kept.",
-  "symfony/symfony#71150": "Trailing slashes matched the same way for required route parameters such as `{!path}`."
+  "symfony/symfony#71150": "Trailing slashes matched the same way for required route parameters such as `{!path}`.",
+  "MHSanaei/3x-ui#7913": "Client search by comment as well as e-mail, with a search box that fits all 14 languages."
 }
