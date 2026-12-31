@@ -9,7 +9,9 @@
 
 ### I design AI systems and build the whole product around them.
 
-Agents, data, backend, interface, servers: I take a product from the first schema to production. I have worked with AI for the last 5 years and have been a ChatGPT beta tester since 2022.
+Agents, data, backend, interface, servers: I take a product from the first schema to production. I have been building software for 9 years and working with AI for the last 5, and have been a ChatGPT beta tester since 2022.
+
+On GitHub for 7 years. My first account is lost, so the history here starts in 2025.
 
 ## Products
 
