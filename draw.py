@@ -108,13 +108,16 @@ def header(theme, phone, stars, projects, waiting, code):
     count = len(code)
     facts = ((stars, "stars on projects", "with my code"), (projects, "projects accepted", "my pull requests"),
              (waiting, "pull requests", "in review now"))
+    about = ("9 years in software, 5 in AI", "ChatGPT beta tester since 2022")
     if phone:
         for i, line in enumerate(("The letters are made of code from", f"my {count} accepted pull requests.")):
             p.text(line, 1, base + 23 + i * 16, 11.5, "soft")
         base += 52
         p.text("Senior Software Engineer", 1, base + 34, 16.5, weight="b")
         p.text("AI Expert", 1, base + 56, 16.5, "pen", weight="b")
-        y = base + 104
+        for i, line in enumerate(about):
+            p.text(line, 1, base + 78 + i * 16, 11.5, "soft")
+        y = base + 144
         for x, (value, *words) in zip((1, 118, 236), facts):
             p.text(value, x, y, 28, weight="b")
             for j, word in enumerate(words):
@@ -122,14 +125,17 @@ def header(theme, phone, stars, projects, waiting, code):
         height = y + 42
     else:
         p.text(f"The letters are made of code from my {count} accepted pull requests.", 4, base + 31, 13, "soft")
-        y = base + 98
-        p.text("Senior Software Engineer", 4, y - 10, 21, weight="b")
-        p.text("AI Expert", 4, y + 18, 21, "pen", weight="b")
-        for x, (value, *words) in zip((340, 502, 664), facts):
-            p.text(value, x, y + 18, 42, weight="b")
+        # one grid: the numbers stand under the left edges of _ Z R, as tall as the two lines of the title
+        y = base + 116
+        p.text("Senior Software Engineer", 4, y - 25, 21, weight="b")
+        p.text("AI Expert", 4, y, 21, "pen", weight="b")
+        for i, line in enumerate(about):
+            p.text(line, 4, y + 25 + 18 * i, 13, "soft")
+        for x, (value, *words) in zip((327, 497, 657), facts):
+            p.text(value, x - 3, y, 56, weight="b")
             for j, word in enumerate(words):
-                p.text(word, x + 1, y + 42 + 18 * j, 13, "soft")
-        height = y + 70
+                p.text(word, x, y + 25 + 18 * j, 13, "soft")
+        height = y + 54
     p.items.insert(0, f'<defs><g id="face">{letters}</g></defs><clipPath id="name">{letters}</clipPath>')
     p.save(f"header{'-phone' if phone else ''}-{theme}.svg", height, "WS_ZR", css)
 
