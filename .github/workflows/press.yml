@@ -1,0 +1,32 @@
+name: Count a press of the red button
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+# shared with update.yml, so that two runs never push at once
+concurrency: update
+
+jobs:
+  press:
+    if: github.event.issue.title == 'Press the red button'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 press.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: |
+          git diff --quiet assets/press.svg && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Count a press of the red button" assets/press.svg
+          git push
+      - run: python3 press.py --close
+        env:
+          GH_TOKEN: ${{ github.token }}

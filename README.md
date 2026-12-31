@@ -192,6 +192,12 @@ The languages of these projects, one brick for each project:
 
 The letters at the top, the board, the map, the towers and the list update themselves every three hours from [GitHub search](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aiskhakovzak+-user%3Aiskhakovzak&type=pullrequests).
 
+## The red button
+
+Press it, submit the form that opens, and the counter goes up within a few minutes. One press per person counts.
+
+<a href="https://github.com/iskhakovzak/iskhakovzak/issues/new?title=Press%20the%20red%20button&body=Submit%20this%20form%20as%20it%20is%2C%20and%20your%20press%20is%20counted."><img src="assets/press.svg" width="480" alt="A red button with a counter of the people who pressed it"></a>
+
 ## Contact
 
 <a href="https://t.me/ws_zr"><img src="assets/key-telegram.svg" width="260" alt="Telegram: @ws_zr"></a> <a href="https://app.atlasmarket.uz"><img src="assets/key-ws-office.svg" width="260" alt="WS Office: app.atlasmarket.uz"></a> <a href="https://atlasmarket.uz"><img src="assets/key-atlas.svg" width="260" alt="Atlas Market: atlasmarket.uz"></a>
