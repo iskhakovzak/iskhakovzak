@@ -71,7 +71,7 @@ def lines_of_code(code, across):
     return lines
 
 
-def header(theme, phone, stars, projects, code):
+def header(theme, phone, stars, projects, waiting, code):
     """The name; its letters are windows, and the accepted code runs behind them.
 
     It moves line by line: a smooth run would redraw thousands of letters 60 times a second.
@@ -106,7 +106,8 @@ def header(theme, phone, stars, projects, code):
 @keyframes run{{to{{transform:translateY(-{tall:.1f}px)}}}}
 @keyframes press{{0%,9%,18%,100%{{transform:none}}4%,13%{{transform:translateY({thick * .8:.1f}px)}}}}"""
     count = len(code)
-    facts = ((stars, "stars on projects", "with my code"), (projects, "projects accepted", "my pull requests"))
+    facts = ((stars, "stars on projects", "with my code"), (projects, "projects accepted", "my pull requests"),
+             (waiting, "pull requests", "in review now"))
     if phone:
         for i, line in enumerate(("The letters are made of code from", f"my {count} accepted pull requests.")):
             p.text(line, 1, base + 23 + i * 16, 11.5, "soft")
@@ -114,17 +115,17 @@ def header(theme, phone, stars, projects, code):
         p.text("Senior Software Engineer", 1, base + 34, 16.5, weight="b")
         p.text("AI Expert", 1, base + 56, 16.5, "pen", weight="b")
         y = base + 104
-        for x, (value, *words) in zip((1, 172), facts):
-            p.text(value, x, y, 30, weight="b")
+        for x, (value, *words) in zip((1, 118, 236), facts):
+            p.text(value, x, y, 28, weight="b")
             for j, word in enumerate(words):
-                p.text(word, x, y + 19 + 15 * j, 11.5, "soft")
+                p.text(word, x, y + 19 + 14 * j, 10.5, "soft")
         height = y + 42
     else:
         p.text(f"The letters are made of code from my {count} accepted pull requests.", 4, base + 31, 13, "soft")
         y = base + 98
         p.text("Senior Software Engineer", 4, y - 10, 21, weight="b")
         p.text("AI Expert", 4, y + 18, 21, "pen", weight="b")
-        for x, (value, *words) in zip((400, 612), facts):
+        for x, (value, *words) in zip((340, 502, 664), facts):
             p.text(value, x, y + 18, 42, weight="b")
             for j, word in enumerate(words):
                 p.text(word, x + 1, y + 42 + 18 * j, 13, "soft")
@@ -269,10 +270,10 @@ def treemap(theme, phone, projects, short):
     p.save(f"projects{'-phone' if phone else ''}-{theme}.svg", y + 10, "Open-source projects with my code")
 
 
-def everything(projects, short, code):
+def everything(projects, waiting, short, code):
     total = short(sum(s for _, s, _ in projects))
     for theme in THEMES:
         for phone in (False, True):
-            header(theme, phone, total, str(len(projects)), code)
+            header(theme, phone, total, str(len(projects)), str(waiting), code)
             agent(theme, phone)
             treemap(theme, phone, projects, short)

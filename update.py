@@ -23,7 +23,7 @@ AI = {"harry0703/MoneyPrinterTurbo", "thedotmack/claude-mem", "zhayujie/CowAgent
       "Yeachan-Heo/oh-my-codex", "modelscope/FunASR", "jarrodwatts/claude-hud", "chidiwilliams/buzz",
       "infiniflow/ragflow", "micro/go-micro", "l0ng-ai/openidea",
       "HKUDS/RAG-Anything", "w-okada/voice-changer", "harvard-edge/cs249r_book",
-      "OthmanAdi/planning-with-files"}
+      "OthmanAdi/planning-with-files", "stablyai/orca"}
 README = Path(__file__).with_name("README.md")
 QUERY = """query($q: String!, $after: String) {
   search(query: $q, type: ISSUE, first: 100, after: $after) {
@@ -112,6 +112,8 @@ def main():
     text = put(text, "count", str(len(prs)))
     text = put(text, "projects", str(len(projects)))
     text = put(text, "ai", str(sum(ai for _, _, ai in drawn)))
+    waiting = len(search("is:open draft:false"))
+    text = put(text, "waiting", str(waiting))
     listed = "\n".join(rows[:VISIBLE])
     if rows[VISIBLE:]:
         listed += (f"\n\n<details><summary>{len(rows) - VISIBLE} more projects</summary>\n\n"
@@ -120,7 +122,7 @@ def main():
     code = collect([f"{full}#{p['number']}" for full, group in ranked for p in group])
     total = sum(count for _, count, _ in drawn)
     README.with_name("assets").joinpath("numbers.json").write_text(json.dumps({"stars": total}) + "\n", encoding="utf-8")
-    draw.everything(drawn, stars, code)
+    draw.everything(drawn, waiting, stars, code)
     newest = {}  # a project stands on the board once
     for p in sorted(prs, key=lambda p: p["closedAt"], reverse=True):
         newest.setdefault(p["repository"]["nameWithOwner"], p["repository"])

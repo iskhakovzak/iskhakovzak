@@ -75,7 +75,7 @@ A CRM for companies that sell, ship and manufacture. The request, the invoice, t
 
 ## Open source
 
-So far <!-- count -->104<!-- /count --> of my pull requests are accepted in <!-- projects -->79<!-- /projects --> projects, <!-- ai -->15<!-- /ai --> of them in AI. These accepted my code last:
+So far <!-- count -->105<!-- /count --> of my pull requests are accepted in <!-- projects -->80<!-- /projects --> projects, <!-- ai -->16<!-- /ai --> of them in AI. <!-- waiting -->193<!-- /waiting --> more are in review now. These accepted my code last:
 
 <div>
 <picture>
@@ -110,6 +110,7 @@ The languages of these projects, one brick for each project:
 
 <!-- list -->
 
+- **orca** ★ 228k<br>Bold italics from AI agents shown properly in Telegram and iMessage, without stray marks. [#99378](https://github.com/stablyai/orca/pull/99378)
 - **MoneyPrinterTurbo** ★ 151k<br>Sentence segmentation for Whisper captions: abbreviations, decimals and times stay whole in English, Chinese and Japanese. [#2088](https://github.com/harry0703/MoneyPrinterTurbo/pull/2088)
 - **claude-mem** ★ 124k<br>Archived Codex sessions included when the owner’s goals are collected. [#8713](https://github.com/thedotmack/claude-mem/pull/8713)<br>Separating agent-written prompts from the owner’s by decoding serialized tool calls correctly, Windows paths and Unicode escapes included. [#8521](https://github.com/thedotmack/claude-mem/pull/8521)
 - **ragflow** ★ 97k<br>BigQuery as a working data source for RAG: validation and row loading against the real Go client. [#24532](https://github.com/infiniflow/ragflow/pull/24532)
@@ -117,10 +118,10 @@ The languages of these projects, one brick for each project:
 - **Pake** ★ 64k<br>Custom tray icons packaged into the Windows installer. [#1499](https://github.com/tw93/Pake/pull/1499)
 - **Motrix** ★ 60k<br>Import of cURL commands with grouped options such as `-fsSL` and `-LO`. [#2692](https://github.com/agalwood/Motrix/pull/2692)
 - **3x-ui** ★ 52k<br>Client search by comment as well as e-mail, with a search box that fits all 14 languages. [#7913](https://github.com/MHSanaei/3x-ui/pull/7913)
+
+<details><summary>72 more projects</summary>
+
 - **CowAgent** ★ 48k<br>Encoding detection in the agent’s web tool, so the model reads Shift_JIS and UTF-16 files as real text. [#4786](https://github.com/zhayujie/CowAgent/pull/4786)
-
-<details><summary>71 more projects</summary>
-
 - **jest** ★ 45k<br>Aligned output of tables, objects and stacks inside `console.group()`. [#16955](https://github.com/jestjs/jest/pull/16955)
 - **react-hook-form** ★ 44k<br>Option resolution in the core of `useForm`, so wrappers can forward optional props and keep the defaults. [#14304](https://github.com/react-hook-form/react-hook-form/pull/14304)
 - **prompt-optimizer** ★ 44k<br>One shared length limit for prompt variables, so long values can be saved. [#429](https://github.com/linshenkx/prompt-optimizer/pull/429)<br>Lossless editing of multi-line prompt variables. [#428](https://github.com/linshenkx/prompt-optimizer/pull/428)

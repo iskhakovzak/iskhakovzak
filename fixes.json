@@ -102,5 +102,6 @@
   "apache/druid#21375": "`NULL` kept by `TIME_FLOOR` and `TIME_CEIL` when the period or time zone comes from a column.",
   "filamentphp/filament#21628": "Empty rich content rendered as an empty string instead of a crashed page.",
   "OthmanAdi/planning-with-files#437": "Separate plans for tasks named in non-Latin scripts in the Hermes agent plugin.",
-  "twigphp/Twig#5169": "Number and currency filters that take `null` without a PHP deprecation."
+  "twigphp/Twig#5169": "Number and currency filters that take `null` without a PHP deprecation.",
+  "stablyai/orca#99378": "Bold italics from AI agents shown properly in Telegram and iMessage, without stray marks."
 }
