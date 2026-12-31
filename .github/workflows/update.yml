@@ -17,6 +17,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: main  # the newest commit, also after waiting for the other workflow
       - run: python3 update.py
         env:
           GH_TOKEN: ${{ github.token }}
