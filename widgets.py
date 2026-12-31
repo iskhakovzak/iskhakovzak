@@ -13,7 +13,7 @@ def board(theme, phone, latest, short):
 
     latest: (project, language, stars), the newest first.
     """
-    columns = ((20, "Project"), (6, "Stars")) if phone else ((21, "Project"), (13, "Language"), (6, "Stars"))
+    columns = ((20, "Accepted my code last"), (6, "Stars")) if phone else ((21, "Accepted my code last"), (13, "Language"), (6, "Stars"))
     width = 340 if phone else 800
     pad, gap = (8, 4) if phone else (20, 16)
     cells = sum(n for n, _ in columns)
@@ -45,7 +45,7 @@ def board(theme, phone, latest, short):
             words = []
             for n in range(pages):
                 name, language, stars = latest[n * rows + r]
-                value = {"Project": name, "Language": language or "", "Stars": short(stars)}[title][:count]
+                value = {"Accepted my code last": name, "Language": language or "", "Stars": short(stars)}[title][:count]
                 words.append(value.rjust(count) if title == "Stars" else value.ljust(count))
             for i in range(count):
                 x = left + i * pitch

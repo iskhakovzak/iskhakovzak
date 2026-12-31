@@ -7,6 +7,15 @@
 </picture>
 </div>
 
+<div>
+<picture>
+  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/board-phone-dark.svg">
+  <source media="(max-width: 900px)" srcset="assets/board-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/board-dark.svg">
+  <img src="assets/board-light.svg" width="100%" alt="A split-flap board with the projects that accepted my code last: name, language and stars. All of them are in the list below.">
+</picture>
+</div>
+
 ### I design AI systems and build the whole product around them.
 
 Agents, data, backend, interface, servers: I take a product from the first schema to production. I have been building software for 9 years and working with AI for the last 5, and have been a ChatGPT beta tester since 2022.
@@ -75,18 +84,7 @@ A CRM for companies that sell, ship and manufacture. The request, the invoice, t
 
 ## Open source
 
-So far <!-- count -->105<!-- /count --> of my pull requests are accepted in <!-- projects -->80<!-- /projects --> projects, <!-- ai -->16<!-- /ai --> of them in AI. <!-- waiting -->194<!-- /waiting --> more are in review now. These accepted my code last:
-
-<div>
-<picture>
-  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/board-phone-dark.svg">
-  <source media="(max-width: 900px)" srcset="assets/board-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/board-dark.svg">
-  <img src="assets/board-light.svg" width="100%" alt="A split-flap board with the projects that accepted my code last: name, language and stars. All of them are in the list below.">
-</picture>
-</div>
-
-And this is the whole map:
+So far <!-- count -->105<!-- /count --> of my pull requests are accepted in <!-- projects -->80<!-- /projects --> projects, <!-- ai -->16<!-- /ai --> of them in AI. <!-- waiting -->194<!-- /waiting --> more are in review now. This is the whole map:
 
 <div>
 <picture>
