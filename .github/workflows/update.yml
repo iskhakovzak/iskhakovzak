@@ -5,9 +5,9 @@ on:
     - cron: "17 */3 * * *"
   workflow_dispatch:
 
+# no access to issues here: with it, the search finds nothing outside this repository
 permissions:
   contents: write
-  issues: write
 
 concurrency: update
 
@@ -17,8 +17,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v7
-      # presses that press.yml missed are counted here
-      - run: python3 update.py && python3 press.py --close
+      - run: python3 update.py
         env:
           GH_TOKEN: ${{ github.token }}
       - run: |

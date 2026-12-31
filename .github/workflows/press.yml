@@ -3,6 +3,10 @@ name: Count a press of the red button
 on:
   issues:
     types: [opened]
+  # for presses that were missed, and for a fresh number of stars
+  schedule:
+    - cron: "47 */6 * * *"
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -13,7 +17,7 @@ concurrency: update
 
 jobs:
   press:
-    if: github.event.issue.title == 'Press the red button'
+    if: github.event_name != 'issues' || github.event.issue.title == 'Press the red button'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -25,7 +29,7 @@ jobs:
           git diff --quiet assets && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Count a press of the red button" assets
+          git commit -m "Update the red button" assets
           git push
       - run: python3 press.py --close
         env:
