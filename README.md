@@ -74,6 +74,19 @@ A marketplace that opens 230+ stores in the US, Europe and China to Uzbekistan. 
 </picture></a>
 </div>
 
+### [BAESILVY FIT](https://baesilvy.com)
+
+An online fitness course with its own storefront and its own app. The site sells the course, in full or in three payments. The training happens in a [Telegram Mini App](https://t.me/baesilvy_fit_bot): 18 workouts by week, a food diary with local recipes, quests, a participants’ chat, and an AI coach that answers around the clock. In Russian, Uzbek and English.
+
+<div>
+<a href="https://baesilvy.com"><picture>
+  <source media="(max-width: 900px)" srcset="assets/baesilvy-phone.webp">
+  <img src="assets/baesilvy.webp" width="100%" alt="BAESILVY FIT: the home page of the course and the nutrition screen of the app with local recipes">
+</picture></a>
+</div>
+
+A second Mini App of the brand, [for fans](https://t.me/baesilvy_bot), opens soon: gifts, a wishlist and a monthly rating.
+
 ### [WS_LEXX](https://github.com/iskhakovzak/WS_LEXX-public)
 
 The operating platform of a prop trading desk: trade journal, playbook, performance analytics, live sessions, options calculator, and an AI that reviews trades against the market context. In Russian, English and Uzbek.
