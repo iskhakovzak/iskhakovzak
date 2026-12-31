@@ -75,7 +75,7 @@ A CRM for companies that sell, ship and manufacture. The request, the invoice, t
 
 ## Open source
 
-So far <!-- count -->90<!-- /count --> of my pull requests are accepted in <!-- projects -->72<!-- /projects --> projects, <!-- ai -->14<!-- /ai --> of them in AI. These accepted my code last:
+So far <!-- count -->91<!-- /count --> of my pull requests are accepted in <!-- projects -->73<!-- /projects --> projects, <!-- ai -->14<!-- /ai --> of them in AI. These accepted my code last:
 
 <div>
 <picture>
@@ -116,11 +116,12 @@ The languages of these projects, one brick for each project:
 - **memos** ★ 65k<br>Tag filters that work with invisible Unicode characters, such as the joiners in Persian. [#6980](https://github.com/usememos/memos/pull/6980)
 - **Pake** ★ 64k<br>Custom tray icons packaged into the Windows installer. [#1499](https://github.com/tw93/Pake/pull/1499)
 - **Motrix** ★ 60k<br>Import of cURL commands with grouped options such as `-fsSL` and `-LO`. [#2692](https://github.com/agalwood/Motrix/pull/2692)
+- **3x-ui** ★ 52k<br>Search comments when attaching existing clients [#7913](https://github.com/MHSanaei/3x-ui/pull/7913)
 - **CowAgent** ★ 48k<br>Encoding detection in the agent’s web tool, so the model reads Shift_JIS and UTF-16 files as real text. [#4786](https://github.com/zhayujie/CowAgent/pull/4786)
+
+<details><summary>65 more projects</summary>
+
 - **jest** ★ 45k<br>Aligned output of tables, objects and stacks inside `console.group()`. [#16955](https://github.com/jestjs/jest/pull/16955)
-
-<details><summary>64 more projects</summary>
-
 - **react-hook-form** ★ 44k<br>Option resolution in the core of `useForm`, so wrappers can forward optional props and keep the defaults. [#14304](https://github.com/react-hook-form/react-hook-form/pull/14304)
 - **prompt-optimizer** ★ 44k<br>One shared length limit for prompt variables, so long values can be saved. [#429](https://github.com/linshenkx/prompt-optimizer/pull/429)<br>Lossless editing of multi-line prompt variables. [#428](https://github.com/linshenkx/prompt-optimizer/pull/428)
 - **black** ★ 42k<br>Grammar support for Python 3.15 unpacking in generators and dict comprehensions (PEP 798). [#6049](https://github.com/psf/black/pull/6049)
