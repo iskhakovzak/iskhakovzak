@@ -89,5 +89,18 @@
   "benjamn/recast#1605": "Valid output for bounded Flow type parameters in the code printer.",
   "apache/hop#10331": "Exact products of large decimal numbers in data pipelines, with every digit kept.",
   "symfony/symfony#71150": "Trailing slashes matched the same way for required route parameters such as `{!path}`.",
-  "MHSanaei/3x-ui#7913": "Client search by comment as well as e-mail, with a search box that fits all 14 languages."
+  "MHSanaei/3x-ui#7913": "Client search by comment as well as e-mail, with a search box that fits all 14 languages.",
+  "thedotmack/claude-mem#8713": "Archived Codex sessions included when the owner’s goals are collected.",
+  "Humanizr/Humanizer#2218": "Correct Ukrainian and Belarusian endings for the ordinals 12 and 13.",
+  "symfony/symfony#71169": "Console table titles whose style ends with the title, even when it is cut to fit.",
+  "symfony/symfony#71157": "Money fields that survive page encodings without the currency’s characters.",
+  "symfony/symfony#71151": "Currency symbols with a space inside, such as `F CFA`, shown in money fields.",
+  "zxing/zxing#2265": "QR codes for e-mail and SMS read with field names in any letter case, as the RFCs require.",
+  "dolanmiu/docx#4186": "Link underlines in HTML to Word conversion that match the browser, Tailwind pages included.",
+  "eternnoir/pyTelegramBotAPI#2695": "Errors inside a Telegram bot’s state block reported instead of silently lost.",
+  "cakephp/cakephp#20142": "Console options that accept 0 as a default and show it in the help.",
+  "apache/druid#21375": "`NULL` kept by `TIME_FLOOR` and `TIME_CEIL` when the period or time zone comes from a column.",
+  "filamentphp/filament#21628": "Empty rich content rendered as an empty string instead of a crashed page.",
+  "OthmanAdi/planning-with-files#437": "Separate plans for tasks named in non-Latin scripts in the Hermes agent plugin.",
+  "twigphp/Twig#5169": "Number and currency filters that take `null` without a PHP deprecation."
 }
