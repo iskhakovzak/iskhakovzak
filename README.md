@@ -190,13 +190,13 @@ The languages of these projects, one brick for each project:
 
 <!-- /list -->
 
-The letters at the top, the board, the map, the towers and the list update themselves every three hours from [GitHub search](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aiskhakovzak+-user%3Aiskhakovzak&type=pullrequests).
+The letters at the top, the board, the map, the towers, the list and the stars by the button update themselves every three hours from [GitHub search](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aiskhakovzak+-user%3Aiskhakovzak&type=pullrequests).
 
 ## The red button
 
-Press it, submit the form that opens, and the counter goes up within a few minutes. One press per person counts.
+Press it, submit the form that opens, and you are counted within a few minutes. One press per person.
 
-<a href="https://github.com/iskhakovzak/iskhakovzak/issues/new?title=Press%20the%20red%20button&body=Submit%20this%20form%20as%20it%20is%2C%20and%20your%20press%20is%20counted."><img src="assets/press.svg" width="480" alt="A red button with a counter of the people who pressed it"></a>
+<a href="https://github.com/iskhakovzak/iskhakovzak/issues/new?title=Press%20the%20red%20button&body=Submit%20this%20form%20as%20it%20is%2C%20and%20your%20press%20is%20counted."><picture><source media="(max-width: 900px)" srcset="assets/press-phone.svg"><img src="assets/press.svg" width="100%" alt="A red button next to the exact number of stars on the projects with my code. Below: how many people have pressed the button."></picture></a>
 
 ## Contact
 

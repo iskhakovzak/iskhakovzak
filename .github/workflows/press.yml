@@ -22,10 +22,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
       - run: |
-          git diff --quiet assets/press.svg && exit 0
+          git diff --quiet assets && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Count a press of the red button" assets/press.svg
+          git commit -m "Count a press of the red button" assets
           git push
       - run: python3 press.py --close
         env:

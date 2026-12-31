@@ -117,6 +117,8 @@ def main():
                    + "\n".join(rows[VISIBLE:]) + "\n\n</details>")
     text = put(text, "list", f"\n\n{listed}\n\n")
     code = collect([f"{full}#{p['number']}" for full, group in ranked for p in group])
+    total = sum(count for _, count, _ in drawn)
+    README.with_name("assets").joinpath("numbers.json").write_text(json.dumps({"stars": total}) + "\n", encoding="utf-8")
     draw.everything(drawn, stars, code)
     newest = {}  # a project stands on the board once
     for p in sorted(prs, key=lambda p: p["closedAt"], reverse=True):
