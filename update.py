@@ -8,10 +8,12 @@ Run: python update.py (needs the GitHub CLI, signed in or with GH_TOKEN)
 import json
 import re
 import subprocess
+from collections import Counter
 from datetime import datetime, timedelta
 from pathlib import Path
 
 import draw
+import widgets
 from accepted_code import collect
 
 LOGIN = "iskhakovzak"
@@ -28,7 +30,7 @@ QUERY = """query($q: String!, $after: String) {
     pageInfo { hasNextPage endCursor }
     nodes { ... on PullRequest {
       number title url closedAt
-      repository { name nameWithOwner stargazerCount isPrivate }
+      repository { name nameWithOwner stargazerCount isPrivate primaryLanguage { name color } }
     } }
   }
 }"""
@@ -116,6 +118,14 @@ def main():
     text = put(text, "list", f"\n\n{listed}\n\n")
     code = collect([f"{full}#{p['number']}" for full, group in ranked for p in group])
     draw.everything(drawn, stars, code)
+    newest = {}  # a project stands on the board once
+    for p in sorted(prs, key=lambda p: p["closedAt"], reverse=True):
+        newest.setdefault(p["repository"]["nameWithOwner"], p["repository"])
+    spoken = Counter((r["primaryLanguage"]["name"], r["primaryLanguage"]["color"] or "#8c959f")
+                     for r in newest.values() if r["primaryLanguage"])
+    languages = [(name, color[1:], n) for (name, color), n in sorted(spoken.items(), key=lambda i: (-i[1], i[0]))]
+    widgets.everything([(r["name"], (r["primaryLanguage"] or {}).get("name"), r["stargazerCount"])
+                        for r in newest.values()], languages, stars)
     README.write_text(text, encoding="utf-8", newline="\n")
 
 

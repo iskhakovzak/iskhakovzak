@@ -75,7 +75,18 @@ A CRM for companies that sell, ship and manufacture. The request, the invoice, t
 
 ## Open source
 
-So far <!-- count -->89<!-- /count --> of my pull requests are accepted in <!-- projects -->72<!-- /projects --> projects, <!-- ai -->14<!-- /ai --> of them in AI. TypeScript, JavaScript, Python, Go, Rust, Java, PHP, Ruby, Nim, C and C++.
+So far <!-- count -->90<!-- /count --> of my pull requests are accepted in <!-- projects -->72<!-- /projects --> projects, <!-- ai -->14<!-- /ai --> of them in AI. These accepted my code last:
+
+<div>
+<picture>
+  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/board-phone-dark.svg">
+  <source media="(max-width: 900px)" srcset="assets/board-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/board-dark.svg">
+  <img src="assets/board-light.svg" width="100%" alt="A split-flap board with the projects that accepted my code last: name, language and stars. All of them are in the list below.">
+</picture>
+</div>
+
+And this is the whole map:
 
 <div>
 <picture>
@@ -83,6 +94,17 @@ So far <!-- count -->89<!-- /count --> of my pull requests are accepted in <!-- 
   <source media="(max-width: 900px)" srcset="assets/projects-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg">
   <img src="assets/projects-light.svg" width="100%" alt="Map of the open-source projects with my code, sized by GitHub stars. The same projects are listed below.">
+</picture>
+</div>
+
+The languages of these projects, one brick for each project:
+
+<div>
+<picture>
+  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/languages-phone-dark.svg">
+  <source media="(max-width: 900px)" srcset="assets/languages-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+  <img src="assets/languages-light.svg" width="100%" alt="Towers of bricks, one tower for each programming language of the projects that accepted my code.">
 </picture>
 </div>
 
@@ -116,7 +138,7 @@ So far <!-- count -->89<!-- /count --> of my pull requests are accepted in <!-- 
 - **oh-my-codex** ★ 34k<br>Exact Git status parsing behind the automatic checkpoints of agent teams. [#5080](https://github.com/Yeachan-Heo/oh-my-codex/pull/5080)
 - **vue-vben-admin** ★ 34k<br>Pinned tabs that stay open when a route reaches its tab limit. [#8612](https://github.com/vbenjs/vue-vben-admin/pull/8612)
 - **jumpserver** ★ 32k<br>Lossless CSV import in UTF-8 and GBK, down to the last character. [#18697](https://github.com/jumpserver/jumpserver/pull/18697)
-- **symfony** ★ 31k<br>More accurate English, French and Spanish plurals in the String component. [#71049](https://github.com/symfony/symfony/pull/71049)<br>Lossless export of exception chains in VarExporter, used by the file caches. [#71038](https://github.com/symfony/symfony/pull/71038)<br>Complete ASCII transliteration of Serbian, Thai and Urdu letters for slugs. [#71035](https://github.com/symfony/symfony/pull/71035)<br>Case-insensitive `startsWith()` and `endsWith()` that compare by code points, not bytes. [#71033](https://github.com/symfony/symfony/pull/71033)<br>Unicode-aware word boundaries in `title()`. [#71031](https://github.com/symfony/symfony/pull/71031)<br>Correct void elements in the HTML output of the pseudo-localization translator. [#71029](https://github.com/symfony/symfony/pull/71029)<br>Unicode-aware `camel()`, `pascal()`, `snake()` and `kebab()` in the String component. [#71027](https://github.com/symfony/symfony/pull/71027)<br>URL validation for scripts with combining marks, such as Thai, Hindi and Arabic. [#71018](https://github.com/symfony/symfony/pull/71018)
+- **symfony** ★ 31k<br>Trailing slashes matched the same way for required route parameters such as `{!path}`. [#71150](https://github.com/symfony/symfony/pull/71150)<br>More accurate English, French and Spanish plurals in the String component. [#71049](https://github.com/symfony/symfony/pull/71049)<br>Lossless export of exception chains in VarExporter, used by the file caches. [#71038](https://github.com/symfony/symfony/pull/71038)<br>Complete ASCII transliteration of Serbian, Thai and Urdu letters for slugs. [#71035](https://github.com/symfony/symfony/pull/71035)<br>Case-insensitive `startsWith()` and `endsWith()` that compare by code points, not bytes. [#71033](https://github.com/symfony/symfony/pull/71033)<br>Unicode-aware word boundaries in `title()`. [#71031](https://github.com/symfony/symfony/pull/71031)<br>Correct void elements in the HTML output of the pseudo-localization translator. [#71029](https://github.com/symfony/symfony/pull/71029)<br>Unicode-aware `camel()`, `pascal()`, `snake()` and `kebab()` in the String component. [#71027](https://github.com/symfony/symfony/pull/71027)<br>URL validation for scripts with combining marks, such as Thai, Hindi and Arabic. [#71018](https://github.com/symfony/symfony/pull/71018)
 - **cs249r_book** ★ 30k<br>Completion dates for course modules, recorded and synced in Harvard’s TinyTorch. [#2262](https://github.com/harvard-edge/cs249r_book/pull/2262)
 - **gopeed** ★ 30k<br>Download names decoded from GBK, Shift_JIS and other charsets. [#1894](https://github.com/GopeedLab/gopeed/pull/1894)
 - **claude-hud** ★ 29k<br>Complete Git file counts in the status line of Claude Code, intent-to-add files and renames included. [#935](https://github.com/jarrodwatts/claude-hud/pull/935)
@@ -168,8 +190,8 @@ So far <!-- count -->89<!-- /count --> of my pull requests are accepted in <!-- 
 
 <!-- /list -->
 
-The letters at the top, the map and the list update themselves every three hours from [GitHub search](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aiskhakovzak+-user%3Aiskhakovzak&type=pullrequests).
+The letters at the top, the board, the map, the towers and the list update themselves every three hours from [GitHub search](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aiskhakovzak+-user%3Aiskhakovzak&type=pullrequests).
 
 ## Contact
 
-Telegram [@ws_zr](https://t.me/ws_zr) · [app.atlasmarket.uz](https://app.atlasmarket.uz) · [atlasmarket.uz](https://atlasmarket.uz)
+<a href="https://t.me/ws_zr"><img src="assets/key-telegram.svg" width="260" alt="Telegram: @ws_zr"></a> <a href="https://app.atlasmarket.uz"><img src="assets/key-ws-office.svg" width="260" alt="WS Office: app.atlasmarket.uz"></a> <a href="https://atlasmarket.uz"><img src="assets/key-atlas.svg" width="260" alt="Atlas Market: atlasmarket.uz"></a>
