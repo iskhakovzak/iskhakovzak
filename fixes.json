@@ -86,5 +86,6 @@
   "eternnoir/pyTelegramBotAPI#2692": "Telegram bot filters that handle callback queries without data or a message.",
   "cakephp/cakephp#20125": "HTTP client sessions kept across subdomains, as RFC 6265 defines cookie domains.",
   "apache/opendal#10628": "WebDAV listing for servers that escape paths differently, such as Nextcloud.",
-  "benjamn/recast#1605": "Valid output for bounded Flow type parameters in the code printer."
+  "benjamn/recast#1605": "Valid output for bounded Flow type parameters in the code printer.",
+  "apache/hop#10331": "Exact products of large decimal numbers in data pipelines, with every digit kept."
 }

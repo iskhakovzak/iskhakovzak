@@ -3,7 +3,7 @@
   <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/header-phone-dark.svg">
   <source media="(max-width: 900px)" srcset="assets/header-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="WS_ZR. Senior Software Engineer, AI Expert">
+  <img src="assets/header-light.svg" width="100%" alt="WS_ZR, in letters made of code from my accepted pull requests. Senior Software Engineer, AI Expert">
 </picture>
 </div>
 
@@ -12,6 +12,21 @@
 Agents, data, backend, interface, servers: I take a product from the first schema to production. I have been building software for 9 years and working with AI for the last 5, and have been a ChatGPT beta tester since 2022.
 
 On GitHub for 7 years. My first account is lost, so the history here starts in 2025.
+
+## The whole stack
+
+A request comes in at the top and lands on every layer on its way down. I work on all five.
+
+<div>
+<picture>
+  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/stack-phone-dark.svg">
+  <source media="(max-width: 900px)" srcset="assets/stack-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" width="100%" alt="My technologies as a staircase, a step for each layer. Interface: React, Next.js, TypeScript, JavaScript, Vite, Tailwind, Capacitor. Services: Python, FastAPI, Node.js, Hono, Express, Rust, Go, PHP. AI: Claude, OpenAI, MCP, LangChain, PyTorch, Hugging Face. Data: PostgreSQL, Redis, MongoDB, Drizzle. Cloud: Docker, Kubernetes, Terraform, Actions, AWS, Azure, Google Cloud, Cloudflare, Linux.">
+</picture>
+</div>
+
+Beyond the staircase: agents with tools and approvals, search over documents, voice calls, Android and iOS, encrypted backups and health monitoring. Integrations with Telegram, WhatsApp, Instagram, telephony, Payme, Click, YooKassa and e-invoicing.
 
 ## Products
 
@@ -60,7 +75,7 @@ A CRM for companies that sell, ship and manufacture. The request, the invoice, t
 
 ## Open source
 
-So far <!-- count -->88<!-- /count --> of my pull requests are accepted in <!-- projects -->71<!-- /projects --> projects, <!-- ai -->14<!-- /ai --> of them in AI. TypeScript, JavaScript, Python, Go, Rust, Java, PHP, Ruby, Nim, C and C++.
+So far <!-- count -->89<!-- /count --> of my pull requests are accepted in <!-- projects -->72<!-- /projects --> projects, <!-- ai -->14<!-- /ai --> of them in AI. TypeScript, JavaScript, Python, Go, Rust, Java, PHP, Ruby, Nim, C and C++.
 
 <div>
 <picture>
@@ -82,7 +97,7 @@ So far <!-- count -->88<!-- /count --> of my pull requests are accepted in <!-- 
 - **CowAgent** ★ 48k<br>Encoding detection in the agent’s web tool, so the model reads Shift_JIS and UTF-16 files as real text. [#4786](https://github.com/zhayujie/CowAgent/pull/4786)
 - **jest** ★ 45k<br>Aligned output of tables, objects and stacks inside `console.group()`. [#16955](https://github.com/jestjs/jest/pull/16955)
 
-<details><summary>63 more projects</summary>
+<details><summary>64 more projects</summary>
 
 - **react-hook-form** ★ 44k<br>Option resolution in the core of `useForm`, so wrappers can forward optional props and keep the defaults. [#14304](https://github.com/react-hook-form/react-hook-form/pull/14304)
 - **prompt-optimizer** ★ 44k<br>One shared length limit for prompt variables, so long values can be saved. [#429](https://github.com/linshenkx/prompt-optimizer/pull/429)<br>Lossless editing of multi-line prompt variables. [#428](https://github.com/linshenkx/prompt-optimizer/pull/428)
@@ -147,20 +162,13 @@ So far <!-- count -->88<!-- /count --> of my pull requests are accepted in <!-- 
 - **opendal** ★ 5.6k<br>WebDAV listing for servers that escape paths differently, such as Nextcloud. [#10628](https://github.com/apache/opendal/pull/10628)
 - **gofakeit** ★ 5.4k<br>Java date patterns for weekdays, fractional seconds and time zones, mapped to exact Go layouts. [#513](https://github.com/brianvoe/gofakeit/pull/513)
 - **recast** ★ 5.3k<br>Valid output for bounded Flow type parameters in the code printer. [#1605](https://github.com/benjamn/recast/pull/1605)
+- **hop** ★ 1.6k<br>Exact products of large decimal numbers in data pipelines, with every digit kept. [#10331](https://github.com/apache/hop/pull/10331)
 
 </details>
 
 <!-- /list -->
 
-The map and the list update themselves every three hours from [GitHub search](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aiskhakovzak+-user%3Aiskhakovzak&type=pullrequests).
-
-## What I work with
-
-- **AI:** Claude API, agents with tools and approvals, MCP servers, search over documents, voice calls
-- **Backend:** Node.js, TypeScript, Python, PostgreSQL, Drizzle, Hono, Express, background jobs
-- **Frontend:** React, Next.js, Vite, Tailwind, Android and iOS with Capacitor
-- **Infrastructure:** Linux, Docker, Cloudflare Workers, encrypted backups, health monitoring
-- **Integrations:** Telegram, WhatsApp, Instagram, telephony, Payme, Click, YooKassa, e-invoicing
+The letters at the top, the map and the list update themselves every three hours from [GitHub search](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aiskhakovzak+-user%3Aiskhakovzak&type=pullrequests).
 
 ## Contact
 

@@ -12,6 +12,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 import draw
+from accepted_code import collect
 
 LOGIN = "iskhakovzak"
 VISIBLE = 8  # projects; the rest is folded
@@ -113,7 +114,8 @@ def main():
         listed += (f"\n\n<details><summary>{len(rows) - VISIBLE} more projects</summary>\n\n"
                    + "\n".join(rows[VISIBLE:]) + "\n\n</details>")
     text = put(text, "list", f"\n\n{listed}\n\n")
-    draw.everything(drawn, stars)
+    code = collect([f"{full}#{p['number']}" for full, group in ranked for p in group])
+    draw.everything(drawn, stars, code)
     README.write_text(text, encoding="utf-8", newline="\n")
 
 
