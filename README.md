@@ -75,7 +75,7 @@ A CRM for companies that sell, ship and manufacture. The request, the invoice, t
 
 ## Open source
 
-So far <!-- count -->105<!-- /count --> of my pull requests are accepted in <!-- projects -->80<!-- /projects --> projects, <!-- ai -->16<!-- /ai --> of them in AI. <!-- waiting -->193<!-- /waiting --> more are in review now. These accepted my code last:
+So far <!-- count -->105<!-- /count --> of my pull requests are accepted in <!-- projects -->80<!-- /projects --> projects, <!-- ai -->16<!-- /ai --> of them in AI. <!-- waiting -->194<!-- /waiting --> more are in review now. These accepted my code last:
 
 <div>
 <picture>
