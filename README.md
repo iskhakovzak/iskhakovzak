@@ -80,8 +80,8 @@ An online fitness course with its own storefront and its own app. The site sells
 
 <div>
 <a href="https://baesilvy.com"><picture>
-  <source media="(max-width: 900px)" srcset="assets/baesilvy-phone.webp">
-  <img src="assets/baesilvy.webp" width="100%" alt="BAESILVY FIT: the home page of the course and the nutrition screen of the app with local recipes">
+  <source media="(max-width: 900px)" srcset="assets/baesilvy-today-phone.webp">
+  <img src="assets/baesilvy-today.webp" width="100%" alt="BAESILVY FIT: the home page of the course and the Today screen of the app with the next workout, shown with a test account">
 </picture></a>
 </div>
 
