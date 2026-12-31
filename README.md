@@ -39,9 +39,13 @@ Beyond the staircase: agents with tools and approvals, search over documents, vo
 
 ## Products
 
+Five products, and AI works inside every one of them.
+
 ### [WS Office](https://app.atlasmarket.uz)
 
-AI employees for small businesses. They answer clients in every messenger and on the phone, book, sell and send the payment link, on one database with the CRM. Claude does the thinking, and any spending or public post waits for a person’s approval. It also works as an MCP server, so other AI assistants can run the office.
+AI employees for small businesses. They answer clients in every messenger and on the phone, book, sell and send the payment link, on one database with the CRM.
+
+**AI inside:** Claude does the thinking, and any spending or public post waits for a person’s approval. The office is also an MCP server, so other AI assistants can run it.
 
 <div>
 <a href="https://app.atlasmarket.uz"><picture>
@@ -67,6 +71,8 @@ The screens show demo data: the AI employee sells in Uzbek, agrees on delivery a
 
 A marketplace that opens 230+ stores in the US, Europe and China to Uzbekistan. The customer pastes a product link and gets a full bill in soums: price, delivery, customs and tax. Atlas buys the item and brings it to Tashkent.
 
+**AI inside:** in support, Claude can draft the reply for the operator or take a simple question itself, while money, refunds and complaints always go to a person. An open MCP server at `atlasmarket.uz/api/mcp` lets AI assistants total up an order draft.
+
 <div>
 <a href="https://atlasmarket.uz"><picture>
   <source media="(max-width: 900px)" srcset="assets/atlas-phone.webp">
@@ -76,7 +82,9 @@ A marketplace that opens 230+ stores in the US, Europe and China to Uzbekistan. 
 
 ### [BAESILVY FIT](https://baesilvy.com)
 
-An online fitness course with its own storefront and its own app. The site sells the course, in full or in three payments. The training happens in a [Telegram Mini App](https://t.me/baesilvy_fit_bot): 18 workouts by week, a food diary with local recipes, quests, a participants’ chat, and an AI coach that answers around the clock. In Russian, Uzbek and English.
+An online fitness course with its own storefront and its own app. The site sells the course, in full or in three payments. The training happens in a [Telegram Mini App](https://t.me/baesilvy_fit_bot): 18 workouts by week, a food diary with local recipes, quests and a participants’ chat. In Russian, Uzbek and English.
+
+**AI inside:** a coach on Claude answers around the clock about the programme, technique and the app, in the language of the question. Pain, injuries and health go to a human coach.
 
 <div>
 <a href="https://baesilvy.com"><picture>
@@ -89,11 +97,15 @@ A second Mini App of the brand, [for fans](https://t.me/baesilvy_bot), opens soo
 
 ### [WS_LEXX](https://github.com/iskhakovzak/WS_LEXX-public)
 
-The operating platform of a prop trading desk: trade journal, playbook, performance analytics, live sessions, options calculator, and an AI that reviews trades against the market context. In Russian, English and Uzbek.
+The operating platform of a prop trading desk: trade journal, playbook, performance analytics, live sessions and an options calculator. In Russian, English and Uzbek.
+
+**AI inside:** Claude reviews each trade against a snapshot of the market.
 
 ### WS_CRM
 
 A CRM for companies that sell, ship and manufacture. The request, the invoice, the payment and the shipment are one flow, with telephony, messengers, e-invoicing and local taxes built in.
+
+**AI inside:** Claude answers clients in chats and hands over to a manager when one is needed. It also turns a plain message to the staff bot into a deal, a task or an invoice, fills in product cards and writes client summaries.
 
 ## Open source
 
