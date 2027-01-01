@@ -12,6 +12,7 @@ from collections import Counter
 from datetime import datetime, timedelta
 from pathlib import Path
 
+import cv
 import draw
 import keyboard
 import press
@@ -96,6 +97,19 @@ def put(text, name, value):
     return text
 
 
+def refresh_cv(**live):
+    """Puts the new numbers into the CV and prints it again; while they stay the same, so does the PDF."""
+    old = cv.PAGE.read_text(encoding="utf-8")
+    text = old
+    for name, value in live.items():
+        text = put(text, name, value)
+    if text == old and cv.PDF.exists():
+        return
+    cv.PAGE.write_text(put(text, "day", f"{datetime.now().day} {datetime.now():%B %Y}"), encoding="utf-8", newline="\n")
+    if not cv.print_pdf():  # the next update tries again
+        cv.PAGE.write_text(old, encoding="utf-8", newline="\n")
+
+
 def main():
     words = json.loads(README.with_name("fixes.json").read_text(encoding="utf-8"))
     prs = merged()
@@ -130,6 +144,7 @@ def main():
     total = sum(count for _, count, _, _ in drawn)
     press.draw(stars=total)
     draw.numbers(len(prs), stars(total), len(projects), waiting)
+    refresh_cv(count=str(len(prs)), projects=str(len(projects)), ai=str(sum(ai for _, _, ai, _ in drawn)), stars=stars(total))
     keyboard.everything(drawn, stars)
     repos = [group[0]["repository"] for _, group in ranked]
     spoken = Counter((r["primaryLanguage"]["name"], r["primaryLanguage"]["color"] or "#8c959f") for r in repos if r["primaryLanguage"])

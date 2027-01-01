@@ -241,3 +241,40 @@ def contact(phone):
 
 
 SCENES["contact"], SCENES["contact-phone"] = contact(False), contact(True)
+
+
+def hire(phone):
+    """Hello in six languages, the terms, and a tall Enter key. The better I know a language, the higher its key stands."""
+    def face(large, *small, size=1.2, color=INK, soft=SOFT, more=.8):
+        return centred(f'<b style="font-size:{size}em;line-height:1.1">{large}</b>' + "".join(f'<span style="font-size:{more}em;line-height:1.25;'
+                       f'font-weight:600;color:{soft}">{line}</span>' for line in small), f"color:{color};align-content:center;gap:.16em;white-space:nowrap")
+
+    hello = (("ru", "Привет", "Russian", "fluent", 2.1), ("en", "Hello", "English", "fluent", 2.1), ("uz", "Salom", "Uzbek", "understood", 1.6),
+             ("es", "Hola", "Spanish", "basic", 1.2), ("ko", "안녕", "Korean", "learning", .85), ("zh", "你好", "Chinese", "learning", .85))
+    terms = (("remote", "Remote", "worldwide"), ("fulltime", "Full-time", "in your team"), ("contract", "Contract", "by the project"), ("utc", "UTC+5", "Tashkent"))
+    large, k = (21.8, 1.3) if phone else (33.2, 1)
+    caps = []
+    for i, (id, word, language, level, high) in enumerate(hello):
+        w, line, column = (large / 3, i // 3, i % 3) if phone else (large / 6, 0, i)
+        caps.append(dict(id=id, x=column * w, w=w - .15, y=-2.7 - line * 5.6, d=5.4, high=high, paper=WHITE,
+                         face=face(word, language, level, size=(1.5 if ord(word[0]) > 0x2e80 else 1.26) * k, more=.8 * k ** .6)))
+    for i, (id, word, note) in enumerate(terms):
+        w, line, column = (large / 2, 2 + i // 2, i % 2) if phone else (large / 4, 1, i)
+        caps.append(dict(id=id, x=column * w, w=w - .15, y=-2.7 - line * 5.6, d=5.4, paper="#1d2228", glow=1.0,
+                         face=face(word, note, size=1.4 * k, color="#f2f5f8", soft="#a9b4c0", more=.84 * k ** .6)))
+    place = f"position:absolute;right:1.2em;bottom:{1.5 if phone else 1.1}em;width:3.6em;height:3.6em"
+    words = (f'<div style="position:relative;box-sizing:border-box;height:100%;padding:{1.05 if phone else 1.2}em 1.3em;color:#fff;white-space:nowrap">'
+             f'<b style="font-size:3.35em;line-height:1;letter-spacing:-.02em">Hire me</b>'
+             f'<div style="position:absolute;left:1.35em;bottom:1.25em;font-size:{1.15 if phone else 1.06}em;font-weight:600;line-height:1.35;color:#ffe3de">'
+             f'{"" if phone else "Telegram<br>"}@ws_zr{" on Telegram" if phone else ""}{ARROW}</div>'
+             f'<svg viewBox="0 0 24 24" style="{place}"><path d="M20 4.500V14H5.500M10 9 5 14l5 5" fill="none" stroke="#fff" stroke-width="2.600" '
+             f'stroke-linecap="round" stroke-linejoin="round"/></svg></div>')
+    x, w, y, d = (0, large - .15, -26.3, 7.6) if phone else (33.3, 16.6, -5.5, 11.0)
+    hits = [[id, .3 + i * .26] for i, id in enumerate([key[0] for key in hello])] + [[key[0], 2.1 + i * .22] for i, key in enumerate(terms)]
+    return dict(field=(-10, 32, -9, 48) if phone else (-17, 68, -12, 22), lens=130 if phone else 50, wide=24.3 if phone else 53.6,
+                size=(900, 1230) if phone else (1692, 560), look=-15.2 if phone else -5.75, rise=68 if phone else 57, seed=53,
+                middle=10.9 if phone else 25, long=5.6, waves=[3.3], speed=24, hits=hits, caps=caps,
+                wides=[dict(id="enter", x=x, w=w, y=y, d=d, paper=RED, red=True, face=words)], **(dict(lamps=40) if phone else {}))
+
+
+SCENES["hire"], SCENES["hire-phone"] = hire(False), hire(True)

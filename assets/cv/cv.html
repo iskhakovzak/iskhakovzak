@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Zakir Iskhakov, Senior Software Engineer, AI Expert</title>
+<!-- cv.py prints this page as Zakir-Iskhakov-CV.pdf. update.py keeps the numbers between the comments fresh. -->
+<style>
+@font-face { font-family: "SN Pro"; font-weight: 400; src: url(sn-pro-latin-400-normal.woff2) }
+@font-face { font-family: "SN Pro"; font-weight: 600; src: url(sn-pro-latin-600-normal.woff2) }
+@font-face { font-family: "SN Pro"; font-weight: 800; src: url(sn-pro-latin-800-normal.woff2) }
+@page { size: A4; margin: 0 }
+* { box-sizing: border-box; margin: 0 }
+body { width: 210mm; height: 297mm; padding: 12mm 14mm 9mm; display: flex; flex-direction: column; justify-content: space-between;
+       font: 9.7pt/1.4 "SN Pro", sans-serif; color: #1f2328; print-color-adjust: exact; -webkit-print-color-adjust: exact }
+a { color: inherit; text-decoration: none }
+b { font-weight: 600 }
+header { display: flex; justify-content: space-between; align-items: flex-end }
+h1 { font-size: 29pt; line-height: 1; font-weight: 800; letter-spacing: -.02em }
+header p { font-size: 12.5pt; line-height: 1.3; font-weight: 600; margin-top: 1.6mm }
+dl { display: grid; grid-template-columns: auto auto; gap: .3mm 3mm }
+dt, .soft { color: #59636e }
+.lead { font-size: 11pt; line-height: 1.42 }
+.strip { display: block; width: 100% }
+h2 { font-size: 13.5pt; line-height: 1.2; font-weight: 800; margin-bottom: 1.6mm }
+h2::after { content: ""; display: inline-block; width: 3.4mm; height: 1.5mm; margin-left: .9mm; border-radius: .3mm; background: #d92d1a; border-bottom: .5mm solid #8f1c10 }
+.product { display: grid; grid-template-columns: 8.4mm 1fr; column-gap: 3.4mm }
+.product + .product { margin-top: 2.5mm }
+.product img { width: 8.4mm; display: block }
+h3 { display: flex; justify-content: space-between; align-items: baseline; font-size: 11pt; line-height: 1.3; font-weight: 800 }
+h3 span { font-size: 9.3pt; font-weight: 400 }
+ul { padding-left: 3.6mm }
+li::marker { color: #8c959f }
+.two { display: grid; grid-template-columns: 1.12fr 1fr; column-gap: 7mm }
+.two .product + .product { margin-top: 0 }
+table { border-collapse: collapse }
+td { padding: 0 0 .5mm; vertical-align: top }
+td:first-child { color: #59636e; padding-right: 3mm; white-space: nowrap }
+.said { font-size: 9.05pt; margin-top: 1mm }
+q { quotes: "“" "”" }
+footer { font-size: 8.6pt; color: #59636e }
+</style>
+
+<header>
+  <div>
+    <h1>Zakir Iskhakov</h1>
+    <p>Senior Software Engineer, AI Expert</p>
+  </div>
+  <dl>
+    <dt>Telegram</dt><dd><a href="https://t.me/ws_zr">t.me/ws_zr</a></dd>
+    <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/zakir-isx/">linkedin.com/in/zakir-isx</a></dd>
+    <dt>GitHub</dt><dd><a href="https://github.com/iskhakovzak">github.com/iskhakovzak</a></dd>
+  </dl>
+</header>
+
+<p class="lead">I design AI systems and build the whole product around them: agents, data, backend, interface, servers. 9&nbsp;years in software, 5&nbsp;of them in AI. I work remotely from Tashkent, full-time or by the project.</p>
+
+<img class="strip" src="numbers.svg" alt="9 years in software. 5 years in AI, ChatGPT beta tester since 2022. My accepted pull requests and the stars of those projects, as in the text below.">
+
+<section>
+  <h2>Products, designed and built by me alone</h2>
+  <div class="product">
+    <img src="ws-office.svg" alt="">
+    <div>
+      <h3>WS Office, AI employees for small businesses <span class="soft"><a href="https://app.atlasmarket.uz">app.atlasmarket.uz</a>, since December 2026</span></h3>
+      <p>They answer clients in Telegram, WhatsApp, Instagram and on the phone, book, sell and keep the CRM in order.</p>
+      <ul>
+        <li><b>742 answers in 471 chats in 30 days</b>, half of them within 23 seconds, for $0.14 per chat.</li>
+        <li>Code checks every price, phone and link before an answer leaves. Spending and posting wait for a person.</li>
+        <li>33 modules on one database, 5,751 tests. TypeScript, Node.js, Hono, PostgreSQL, Claude, MCP.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="product">
+    <img src="atlas.svg" alt="">
+    <div>
+      <h3>Atlas Market, a marketplace for 230+ foreign stores <span class="soft"><a href="https://atlasmarket.uz">atlasmarket.uz</a>, since September 2026</span></h3>
+      <p>The buyer pastes a link and gets the whole bill before the order: price, delivery, customs duty and VAT.</p>
+      <ul>
+        <li><b>A page for 200 guests at once in 0.1 seconds</b> instead of up to 10. PageSpeed on a phone: 98 of 100.</li>
+        <li>Tests play random histories of orders, payments and refunds, and the money has to add up in each of them.</li>
+        <li>220 merged pull requests, 2,558 tests. TypeScript, Next.js, React, SQLite, Claude, MCP.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="product">
+    <img src="baesilvy.svg" alt="">
+    <div>
+      <h3>BAESILVY FIT, an online fitness course with its own app <span class="soft"><a href="https://baesilvy.com">baesilvy.com</a>, 2026</span></h3>
+      <p>One code for the site, the Telegram Mini App and the app on the phone, in Russian, English and Uzbek.</p>
+      <ul>
+        <li><b>The AI coach passed 202 of 204 automatic checks</b>, from sharp pain to attempts to break in.</li>
+        <li>500 participants in one second without an error. JavaScript, Node.js, SQLite, Claude.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="two" style="margin-top:2.5mm">
+    <div class="product">
+      <img src="lexx.svg" alt="">
+      <div>
+        <h3><a href="https://github.com/iskhakovzak/WS_LEXX-public">WS_LEXX</a></h3>
+        <p>The platform of a prop trading desk. Claude grades every trade. The source is on GitHub.</p>
+      </div>
+    </div>
+    <div class="product">
+      <img src="crm.svg" alt="">
+      <div>
+        <h3>WS_CRM</h3>
+        <p>From the request to the shipment. AI turns a message into a deal, a task or an invoice.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Open source</h2>
+  <p><b><!-- count -->132<!-- /count --> accepted pull requests in <!-- projects -->104<!-- /projects --> projects</b> with <!-- stars -->4.5M<!-- /stars --> stars in total. <!-- ai -->25<!-- /ai --> of the projects are in AI.</p>
+  <table>
+    <tr><td>AI</td><td>openclaw, ollama, RAGFlow, claude-mem, MoneyPrinterTurbo, Cherry Studio, FunASR</td></tr>
+    <tr><td>Data and cloud</td><td>Apache Druid, Apache SkyWalking, Apache DolphinScheduler, Pulumi, Fluentd</td></tr>
+    <tr><td>Web</td><td>Jest, styled-components, React Hook Form, Vuetify, Babylon.js, Symfony, CakePHP</td></tr>
+  </table>
+  <p class="said"><q>Thank you, this was a real gap between what we told students and what we saved.</q> <span class="soft">Vijay Janapa Reddi, Harvard’s cs249r_book</span></p>
+</section>
+
+<section class="two">
+  <div>
+    <h2>Stack</h2>
+    <table>
+      <tr><td>AI</td><td>Claude, OpenAI, MCP, LangChain</td></tr>
+      <tr><td>Models</td><td>PyTorch, Hugging Face</td></tr>
+      <tr><td>Services</td><td>Python, FastAPI, Node.js, Hono, Rust, Go, PHP</td></tr>
+      <tr><td>Interface</td><td>TypeScript, React, Next.js, Tailwind, Capacitor</td></tr>
+      <tr><td>Data</td><td>PostgreSQL, Redis, MongoDB, SQLite</td></tr>
+      <tr><td>Cloud</td><td>Docker, Kubernetes, Terraform, AWS, Azure, GCP</td></tr>
+    </table>
+  </div>
+  <div>
+    <h2>Languages and time</h2>
+    <table>
+      <tr><td>Fluent</td><td>Russian, English</td></tr>
+      <tr><td>Understood</td><td>Uzbek</td></tr>
+      <tr><td>Basic</td><td>Spanish</td></tr>
+      <tr><td>Learning</td><td>Korean, Chinese</td></tr>
+      <tr><td>Time zone</td><td>UTC+5, 3 to 4 hours ahead of Berlin</td></tr>
+    </table>
+  </div>
+</section>
+
+<footer>How each product was built, with the numbers in detail: github.com/iskhakovzak. Open-source numbers of <!-- day -->1 January 2027<!-- /day -->.</footer>
+</html>

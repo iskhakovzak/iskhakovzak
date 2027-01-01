@@ -76,24 +76,29 @@ def fold(name, words):
 
 
 def numbers(accepted, stars, projects, waiting):
-    """What I have behind me and the live numbers, a key for each; the same in both themes."""
+    """What I have behind me and the live numbers, a key for each; the same in both themes. The CV goes without what is in review."""
     facts = (("9", "years in", "software"), ("5", "years in AI, ChatGPT beta", "tester since 2022"), (f"{accepted:,}", "pull requests", "accepted"),
              (stars, "stars on those", f"{projects:,} projects"), (f"{waiting:,}", "more in review", "right now"))
-    for phone in (False, True):
-        width, gap, lip, pad, big, small, high = (340, 8, 7, 9, 29, 10.6, 80) if phone else (800, 8, 9, 14, 38, 12.5, 98)
-        wide = (104, 228, 108, 108, 108) if phone else (128, 222, 132, 150, 136)
-        p = Sheet(width, "dark")
-        p.c.update(value="#f0f3f6", note="#aab4bf", pale="#ffe3de")
-        x = y = 0
-        for i, ((value, *words), w) in enumerate(zip(facts, wide)):
-            red, before = i == 1, len(p.items)
-            p.text(value, x + pad, y + big * 1.1, big, "on" if red else "value", "b")
-            for j, word in enumerate(words):
-                p.text(word, x + pad, y + big * 1.1 + small * (1.6 + 1.3 * j), small, "pale" if red else "note")
-            inside = "".join(p.items[before:])
-            p.items[before:] = [cap(x, y, w, high, lip, red, inside, 1 + i * .12)]
-            x += w + gap
-            if x > width and i < len(facts) - 1:
-                x, y = 0, y + high + gap
-        p.save(f"numbers{'-phone' if phone else ''}.svg", y + high,
-               "; ".join(" ".join(fact) for fact in facts), pushed(lip))
+    strip("numbers", facts, (128, 222, 132, 150, 136), False)
+    strip("numbers-phone", facts, (104, 228, 108, 108, 108), True)
+    strip("cv/numbers", facts[:-1], (160, 252, 176, 188), False)
+
+
+def strip(file, facts, wide, phone):
+    """Dark keys in a row, the second one red: a number and the words under it on each."""
+    width, gap, lip, pad, big, small, high = (340, 8, 7, 9, 29, 10.6, 80) if phone else (800, 8, 9, 14, 38, 12.5, 98)
+    p = Sheet(width, "dark")
+    p.c.update(value="#f0f3f6", note="#aab4bf", pale="#ffe3de")
+    x = y = 0
+    for i, ((value, *words), w) in enumerate(zip(facts, wide)):
+        red, before = i == 1, len(p.items)
+        p.text(value, x + pad, y + big * 1.1, big, "on" if red else "value", "b")
+        for j, word in enumerate(words):
+            p.text(word, x + pad, y + big * 1.1 + small * (1.6 + 1.3 * j), small, "pale" if red else "note")
+        inside = "".join(p.items[before:])
+        p.items[before:] = [cap(x, y, w, high, lip, red, inside, 1 + i * .12)]
+        x += w + gap
+        if x > width and i < len(facts) - 1:
+            x, y = 0, y + high + gap
+    p.save(f"{file}.svg", y + high,
+           "; ".join(" ".join(fact) for fact in facts), pushed(lip))

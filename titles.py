@@ -5,7 +5,7 @@ They change only by hand. Run after a change: python titles.py
 from draw import ADV, THEMES, Sheet, fold
 from iso import shade, write
 
-SECTIONS = {"stack": "The whole stack", "products": "Products", "source": "Open source", "button": "The red button", "contact": "Contact"}
+SECTIONS = {"hire": "Hire me", "stack": "The whole stack", "products": "Products", "source": "Open source", "button": "The red button", "contact": "Contact"}
 # file, name, line under it, is that line an address
 PRODUCTS = (("ws-office", "WS Office", "app.atlasmarket.uz", True), ("atlas", "Atlas Market", "atlasmarket.uz", True),
             ("baesilvy", "BAESILVY FIT", "baesilvy.com", True), ("lexx", "WS_LEXX", "source on GitHub", True),
@@ -82,8 +82,17 @@ def ai():
     p.save("ai.svg", 24, "AI")
 
 
+def cv(file):
+    """The sign alone, for the CV."""
+    p = Sheet(48, "light")
+    p.items.append(sign(file, "light"))
+    p.save(f"cv/{file}.svg", 53, file)
+
+
 def everything():
     ai()
+    for file, *_ in PRODUCTS:
+        cv(file)
     print(fold("details", "All five products in detail"))
     for theme in THEMES:
         sizes = {file: section(theme, file, words) for file, words in SECTIONS.items()}

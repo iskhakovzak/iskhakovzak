@@ -32,9 +32,38 @@ Agents, data, backend, interface, servers: I take a product from the first schem
 
 On GitHub for 7 years. My first account is lost, so the history here starts in 2025.
 
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-hire-dark.svg"><img src="assets/title-hire-light.svg" width="147" alt="Hire me"></picture></h2>
+
+I am Zakir Iskhakov. I work remotely from Tashkent, three to four hours ahead of Berlin, full-time or by the project.
+
+<p>
+<a href="https://t.me/ws_zr"><picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="assets/3d/hire-phone-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/hire-still.webp">
+  <source media="(max-width: 900px)" type="image/heic" srcset="assets/3d/hire-phone.webp">
+  <source media="(max-width: 900px)" type="image/avif" srcset="assets/3d/hire-phone.avif">
+  <source media="(max-width: 900px)" srcset="assets/3d/hire-phone.webp">
+  <source type="image/heic" srcset="assets/3d/hire.webp">
+  <source type="image/avif" srcset="assets/3d/hire.avif">
+  <img src="assets/3d/hire.webp" width="100%" alt="Hello in six languages: Russian and English are fluent, Uzbek I understand, Spanish is basic, Korean and Chinese I am learning. Remote, full-time or contract, UTC+5. The large red key says: Hire me, Telegram @ws_zr."></picture></a>
+</p>
+
+<p>
+<a href="https://t.me/ws_zr"><picture><source media="(max-width: 900px)" srcset="assets/cases/telegram-phone.svg" width="100%"><img src="assets/cases/telegram.svg" width="32.6%" alt="Write to me, @ws_zr on Telegram"></picture></a>
+<a href="https://www.linkedin.com/in/zakir-isx/"><picture><source media="(max-width: 900px)" srcset="assets/cases/linkedin-phone.svg" width="100%"><img src="assets/cases/linkedin.svg" width="32.6%" alt="LinkedIn, in/zakir-isx"></picture></a>
+<a href="assets/cv/Zakir-Iskhakov-CV.pdf"><picture><source media="(max-width: 900px)" srcset="assets/cases/cv-phone.svg" width="100%"><img src="assets/cases/cv.svg" width="32.6%" alt="My CV, one page, PDF"></picture></a>
+</p>
+
+What I take on:
+
+- **AI employees and agents** that talk to clients, use your tools and call a person in time. [How it works in WS Office](cases/ws-office.md)
+- **Shops and marketplaces** where the money adds up and the pages stay fast. [How it works in Atlas Market](cases/atlas.md)
+- **Apps for the web, Telegram and the phone** from one code. [How it works in BAESILVY FIT](cases/baesilvy-fit.md)
+- **AI inside the product you already have:** prompts, tools, search over documents, tests and costs.
+
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-products-dark.svg"><img src="assets/title-products-light.svg" width="165" alt="Products"></picture></h2>
 
-Five products, and AI works inside every one of them. Its part is the red key.
+Five products that I designed and built alone. AI works inside every one of them, and its part is the red key.
 
 <p>
 <a href="https://app.atlasmarket.uz"><picture>
@@ -88,6 +117,14 @@ Five products, and AI works inside every one of them. Its part is the red key.
   <img src="assets/3d/crm.webp" width="49.5%" alt="WS_CRM, from the request to the shipment. AI reads the message and makes it a deal, a task or an invoice."></picture>
 </p>
 
+What was hard in three of them, how I solved it and what came out:
+
+<p>
+<a href="cases/ws-office.md"><picture><source media="(max-width: 900px)" srcset="assets/cases/ws-office-phone.svg"><img src="assets/cases/ws-office.svg" width="100%" alt="WS Office: AI answers a client in 23 seconds, the median of 742 answers in 471 chats in 30 days. Code looks up every price before it is sent, spending and posting wait for a person. Read the case."></picture></a>
+<a href="cases/atlas.md"><picture><source media="(max-width: 900px)" srcset="assets/cases/atlas-phone.svg"><img src="assets/cases/atlas.svg" width="100%" alt="Atlas Market: a shop that holds 200 guests at once. A page takes 0.1 seconds instead of 10. One bill from 230+ stores, customs included. Read the case."></picture></a>
+<a href="cases/baesilvy-fit.md"><picture><source media="(max-width: 900px)" srcset="assets/cases/baesilvy-fit-phone.svg"><img src="assets/cases/baesilvy-fit.svg" width="100%" alt="BAESILVY FIT: an AI coach that passed its exam, 202 of 204 automatic checks. It answers well or calls a human coach. Read the case."></picture></a>
+</p>
+
 Open them: [WS Office](https://app.atlasmarket.uz), [Atlas Market](https://atlasmarket.uz), [BAESILVY FIT](https://baesilvy.com) and its [Telegram app](https://t.me/baesilvy_fit_bot), [the source of WS_LEXX](https://github.com/iskhakovzak/WS_LEXX-public). WS_CRM is private.
 
 <details><summary><picture><source media="(max-width: 900px)" srcset="assets/details-phone.svg" width="93%"><img src="assets/details.svg" width="97%" align="middle" alt="All five products in detail"></picture></summary>
@@ -96,7 +133,7 @@ Open them: [WS Office](https://app.atlasmarket.uz), [Atlas Market](https://atlas
 
 AI employees for small businesses. They answer clients in every messenger and on the phone, book, sell and send the payment link, on one database with the CRM.
 
-<img src="assets/ai.svg" width="34" align="absmiddle" alt="AI inside:"> Claude does the thinking, and any spending or public post waits for a person’s approval. The office is also an MCP server, so other AI assistants can run it.
+<img src="assets/ai.svg" width="34" align="absmiddle" alt="AI inside:"> Claude does the thinking, and any spending or public post waits for a person’s approval. The office is also an MCP server, so other AI assistants can run it. [How I built it](cases/ws-office.md)
 
 <p>
 <a href="https://app.atlasmarket.uz"><picture>
@@ -122,7 +159,7 @@ The screens show demo data: the AI employee sells in Uzbek, agrees on delivery a
 
 A marketplace that opens 230+ stores in the US, Europe and China to Uzbekistan. The customer pastes a product link and gets a full bill in soums: price, delivery, customs and tax. Atlas buys the item and brings it to Tashkent.
 
-<img src="assets/ai.svg" width="34" align="absmiddle" alt="AI inside:"> In support, Claude can draft the reply for the operator or take a simple question itself, while money, refunds and complaints always go to a person. An open MCP server at `atlasmarket.uz/api/mcp` lets AI assistants total up an order draft.
+<img src="assets/ai.svg" width="34" align="absmiddle" alt="AI inside:"> In support, Claude can draft the reply for the operator or take a simple question itself, while money, refunds and complaints always go to a person. An open MCP server at `atlasmarket.uz/api/mcp` lets AI assistants total up an order draft. [How I built it](cases/atlas.md)
 
 <p>
 <a href="https://atlasmarket.uz"><picture>
@@ -135,7 +172,7 @@ A marketplace that opens 230+ stores in the US, Europe and China to Uzbekistan. 
 
 An online fitness course with its own storefront and its own app. The site sells the course, in full or in three payments. The training happens in a [Telegram Mini App](https://t.me/baesilvy_fit_bot): 18 workouts by week, a food diary with local recipes, quests and a participants’ chat. In Russian, Uzbek and English.
 
-<img src="assets/ai.svg" width="34" align="absmiddle" alt="AI inside:"> A coach on Claude answers around the clock about the programme, technique and the app, in the language of the question. Pain, injuries and health go to a human coach.
+<img src="assets/ai.svg" width="34" align="absmiddle" alt="AI inside:"> A coach on Claude answers around the clock about the programme, technique and the app, in the language of the question. Pain, injuries and health go to a human coach. [How I built it](cases/baesilvy-fit.md)
 
 <p>
 <a href="https://baesilvy.com"><picture>
@@ -234,7 +271,7 @@ What the maintainers wrote about it:
 - **awesome-llm-apps** ★ 150k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Matches between two AI models credited to the models that really played, even after a menu changes. [#1790](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1790)
 - **iptv** ★ 148k<br>Regional TV stations shown with their own logos in a public playlist of 11,202 channels. [#64491](https://github.com/iptv-org/iptv/pull/64491)
 - **claude-mem** ★ 124k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Archived Codex sessions included when the owner’s goals are collected. [#8713](https://github.com/thedotmack/claude-mem/pull/8713)<br>Separating agent-written prompts from the owner’s by decoding serialized tool calls correctly, Windows paths and Unicode escapes included. [#8521](https://github.com/thedotmack/claude-mem/pull/8521)
-- **hyperframes** ★ 117k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Figma layers imported with the exact brand variable they are bound to, aliases told apart. [#11330](https://github.com/heygen-com/hyperframes/pull/11330)
+- **hyperframes** ★ 118k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Figma layers imported with the exact brand variable they are bound to, aliases told apart. [#11330](https://github.com/heygen-com/hyperframes/pull/11330)
 - **ragflow** ★ 97k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>BigQuery as a working data source for RAG: validation and row loading against the real Go client. [#24532](https://github.com/infiniflow/ragflow/pull/24532)
 - **worldmonitor** ★ 96k<br>Calendar dates in search and two panels that keep their day in US time zones. [#13236](https://github.com/koala73/worldmonitor/pull/13236)
 - **Mole** ★ 79k<br>Live disk speed on Windows, even with a virtual drive such as Google Drive connected. [#2858](https://github.com/tw93/Mole/pull/2858)
@@ -378,4 +415,6 @@ Press it, submit the form that opens, and you are counted within a few minutes. 
   <img src="assets/3d/contact.webp" width="100%" alt="Write to me on Telegram: @ws_zr"></picture></a>
 </p>
 
-Apart from the screenshots and the logos, every picture here is made by <!-- lines -->2,460<!-- /lines --> lines of Python in [this repository](https://github.com/iskhakovzak/iskhakovzak): the 3D scenes in Blender, the flat ones as SVG. The numbers come from [GitHub search](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aiskhakovzak+-user%3Aiskhakovzak&type=pullrequests) every three hours. The logos belong to their owners.
+Or look at [my LinkedIn](https://www.linkedin.com/in/zakir-isx/) and [my CV](assets/cv/Zakir-Iskhakov-CV.pdf), one page to pass on.
+
+Apart from the screenshots and the logos, every picture here is made by <!-- lines -->2,809<!-- /lines --> lines of Python in [this repository](https://github.com/iskhakovzak/iskhakovzak): the 3D scenes in Blender, the flat ones as SVG. The open-source numbers come from [GitHub search](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aiskhakovzak+-user%3Aiskhakovzak&type=pullrequests) every three hours. The logos belong to their owners.
