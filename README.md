@@ -198,7 +198,7 @@ Beyond these: agents with tools and approvals, search over documents, voice call
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-source-dark.svg"><img src="assets/title-source-light.svg" width="217" alt="Open source"></picture></h2>
 
-So far <!-- count -->131<!-- /count --> of my pull requests are accepted in <!-- projects -->103<!-- /projects --> projects, <!-- ai -->26<!-- /ai --> of them in AI. <!-- waiting -->226<!-- /waiting --> more are in review now. Every project is a key here, pressed in the order in which my code was accepted. Small keys show a logo or the first letter:
+So far <!-- count -->131<!-- /count --> of my pull requests are accepted in <!-- projects -->103<!-- /projects --> projects, <!-- ai -->26<!-- /ai --> of them in AI. <!-- waiting -->225<!-- /waiting --> more are in review now. Every project is a key here, pressed in the order in which my code was accepted. Small keys show a logo or the first letter:
 
 <p>
 <picture>
