@@ -4,12 +4,12 @@
 
 Atlas Market buys in the stores of the US, Europe and China and brings the goods to Tashkent. The buyer pastes a link to a product and gets the whole bill in soums. I designed and built it alone.
 
-| | |
-| --- | --- |
-| Since | 15 September 2026 |
-| Size | 1,283 commits, 220 merged pull requests, 2,558 tests |
-| Built with | TypeScript, Next.js, React, Tailwind, Drizzle, SQLite, its own server, Claude, MCP |
-| Open it | [atlasmarket.uz](https://atlasmarket.uz) |
+<table>
+<tr><td>Since</td><td>15 September 2026</td></tr>
+<tr><td>Size</td><td>1,283 commits, 220 merged pull requests, 2,558 tests</td></tr>
+<tr><td>Built with</td><td>TypeScript, Next.js, React, Tailwind, Drizzle, SQLite, its own server, Claude, MCP</td></tr>
+<tr><td>Open it</td><td><a href="https://atlasmarket.uz">atlasmarket.uz</a></td></tr>
+</table>
 
 <p>
 <a href="https://atlasmarket.uz"><picture>
@@ -55,12 +55,12 @@ In December I checked the whole site for holes and closed all 30 findings. Every
 
 ## What came out
 
-| | |
-| --- | --- |
-| Stores | 230+ in the US, Europe and China |
-| A page for 200 guests at once | 0.1 seconds instead of up to 10 |
-| PageSpeed on a phone, 1 January 2027 | performance 98, accessibility 100, best practices 96, SEO 100 |
-| For other AI assistants | an open MCP server at `atlasmarket.uz/api/mcp` totals up an order draft |
+<table>
+<tr><td>Stores</td><td>230+ in the US, Europe and China</td></tr>
+<tr><td>A page for 200 guests at once</td><td>0.1 seconds instead of up to 10</td></tr>
+<tr><td>PageSpeed on a phone, 1 January 2027</td><td>performance 98, accessibility 100, best practices 96, SEO 100</td></tr>
+<tr><td>For other AI assistants</td><td>an open MCP server at <code>atlasmarket.uz/api/mcp</code> totals up an order draft</td></tr>
+</table>
 
 ## Next
 

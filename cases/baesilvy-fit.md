@@ -4,12 +4,12 @@
 
 BAESILVY FIT is an online fitness course of 18 workouts in six weeks, at home or in the gym. I designed and built its site, its app and its AI coach alone.
 
-| | |
-| --- | --- |
-| Where it works | on the site, in Telegram and as an app on the phone, all from one code |
-| Languages | Russian, English and Uzbek, in Latin and in Cyrillic letters |
-| Built with | HTML, CSS and JavaScript without a framework, Node.js, SQLite, Claude |
-| Open it | [baesilvy.com](https://baesilvy.com), [the app in Telegram](https://t.me/baesilvy_fit_bot) |
+<table>
+<tr><td>Where it works</td><td>on the site, in Telegram and as an app on the phone, all from one code</td></tr>
+<tr><td>Languages</td><td>Russian, English and Uzbek, in Latin and in Cyrillic letters</td></tr>
+<tr><td>Built with</td><td>HTML, CSS and JavaScript without a framework, Node.js, SQLite, Claude</td></tr>
+<tr><td>Open it</td><td><a href="https://baesilvy.com">baesilvy.com</a>, <a href="https://t.me/baesilvy_fit_bot">the app in Telegram</a></td></tr>
+</table>
 
 <p>
 <a href="https://baesilvy.com"><picture>
@@ -60,12 +60,12 @@ An automatic attacker tries to guess passwords, read the orders of others, open 
 
 The last check before the opening, 6 December 2026:
 
-| | |
-| --- | --- |
-| The exam of the AI coach | 202 of 204 checks |
-| 500 participants in one second | no errors |
-| Attacks on the API | the app held in 61 of 61 checks |
-| Tests of the server | all 33 sets passed |
+<table>
+<tr><td>The exam of the AI coach</td><td>202 of 204 checks</td></tr>
+<tr><td>500 participants in one second</td><td>no errors</td></tr>
+<tr><td>Attacks on the API</td><td>the app held in 61 of 61 checks</td></tr>
+<tr><td>Tests of the server</td><td>all 33 sets passed</td></tr>
+</table>
 
 ## Next
 

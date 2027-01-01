@@ -4,12 +4,12 @@
 
 WS Office is the office of a small business: chats, sales, booking and social networks on one database, and AI employees who work in all of it. I designed and built it alone.
 
-| | |
-| --- | --- |
-| In use | since December 2026, every day in my own office |
-| Size | 33 modules on one database, 5,751 tests |
-| Built with | TypeScript, Node.js, Hono, PostgreSQL, Drizzle, Claude, MCP |
-| Open it | [app.atlasmarket.uz](https://app.atlasmarket.uz) |
+<table>
+<tr><td>In use</td><td>since December 2026, every day in my own office</td></tr>
+<tr><td>Size</td><td>33 modules on one database, 5,751 tests</td></tr>
+<tr><td>Built with</td><td>TypeScript, Node.js, Hono, PostgreSQL, Drizzle, Claude, MCP</td></tr>
+<tr><td>Open it</td><td><a href="https://app.atlasmarket.uz">app.atlasmarket.uz</a></td></tr>
+</table>
 
 <p>
 <a href="https://app.atlasmarket.uz"><picture>
@@ -71,12 +71,12 @@ When its instructions change, it takes an exam. Up to 15 questions of real clien
 
 My own office from 3 December 2026 to 1 January 2027:
 
-| | |
-| --- | --- |
-| Answers | 742 in 471 chats |
-| Time to an answer | half of them within 23 seconds, 73% within a minute |
-| Handed over to a person | 436 times: the client asked for one, complained, or the AI could not help |
-| Cost of the AI | $67.22 in total, $0.14 per chat |
+<table>
+<tr><td>Answers</td><td>742 in 471 chats</td></tr>
+<tr><td>Time to an answer</td><td>half of them within 23 seconds, 73% within a minute</td></tr>
+<tr><td>Handed over to a person</td><td>436 times: the client asked for one, complained, or the AI could not help</td></tr>
+<tr><td>Cost of the AI</td><td>$67.22 in total, $0.14 per chat</td></tr>
+</table>
 
 ## Next
 
