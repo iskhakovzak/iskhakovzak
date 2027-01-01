@@ -12,9 +12,10 @@ from iso import LEFT, TOP, Space, path, write
 RED, PALE = ("#d92d1a", "#a82214", "#7d180d"), ("#eef1f4", "#bac3cc", "#8f99a4")  # surface, left side, right side
 CASE = ("#1a1f26", "#0a0d11", "#050709")
 INK, SOFT = "#1f2328", "#59636e"
-SIZES = (28, 22, 17, 14, 11.5, 9.5, 8, 7, 6.2)  # letters come in these sizes only
+SIZES = (28, 22, 17, 14, 11.5, 9.5, 8, 7, 6)  # letters come in these sizes only
 LEAST = 6500  # stars; smaller projects get a key of this size, or it could not be seen
 BEAT = .24  # seconds between two keystrokes
+PARTED = {"hyperframes": "hyper\u00adframes"}  # long words that may be divided, and where
 
 
 def squares(values, heights, x, y, w, h):
@@ -47,13 +48,14 @@ def places(projects, *room):
 
 def fit(name, wide, high, most=3):
     """The name in one or more lines, and the largest size at which it fits with the stars under it."""
-    cuts = [m.start() for m in re.finditer(r"(?<=[a-z])(?=[A-Z])|(?<=[-_.])(?=.)", name)]
+    name = PARTED.get(name, name)
+    cuts = [m.start() for m in re.finditer(r"(?<=[a-z])(?=[A-Z])|(?<=[-_.\u00ad])(?=.)", name)]
     best = ([name], 0)
     for n in range(min(len(cuts), most - 1) + 1):
         least = best[1] * 1.2  # one more line has to be worth it
         for chosen in combinations(cuts, n):
             edges = (0, *chosen, len(name))
-            lines = [name[a:b] for a, b in zip(edges, edges[1:])]
+            lines = [re.sub("\u00ad$", "-", name[a:b]).replace("\u00ad", "") for a, b in zip(edges, edges[1:])]
             if n and min(map(len, lines)) < 3:
                 continue
             room = min(wide / (max(map(len, lines)) * ADV), high / (len(lines) * 1.12 + .95))
@@ -61,6 +63,11 @@ def fit(name, wide, high, most=3):
             if size > max(best[1], least - .01):
                 best = (lines, size)
     return best
+
+
+def alone(w, h):
+    """Size of the first letter on a key that is too small for the name."""
+    return next((s for s in SIZES if s <= min(w, h) * .5), SIZES[-1])
 
 
 def queue(boxes):
@@ -124,16 +131,20 @@ def solid(theme, projects, short):
         drawing = sides + f'<path fill="url(#{"red" if ai else "pale"})" d="{top}"/>' + shades(top, times)
         pad = 7 if min(w, d) > 62 else 4 if min(w, d) > 52 else 2.5
         lines, size = fit(name, w - 2 * inset - pad * 1.4, d - 2 * inset - pad * 1.6)
+        color = "#ffffff" if ai else INK
         if size:
-            color, base = ("#ffffff" if ai else INK), y + inset + pad + size * .74
+            base = y + inset + pad + size * .74
             for i, line in enumerate(lines):
                 drawing += write(p, line, size, "b", color, (*TOP, *board.at(x + inset + pad, base + i * size * 1.12, h)))
-            small = max(6.2, size * .76)
+            small = max(6, size * .76)
             drawing += write(p, short(stars), small, "r", color if ai else SOFT,
                              (*TOP, *board.at(x + inset + pad, base + (len(lines) - 1) * size * 1.12 + small * 1.36, h)))
+        else:
+            size = alone(w, d)
+            drawing += write(p, name[0].upper(), size, "b", color, (*TOP, *board.at(x + w / 2, y + d / 2 + size * .36, h)), True)
         if len(times) > 2:
             count = min(18, (h - 9) * .72)
-            drawing += write(p, str(len(times)), count, "b", "#ffffff" if ai else INK,
+            drawing += write(p, str(len(times)), count, "b", color,
                              (*LEFT, *board.at(x + inset + 3, y + d - inset * .5, h - 3 - count * .74)))
         # a key sinks into the case: what is below its foot stays hidden
         foot = [board.at(*q) for q in ((x, y + d), (x + w, y + d), (x + w, y))]
@@ -168,15 +179,18 @@ def flat(theme, projects, short):
         drawing = f'<path fill="{"#d92d1a" if ai else "#eef1f4"}" d="{top}"/>' + shades(top, times)
         pad = 7 if min(w, h) > 50 else 4 if min(w, h) > 34 else 2.5
         lines, size = fit(name, w - pad * 1.4, h - pad * 1.6)
+        color, first = "on" if ai else "name", len(p.items)
         if size:
-            color, first = "on" if ai else "name", len(p.items)
             for i, line in enumerate(lines):
                 p.text(line, x + pad, y + pad + size * (.74 + 1.12 * i), size, color, "b")
-            small = max(6.2, size * .76)
+            small = max(6, size * .76)
             p.text(short(stars), x + pad, y + pad + size * (.74 + 1.12 * (len(lines) - 1)) + small * 1.36, small,
                    color if ai else "stars")
-            drawing += "".join(p.items[first:])
-            del p.items[first:]
+        else:
+            size = alone(w, h)
+            p.text(name[0].upper(), x + w / 2, y + h / 2 + size * .36, size, color, "b", "middle")
+        drawing += "".join(p.items[first:])
+        del p.items[first:]
         p.items.append(pressed(drawing, times))
     y = high + 2 * rim + 28
     p.text("size: GitHub stars", 1, y, 11.5, "soft")

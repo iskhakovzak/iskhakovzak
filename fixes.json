@@ -107,5 +107,21 @@
   "ultraworkers/claw-code#4283": "Conversations with an AI coding agent exported under the file name you typed, `.md` and `.json` included.",
   "joewalnes/websocketd#488": "The last error lines of a program kept in the log, even when it exits right after writing them.",
   "kivy/kivy#9780": "Finger moves and releases that reach the page being touched, so drawing works inside a swipeable layout.",
-  "nsqio/nsq#1567": "64-bit ids that survive JSON filtering between message queues, with every digit kept."
+  "nsqio/nsq#1567": "64-bit ids that survive JSON filtering between message queues, with every digit kept.",
+  "ollama/ollama#21176": "Chat titles written by local models that keep C#, .NET and people’s names intact.",
+  "ultraworkers/claw-code#4292": "An AI coding session that survives a failed request or command and keeps the work already done.",
+  "Shubhamsaboo/awesome-llm-apps#1790": "Matches between two AI models credited to the models that really played, even after a menu changes.",
+  "harry0703/MoneyPrinterTurbo#2115": "Russian video captions split by sentence, not at the dot of every abbreviation.",
+  "iptv-org/iptv#64491": "Regional TV stations shown with their own logos in a public playlist of 11,202 channels.",
+  "heygen-com/hyperframes#11330": "Figma layers imported with the exact brand variable they are bound to, aliases told apart.",
+  "tw93/Mole#2858": "Live disk speed on Windows, even with a virtual drive such as Google Drive connected.",
+  "Yuan1z0825/nature-skills#331": "Full page ranges in the PubMed references that AI agents export for scientific papers.",
+  "lyswhut/lx-music-desktop#3129": "Playlists that keep their songs after being deleted and imported again.",
+  "CherryHQ/cherry-studio#31580": "Word exports of AI chats with every paragraph of a list item under its own number.",
+  "AlexsJones/llmfit#1543": "Speed forecasts for mixture-of-experts models such as DeepSeek and GLM, from the real width of their experts.",
+  "Thysrael/Horizon#565": "Bluesky sources sorted into your own categories in an AI news digest.",
+  "apache/dolphinscheduler#19052": "Backfills of a scheduled workflow that stop at the selected end time, to the second.",
+  "fluent/fluentd#5923": "Log events from TCP and UDP stamped with their own time instead of the time they arrived.",
+  "johnkerl/miller#2528": "Milliseconds in timestamps printed exactly as they were recorded.",
+  "violentmonkey/violentmonkey#2816": "Userscripts that run on addresses written with the default port, as Chrome’s own patterns do."
 }

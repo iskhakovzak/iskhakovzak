@@ -127,7 +127,7 @@ A CRM for companies that sell, ship and manufacture. The request, the invoice, t
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-source-dark.svg"><img src="assets/title-source-light.svg" width="217" alt="Open source"></picture></h2>
 
-So far <!-- count -->114<!-- /count --> of my pull requests are accepted in <!-- projects -->87<!-- /projects --> projects, <!-- ai -->17<!-- /ai --> of them in AI. <!-- waiting -->225<!-- /waiting --> more are in review now. Every project is a key here, pressed in the order in which my code was accepted:
+So far <!-- count -->125<!-- /count --> of my pull requests are accepted in <!-- projects -->97<!-- /projects --> projects, <!-- ai -->24<!-- /ai --> of them in AI. <!-- waiting -->226<!-- /waiting --> more are in review now. Every project is a key here, pressed in the order in which my code was accepted; small keys show just the first letter:
 
 <p>
 <picture>
@@ -152,24 +152,31 @@ And the languages they are written in:
 <!-- list -->
 
 - **orca** ★ 228k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Bold italics from AI agents shown properly in Telegram and iMessage, without stray marks. [#99378](https://github.com/stablyai/orca/pull/99378)
-- **claw-code** ★ 194k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Keep the REPL open when a command or request fails [#4292](https://github.com/ultraworkers/claw-code/pull/4292)<br>Conversations with an AI coding agent exported under the file name you typed, `.md` and `.json` included. [#4283](https://github.com/ultraworkers/claw-code/pull/4283)
-- **ollama** ★ 192k<br>App/ui: keep C\#, .NET and names next to punctuation in chat titles [#21176](https://github.com/ollama/ollama/pull/21176)
-- **MoneyPrinterTurbo** ★ 151k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Sentence segmentation for Whisper captions: abbreviations, decimals and times stay whole in English, Chinese and Japanese. [#2088](https://github.com/harry0703/MoneyPrinterTurbo/pull/2088)
-- **iptv** ★ 148k<br>Use the feed's own logo in the public playlists [#64491](https://github.com/iptv-org/iptv/pull/64491)
+- **claw-code** ★ 194k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>An AI coding session that survives a failed request or command and keeps the work already done. [#4292](https://github.com/ultraworkers/claw-code/pull/4292)<br>Conversations with an AI coding agent exported under the file name you typed, `.md` and `.json` included. [#4283](https://github.com/ultraworkers/claw-code/pull/4283)
+- **ollama** ★ 192k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Chat titles written by local models that keep C#, .NET and people’s names intact. [#21176](https://github.com/ollama/ollama/pull/21176)
+- **MoneyPrinterTurbo** ★ 151k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Russian video captions split by sentence, not at the dot of every abbreviation. [#2115](https://github.com/harry0703/MoneyPrinterTurbo/pull/2115)<br>Sentence segmentation for Whisper captions: abbreviations, decimals and times stay whole in English, Chinese and Japanese. [#2088](https://github.com/harry0703/MoneyPrinterTurbo/pull/2088)
+- **awesome-llm-apps** ★ 150k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Matches between two AI models credited to the models that really played, even after a menu changes. [#1790](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1790)
+- **iptv** ★ 148k<br>Regional TV stations shown with their own logos in a public playlist of 11,202 channels. [#64491](https://github.com/iptv-org/iptv/pull/64491)
 - **claude-mem** ★ 124k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Archived Codex sessions included when the owner’s goals are collected. [#8713](https://github.com/thedotmack/claude-mem/pull/8713)<br>Separating agent-written prompts from the owner’s by decoding serialized tool calls correctly, Windows paths and Unicode escapes included. [#8521](https://github.com/thedotmack/claude-mem/pull/8521)
+- **hyperframes** ★ 117k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Figma layers imported with the exact brand variable they are bound to, aliases told apart. [#11330](https://github.com/heygen-com/hyperframes/pull/11330)
+
+<details><summary>89 more projects</summary>
+
 - **ragflow** ★ 97k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>BigQuery as a working data source for RAG: validation and row loading against the real Go client. [#24532](https://github.com/infiniflow/ragflow/pull/24532)
+- **Mole** ★ 79k<br>Live disk speed on Windows, even with a virtual drive such as Google Drive connected. [#2858](https://github.com/tw93/Mole/pull/2858)
 - **memos** ★ 65k<br>Tag filters that work with invisible Unicode characters, such as the joiners in Persian. [#6980](https://github.com/usememos/memos/pull/6980)
-
-<details><summary>79 more projects</summary>
-
 - **Pake** ★ 64k<br>Custom tray icons packaged into the Windows installer. [#1499](https://github.com/tw93/Pake/pull/1499)
 - **Motrix** ★ 60k<br>Import of cURL commands with grouped options such as `-fsSL` and `-LO`. [#2692](https://github.com/agalwood/Motrix/pull/2692)
+- **nature-skills** ★ 58k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Full page ranges in the PubMed references that AI agents export for scientific papers. [#331](https://github.com/Yuan1z0825/nature-skills/pull/331)
+- **lx-music-desktop** ★ 57k<br>Playlists that keep their songs after being deleted and imported again. [#3129](https://github.com/lyswhut/lx-music-desktop/pull/3129)
+- **cherry-studio** ★ 55k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Word exports of AI chats with every paragraph of a list item under its own number. [#31580](https://github.com/CherryHQ/cherry-studio/pull/31580)
 - **3x-ui** ★ 52k<br>Client search by comment as well as e-mail, with a search box that fits all 14 languages. [#7913](https://github.com/MHSanaei/3x-ui/pull/7913)
 - **CowAgent** ★ 48k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Encoding detection in the agent’s web tool, so the model reads Shift_JIS and UTF-16 files as real text. [#4786](https://github.com/zhayujie/CowAgent/pull/4786)
 - **jest** ★ 45k<br>Aligned output of tables, objects and stacks inside `console.group()`. [#16955](https://github.com/jestjs/jest/pull/16955)
 - **react-hook-form** ★ 44k<br>Option resolution in the core of `useForm`, so wrappers can forward optional props and keep the defaults. [#14304](https://github.com/react-hook-form/react-hook-form/pull/14304)
 - **prompt-optimizer** ★ 44k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>One shared length limit for prompt variables, so long values can be saved. [#429](https://github.com/linshenkx/prompt-optimizer/pull/429)<br>Lossless editing of multi-line prompt variables. [#428](https://github.com/linshenkx/prompt-optimizer/pull/428)
 - **black** ★ 42k<br>Grammar support for Python 3.15 unpacking in generators and dict comprehensions (PEP 798). [#6049](https://github.com/psf/black/pull/6049)
+- **llmfit** ★ 42k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Speed forecasts for mixture-of-experts models such as DeepSeek and GLM, from the real width of their experts. [#1543](https://github.com/AlexsJones/llmfit/pull/1543)
 - **croc** ★ 41k<br>Correct receive commands and links for transfers through a custom IPv6 relay. [#1593](https://github.com/schollz/croc/pull/1593)
 - **fiber** ★ 41k<br>Separate `Set-Cookie` lines in `Append`, so clients keep every cookie. [#5319](https://github.com/gofiber/fiber/pull/5319)
 - **vuetify** ★ 41k<br>Text composition in `VOtpInput`, so one-time codes submit from mobile keyboards. [#23590](https://github.com/vuetifyjs/vuetify/pull/23590)
@@ -200,6 +207,7 @@ And the languages they are written in:
 - **homebridge** ★ 25k<br>Port validation for child bridges, so accessories never compete for the same port. [#4091](https://github.com/homebridge/homebridge/pull/4091)
 - **coc.nvim** ★ 25k<br>Snippet transforms that keep every regex flag and option when an update is cancelled. [#5844](https://github.com/neoclide/coc.nvim/pull/5844)
 - **skywalking** ★ 25k<br>OpenAPI endpoint grouping for paths that start with a variable. [#14587](https://github.com/apache/skywalking/pull/14587)
+- **Horizon** ★ 25k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Bluesky sources sorted into your own categories in an AI news digest. [#565](https://github.com/Thysrael/Horizon/pull/565)
 - **MagicMirror** ★ 24k<br>Daily forecast from weather.gov that takes every period of the day into account. [#4464](https://github.com/MagicMirrorOrg/MagicMirror/pull/4464)<br>Wind direction handling across the weather providers, with unknown and true north told apart. [#4462](https://github.com/MagicMirrorOrg/MagicMirror/pull/4462)
 - **air** ★ 24k<br>File watching for build rules in directories outside the main walk. [#1016](https://github.com/air-verse/air/pull/1016)
 - **akshare** ★ 24k<br>Correct trading dates for the Shanghai gold and silver benchmark prices. [#7553](https://github.com/akfamily/akshare/pull/7553)
@@ -222,14 +230,16 @@ And the languages they are written in:
 - **websocketd** ★ 17k<br>The last error lines of a program kept in the log, even when it exits right after writing them. [#488](https://github.com/joewalnes/websocketd/pull/488)
 - **electerm** ★ 16k<br>XMODEM retransmission of the last block, which prevents corrupted uploads over noisy serial lines. [#5180](https://github.com/electerm/electerm/pull/5180)
 - **whistle** ★ 15k<br>HTTP suffix ranges (`bytes=-N`) for local content, per RFC 9110. [#1402](https://github.com/avwo/whistle/pull/1402)
+- **dolphinscheduler** ★ 14k<br>Backfills of a scheduled workflow that stop at the selected end time, to the second. [#19052](https://github.com/apache/dolphinscheduler/pull/19052)
 - **druid** ★ 14k<br>`NULL` kept by `TIME_FLOOR` and `TIME_CEIL` when the period or time zone comes from a column. [#21375](https://github.com/apache/druid/pull/21375)
+- **fluentd** ★ 13k<br>Log events from TCP and UDP stamped with their own time instead of the time they arrived. [#5923](https://github.com/fluent/fluentd/pull/5923)
 - **PHP-CS-Fixer** ★ 13k<br>Namespace-relative type names handled in three class fixers. [#10232](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10232)<br>Operator line breaks that never change the meaning of the code. [#10228](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10228)
 - **prism** ★ 13k<br>JavaScript regular expressions highlighted correctly after a line comment. [#4371](https://github.com/PrismJS/prism/pull/4371)
 - **rubocop** ★ 12k<br>Editor quick fix that extends existing RuboCop directives correctly. [#16820](https://github.com/rubocop/rubocop/pull/16820)<br>Language server diagnostics for any file path, with spaces, brackets and non-ASCII letters included. [#16819](https://github.com/rubocop/rubocop/pull/16819)
 - **fq** ★ 10k<br>ASN.1 BER decoding of zero-length elements, so certificate requests are read to the end. [#1585](https://github.com/wader/fq/pull/1585)
 - **Humanizer** ★ 10k<br>Correct Ukrainian and Belarusian endings for the ordinals 12 and 13. [#2218](https://github.com/Humanizr/Humanizer/pull/2218)
-- **miller** ★ 10k<br>Fix the last digit of fractional seconds in \`strftime\` and \`sec2gmt\` [#2528](https://github.com/johnkerl/miller/pull/2528)
-- **violentmonkey** ★ 9.4k<br>Match the default port in \@match, \@exclude-match, blacklist [#2816](https://github.com/violentmonkey/violentmonkey/pull/2816)<br>Internationalized domain names in userscript match rules. [#2812](https://github.com/violentmonkey/violentmonkey/pull/2812)
+- **miller** ★ 10k<br>Milliseconds in timestamps printed exactly as they were recorded. [#2528](https://github.com/johnkerl/miller/pull/2528)
+- **violentmonkey** ★ 9.4k<br>Userscripts that run on addresses written with the default port, as Chrome’s own patterns do. [#2816](https://github.com/violentmonkey/violentmonkey/pull/2816)<br>Internationalized domain names in userscript match rules. [#2812](https://github.com/violentmonkey/violentmonkey/pull/2812)
 - **pyTelegramBotAPI** ★ 8.8k<br>Errors inside a Telegram bot’s state block reported instead of silently lost. [#2695](https://github.com/eternnoir/pyTelegramBotAPI/pull/2695)<br>Telegram bot filters that handle callback queries without data or a message. [#2692](https://github.com/eternnoir/pyTelegramBotAPI/pull/2692)<br>Serialization of button objects passed straight to the reply keyboard constructor. [#2691](https://github.com/eternnoir/pyTelegramBotAPI/pull/2691)
 - **cakephp** ★ 8.8k<br>Console options that accept 0 as a default and show it in the help. [#20142](https://github.com/cakephp/cakephp/pull/20142)<br>HTTP client sessions kept across subdomains, as RFC 6265 defines cookie domains. [#20125](https://github.com/cakephp/cakephp/pull/20125)
 - **jc** ★ 8.7k<br>Environment names that start with a digit in both crontab parsers. [#1122](https://github.com/kellyjonbrazil/jc/pull/1122)
@@ -260,4 +270,4 @@ Press it, submit the form that opens, and you are counted within a few minutes. 
 <a href="https://t.me/ws_zr"><picture><source media="(max-width: 900px)" srcset="assets/contact-phone.svg"><img src="assets/contact.svg" width="100%" alt="Write to me on Telegram: @ws_zr"></picture></a>
 </p>
 
-Apart from the screenshots, every picture here is drawn by <!-- lines -->1,520<!-- /lines --> lines of Python in [this repository](https://github.com/iskhakovzak/iskhakovzak). The numbers come from [GitHub search](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aiskhakovzak+-user%3Aiskhakovzak&type=pullrequests) every three hours.
+Apart from the screenshots, every picture here is drawn by <!-- lines -->1,536<!-- /lines --> lines of Python in [this repository](https://github.com/iskhakovzak/iskhakovzak). The numbers come from [GitHub search](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aiskhakovzak+-user%3Aiskhakovzak&type=pullrequests) every three hours.
