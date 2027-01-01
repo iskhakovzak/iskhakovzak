@@ -49,9 +49,10 @@ I am Zakir Iskhakov. I work remotely from Tashkent, three to four hours ahead of
 </p>
 
 <p>
-<a href="https://t.me/ws_zr"><picture><source media="(max-width: 900px)" srcset="assets/cases/telegram-phone.svg" width="100%"><img src="assets/cases/telegram.svg" width="32.6%" alt="Write to me, @ws_zr on Telegram"></picture></a>
-<a href="https://www.linkedin.com/in/zakir-isx/"><picture><source media="(max-width: 900px)" srcset="assets/cases/linkedin-phone.svg" width="100%"><img src="assets/cases/linkedin.svg" width="32.6%" alt="LinkedIn, in/zakir-isx"></picture></a>
-<a href="assets/cv/Zakir-Iskhakov-CV.pdf"><picture><source media="(max-width: 900px)" srcset="assets/cases/cv-phone.svg" width="100%"><img src="assets/cases/cv.svg" width="32.6%" alt="My CV, one page, PDF"></picture></a>
+<a href="https://t.me/ws_zr"><picture><source media="(max-width: 900px)" srcset="assets/cases/telegram-phone.svg" width="100%"><source media="(min-width: 1280px)" srcset="assets/cases/telegram.svg" width="24.5%"><img src="assets/cases/telegram.svg" width="24.3%" alt="Telegram, @ws_zr"></picture></a>
+<a href="mailto:zakir@atlasmarket.uz"><picture><source media="(max-width: 900px)" srcset="assets/cases/email-phone.svg" width="100%"><source media="(min-width: 1280px)" srcset="assets/cases/email.svg" width="24.5%"><img src="assets/cases/email.svg" width="24.3%" alt="Email, zakir@atlasmarket.uz"></picture></a>
+<a href="https://www.linkedin.com/in/zakir-isx/"><picture><source media="(max-width: 900px)" srcset="assets/cases/linkedin-phone.svg" width="100%"><source media="(min-width: 1280px)" srcset="assets/cases/linkedin.svg" width="24.5%"><img src="assets/cases/linkedin.svg" width="24.3%" alt="LinkedIn, in/zakir-isx"></picture></a>
+<a href="assets/cv/Zakir-Iskhakov-CV.pdf"><picture><source media="(max-width: 900px)" srcset="assets/cases/cv-phone.svg" width="100%"><source media="(min-width: 1280px)" srcset="assets/cases/cv.svg" width="24.5%"><img src="assets/cases/cv.svg" width="24.3%" alt="My CV, one page, PDF"></picture></a>
 </p>
 
 What I take on:
@@ -415,6 +416,6 @@ Press it, submit the form that opens, and you are counted within a few minutes. 
   <img src="assets/3d/contact.webp" width="100%" alt="Write to me on Telegram: @ws_zr"></picture></a>
 </p>
 
-Or look at [my LinkedIn](https://www.linkedin.com/in/zakir-isx/) and [my CV](assets/cv/Zakir-Iskhakov-CV.pdf), one page to pass on.
+Or by email: [zakir@atlasmarket.uz](mailto:zakir@atlasmarket.uz). There is also [my LinkedIn](https://www.linkedin.com/in/zakir-isx/) and [my CV](assets/cv/Zakir-Iskhakov-CV.pdf), one page to pass on.
 
 Apart from the screenshots and the logos, every picture here is made by <!-- lines -->2,809<!-- /lines --> lines of Python in [this repository](https://github.com/iskhakovzak/iskhakovzak): the 3D scenes in Blender, the flat ones as SVG. The open-source numbers come from [GitHub search](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aiskhakovzak+-user%3Aiskhakovzak&type=pullrequests) every three hours. The logos belong to their owners.

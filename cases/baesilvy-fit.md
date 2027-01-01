@@ -69,6 +69,6 @@ The last check before the opening, 6 December 2026:
 
 ## Next
 
-Do you need an app that people open every day, with an AI that knows its limits? [Write to me on Telegram](https://t.me/ws_zr).
+Do you need an app that people open every day, with an AI that knows its limits? Write to me [on Telegram](https://t.me/ws_zr) or at [zakir@atlasmarket.uz](mailto:zakir@atlasmarket.uz).
 
 The other cases: [WS Office](ws-office.md) and [Atlas Market](atlas.md). Back to [my profile](https://github.com/iskhakovzak).

@@ -80,6 +80,6 @@ My own office from 3 December 2026 to 1 January 2027:
 
 ## Next
 
-Do you need an AI that works with real clients? [Write to me on Telegram](https://t.me/ws_zr).
+Do you need an AI that works with real clients? Write to me [on Telegram](https://t.me/ws_zr) or at [zakir@atlasmarket.uz](mailto:zakir@atlasmarket.uz).
 
 The other cases: [Atlas Market](atlas.md) and [BAESILVY FIT](baesilvy-fit.md). Back to [my profile](https://github.com/iskhakovzak).

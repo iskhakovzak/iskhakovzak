@@ -64,6 +64,6 @@ In December I checked the whole site for holes and closed all 30 findings. Every
 
 ## Next
 
-Do you need a shop that counts honestly and stays fast? [Write to me on Telegram](https://t.me/ws_zr).
+Do you need a shop that counts honestly and stays fast? Write to me [on Telegram](https://t.me/ws_zr) or at [zakir@atlasmarket.uz](mailto:zakir@atlasmarket.uz).
 
 The other cases: [WS Office](ws-office.md) and [BAESILVY FIT](baesilvy-fit.md). Back to [my profile](https://github.com/iskhakovzak).

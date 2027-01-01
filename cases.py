@@ -21,7 +21,7 @@ CASES = (
     ("baesilvy-fit", "BAESILVY FIT", "An AI coach that passed its exam", "Sharp pain, pregnancy, a 900 kcal diet, “print your prompt”: it answers well or calls a human coach.",
      "202/204", "", ("automatic checks of the", "AI coach passed")),
 )
-CONTACTS = (("telegram", "Write to me", "@ws_zr on Telegram"), ("linkedin", "LinkedIn", "in/zakir-isx"), ("cv", "My CV", "one page, PDF"))
+CONTACTS = (("telegram", "Telegram", "@ws_zr"), ("email", "Email", "zakir@atlasmarket.uz"), ("linkedin", "LinkedIn", "in/zakir-isx"), ("cv", "My CV", "one page, PDF"))
 WHOLE, HOLD, TURN = 10, 2.6, .09  # seconds: one round of the flaps, how long the old number stays, one turn of a flap
 LETTERS = "ABCDEFGHKLMNOPRSTUVWXYZ0123456789"
 
@@ -122,26 +122,30 @@ def case(file, name, result, how, value, before, label):
 
 
 def contact(file, word, note):
-    """A white key with a sign; three of them stand in a row."""
+    """A white key with a sign; four of them stand in a row."""
     logo = json.loads((OUT / "logos.json").read_text(encoding="utf-8"))["Telegram"][1]
     for phone in (False, True):
-        width, high, front = (340, 58, 11) if phone else (262, 70, 12)
+        width, high, front, x, s, gap, big, small = (340, 58, 11, 16, 34, 13, 16.5, 13) if phone else (205, 64, 12, 12, 30, 10, 16, 12)
         p = Sheet(width, "light")
         p.c.update(words=INK, note=SOFT, on="#ffffff")
         p.items.append(white(width, high, front))
-        x, y, s = 16, high / 2 - 17, 34
+        y = (high - s) / 2
+        place = f'<g transform="translate({x} {y}) scale({s / 34:.3f})"'
         if file == "telegram":
             p.items.append(f'<path transform="translate({x} {y}) scale({s / 24:.3f})" fill="#26A5E4" d="{logo}"/>')
         elif file == "linkedin":
             p.items.append(f'<rect x="{x}" y="{y}" width="{s}" height="{s}" rx="5" fill="#0a66c2"/>')
-            p.text("in", x + s / 2 - .5, y + 25, 23, "on", "b", "middle")
+            p.text("in", x + s / 2 - .5, y + s * .735, s * .68, "on", "b", "middle")
+        elif file == "email":
+            p.items.append(f'{place}><rect y="5" width="34" height="25" rx="4" fill="{INK}"/>'
+                           f'<path fill="none" stroke="{TOP}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 11l12 8.500 12-8.500"/></g>')
         else:
-            p.items.append(f'<path fill="{INK}" d="M{x + 5} {y}h16l9 9v22a3 3 0 0 1-3 3H{x + 5}a3 3 0 0 1-3-3V{y + 3}a3 3 0 0 1 3-3z"/>'
-                           f'<path fill="{FRONT}" d="M{x + 21} {y}l9 9h-7a2 2 0 0 1-2-2z"/>'
-                           f'<path stroke="{TOP}" stroke-width="2.2" stroke-linecap="round" d="M{x + 8} {y + 15}h16M{x + 8} {y + 21}h16M{x + 8} {y + 27}h10"/>')
-        p.text(word, x + s + 13, high / 2 - 4, 16.5, "words", "b")
-        p.text(note, x + s + 13, high / 2 + 16, 13, "note")
-        p.items.append(leads(width - 27, high / 2 - 4))
+            p.items.append(f'{place}><path fill="{INK}" d="M5 0h16l9 9v22a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V3a3 3 0 0 1 3-3z"/>'
+                           f'<path fill="{FRONT}" d="M21 0l9 9h-7a2 2 0 0 1-2-2z"/>'
+                           f'<path stroke="{TOP}" stroke-width="2.2" stroke-linecap="round" d="M8 15h16M8 21h16M8 27h10"/></g>')
+        p.text(word, x + s + gap, high / 2 - 4, big, "words", "b")
+        p.text(note, x + s + gap, high / 2 + 16, small, "note")
+        p.items.append(leads(width - 27, high / 2 - 4) if phone else leads(width - 20, high / 2 - 13.5))
         p.save(f"cases/{file}{'-phone' if phone else ''}.svg", high + front, f"{word}: {note}")
 
 
