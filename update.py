@@ -28,7 +28,7 @@ AI = {"harry0703/MoneyPrinterTurbo", "thedotmack/claude-mem", "zhayujie/CowAgent
       "OthmanAdi/planning-with-files", "stablyai/orca", "ultraworkers/claw-code", "ollama/ollama",
       "Shubhamsaboo/awesome-llm-apps", "heygen-com/hyperframes", "CherryHQ/cherry-studio", "AlexsJones/llmfit",
       "Yuan1z0825/nature-skills", "Thysrael/Horizon", "openclaw/openclaw",
-      "ai-job-search-dev/ai-job-search"}
+      "ai-job-search-dev/ai-job-search", "ruvnet/ruflo"}
 README = Path(__file__).with_name("README.md")
 MARK = '<img src="assets/ai.svg" width="24" align="absmiddle" alt="AI">'
 QUERY = """query($q: String!, $after: String) {
@@ -59,7 +59,7 @@ def search(state):
 
 
 def landed(pr):
-    """Is the change of this closed pull request on the main branch, with LOGIN as its author?"""
+    """Is the change of this closed pull request on the main branch, with LOGIN as its author or, when it came with other changes, as a co-author?"""
     closed = datetime.fromisoformat(pr["closedAt"])
     since, until = (f"{closed + timedelta(days=d):%Y-%m-%dT%H:%M:%SZ}" for d in (-1, 2))
     # GitHub's own ?author= filter misses new commits, so the author is compared here
@@ -67,9 +67,14 @@ def landed(pr):
     out = subprocess.run(["gh", "api", "--paginate", "--slurp", path],
                          check=True, capture_output=True, encoding="utf-8").stdout
     title = pr["title"].replace("`", "").casefold()
-    return any((c["author"] or {}).get("login") == LOGIN
-               and c["commit"]["message"].replace("`", "").casefold().startswith(title)
-               for page in json.loads(out) for c in page)
+
+    def holds(commit):
+        message = commit["commit"]["message"].replace("`", "").casefold()
+        if (commit["author"] or {}).get("login") == LOGIN:
+            return message.startswith(title)
+        return f"#{pr['number']} " in message and f"co-authored-by: {LOGIN} <" in message
+
+    return any(holds(c) for page in json.loads(out) for c in page)
 
 
 def merged():

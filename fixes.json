@@ -130,5 +130,7 @@
   "apache/dolphinscheduler#19052": "Backfills of a scheduled workflow that stop at the selected end time, to the second.",
   "fluent/fluentd#5923": "Log events from TCP and UDP stamped with their own time instead of the time they arrived.",
   "johnkerl/miller#2528": "Milliseconds in timestamps printed exactly as they were recorded.",
-  "violentmonkey/violentmonkey#2816": "Userscripts that run on addresses written with the default port, as Chrome’s own patterns do."
+  "violentmonkey/violentmonkey#2816": "Userscripts that run on addresses written with the default port, as Chrome’s own patterns do.",
+  "glanceapp/glance#1213": "Posts on a self-hosted dashboard sorted by engagement even while none of them has a comment.",
+  "ruvnet/ruflo#5640": "A spending limit for Claude Code that still holds after the agent moves to another folder."
 }
