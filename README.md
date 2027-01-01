@@ -260,7 +260,7 @@ Beyond these: agents with tools and approvals, search over documents, voice call
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-source-dark.svg"><img src="assets/title-source-light.svg" width="217" alt="Open source"></picture></h2>
 
-So far <!-- count -->134<!-- /count --> of my pull requests are accepted in <!-- projects -->106<!-- /projects --> projects, <!-- ai -->27<!-- /ai --> of them in AI. <!-- waiting -->225<!-- /waiting --> more are in review now. Every project is a key here, pressed in the order in which my code was accepted. Small keys show a logo or the first letter:
+So far <!-- count -->138<!-- /count --> of my pull requests are accepted in <!-- projects -->110<!-- /projects --> projects, <!-- ai -->27<!-- /ai --> of them in AI. <!-- waiting -->221<!-- /waiting --> more are in review now. Every project is a key here, pressed in the order in which my code was accepted. Small keys show a logo or the first letter:
 
 <p>
 <picture>
@@ -291,7 +291,7 @@ What the maintainers wrote about it:
 - **ollama** ★ 192k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Chat titles written by local models that keep C#, .NET and people’s names intact. [#21176](https://github.com/ollama/ollama/pull/21176)
 - **MoneyPrinterTurbo** ★ 151k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Russian video captions split by sentence, not at the dot of every abbreviation. [#2115](https://github.com/harry0703/MoneyPrinterTurbo/pull/2115)<br>Sentence segmentation for Whisper captions: abbreviations, decimals and times stay whole in English, Chinese and Japanese. [#2088](https://github.com/harry0703/MoneyPrinterTurbo/pull/2088)
 
-<details><summary><picture><source media="(max-width: 900px)" srcset="assets/more-phone.svg" width="93%"><img src="assets/more.svg" width="97%" align="middle" alt="101 more projects"></picture></summary>
+<details><summary><picture><source media="(max-width: 900px)" srcset="assets/more-phone.svg" width="93%"><img src="assets/more.svg" width="97%" align="middle" alt="105 more projects"></picture></summary>
 
 - **awesome-llm-apps** ★ 150k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Matches between two AI models credited to the models that really played, even after a menu changes. [#1790](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1790)
 - **iptv** ★ 148k<br>Regional TV stations shown with their own logos in a public playlist of 11,202 channels. [#64491](https://github.com/iptv-org/iptv/pull/64491)
@@ -310,13 +310,14 @@ What the maintainers wrote about it:
 - **lx-music-desktop** ★ 57k<br>Playlists that keep their songs after being deleted and imported again. [#3129](https://github.com/lyswhut/lx-music-desktop/pull/3129)
 - **powerlevel10k** ★ 55k<br>Google Cloud account and project in a Zsh prompt that match the configuration chosen for that terminal. [#2985](https://github.com/romkatv/powerlevel10k/pull/2985)
 - **cherry-studio** ★ 55k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Word exports of AI chats with every paragraph of a list item under its own number. [#31580](https://github.com/CherryHQ/cherry-studio/pull/31580)
+- **jadx** ★ 52k<br>Keep parentheses in float and double 'a + (b + c)' and 'a \* (b \* c)' [#3289](https://github.com/skylot/jadx/pull/3289)
 - **3x-ui** ★ 52k<br>Client search by comment as well as e-mail, with a search box that fits all 14 languages. [#7913](https://github.com/MHSanaei/3x-ui/pull/7913)
 - **CowAgent** ★ 48k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Encoding detection in the agent’s web tool, so the model reads Shift_JIS and UTF-16 files as real text. [#4786](https://github.com/zhayujie/CowAgent/pull/4786)
 - **jest** ★ 45k<br>Aligned output of tables, objects and stacks inside `console.group()`. [#16955](https://github.com/jestjs/jest/pull/16955)
 - **react-hook-form** ★ 44k<br>Option resolution in the core of `useForm`, so wrappers can forward optional props and keep the defaults. [#14304](https://github.com/react-hook-form/react-hook-form/pull/14304)
 - **prompt-optimizer** ★ 44k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>One shared length limit for prompt variables, so long values can be saved. [#429](https://github.com/linshenkx/prompt-optimizer/pull/429)<br>Lossless editing of multi-line prompt variables. [#428](https://github.com/linshenkx/prompt-optimizer/pull/428)
-- **black** ★ 42k<br>Grammar support for Python 3.15 unpacking in generators and dict comprehensions (PEP 798). [#6049](https://github.com/psf/black/pull/6049)
 - **llmfit** ★ 42k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Speed forecasts for mixture-of-experts models such as DeepSeek and GLM, from the real width of their experts. [#1543](https://github.com/AlexsJones/llmfit/pull/1543)
+- **black** ★ 42k<br>Grammar support for Python 3.15 unpacking in generators and dict comprehensions (PEP 798). [#6049](https://github.com/psf/black/pull/6049)
 - **croc** ★ 41k<br>Correct receive commands and links for transfers through a custom IPv6 relay. [#1593](https://github.com/schollz/croc/pull/1593)
 - **fiber** ★ 41k<br>Separate `Set-Cookie` lines in `Append`, so clients keep every cookie. [#5319](https://github.com/gofiber/fiber/pull/5319)
 - **vuetify** ★ 41k<br>Text composition in `VOtpInput`, so one-time codes submit from mobile keyboards. [#23590](https://github.com/vuetifyjs/vuetify/pull/23590)
@@ -361,6 +362,8 @@ What the maintainers wrote about it:
 - **qwik** ★ 22k<br>Opacity of SVG shapes that works when a style gives it as a plain number. [#9851](https://github.com/QwikDev/qwik/pull/9851)
 - **voice-changer** ★ 21k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Model identity in the voice engine: a new model never inherits the voice of a deleted one. [#1714](https://github.com/w-okada/voice-changer/pull/1714)
 - **FunASR** ★ 21k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Correct digit mapping in the scoring of speech recognition for the Fun-ASR-Nano model. [#4496](https://github.com/modelscope/FunASR/pull/4496)
+- **SkillOpt** ★ 20k<br>Start a new line after an unterminated results row [#618](https://github.com/microsoft/SkillOpt/pull/618)
+- **qinglong** ★ 20k<br>Send the message when the hitokoto quote cannot be fetched [#3170](https://github.com/whyour/qinglong/pull/3170)
 - **grpc-gateway** ★ 20k<br>Complete query parameters in generated OpenAPI specs when the body is a nested field. [#7959](https://github.com/grpc-ecosystem/grpc-gateway/pull/7959)
 - **kivy** ★ 19k<br>Finger moves and releases that reach the page being touched, so drawing works inside a swipeable layout. [#9780](https://github.com/kivy/kivy/pull/9780)
 - **openidea** ★ 18k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Full decoding of Go, Python and Ruby string escapes in the debugger. [#15282](https://github.com/l0ng-ai/openidea/pull/15282)
@@ -374,6 +377,7 @@ What the maintainers wrote about it:
 - **whistle** ★ 15k<br>HTTP suffix ranges (`bytes=-N`) for local content, per RFC 9110. [#1402](https://github.com/avwo/whistle/pull/1402)
 - **dolphinscheduler** ★ 14k<br>Backfills of a scheduled workflow that stop at the selected end time, to the second. [#19052](https://github.com/apache/dolphinscheduler/pull/19052)
 - **druid** ★ 14k<br>`NULL` kept by `TIME_FLOOR` and `TIME_CEIL` when the period or time zone comes from a column. [#21375](https://github.com/apache/druid/pull/21375)
+- **PhpSpreadsheet** ★ 14k<br>Keep spaces around inline elements in the Html Reader [#5360](https://github.com/PHPOffice/PhpSpreadsheet/pull/5360)
 - **fluentd** ★ 13k<br>Log events from TCP and UDP stamped with their own time instead of the time they arrived. [#5923](https://github.com/fluent/fluentd/pull/5923)
 - **PHP-CS-Fixer** ★ 13k<br>Namespace-relative type names handled in three class fixers. [#10232](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10232)<br>Operator line breaks that never change the meaning of the code. [#10228](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10228)
 - **prism** ★ 13k<br>JavaScript regular expressions highlighted correctly after a line comment. [#4371](https://github.com/PrismJS/prism/pull/4371)
