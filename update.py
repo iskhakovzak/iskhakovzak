@@ -26,7 +26,8 @@ AI = {"harry0703/MoneyPrinterTurbo", "thedotmack/claude-mem", "zhayujie/CowAgent
       "HKUDS/RAG-Anything", "w-okada/voice-changer", "harvard-edge/cs249r_book",
       "OthmanAdi/planning-with-files", "stablyai/orca", "ultraworkers/claw-code", "ollama/ollama",
       "Shubhamsaboo/awesome-llm-apps", "heygen-com/hyperframes", "CherryHQ/cherry-studio", "AlexsJones/llmfit",
-      "Yuan1z0825/nature-skills", "Thysrael/Horizon", "openclaw/openclaw"}
+      "Yuan1z0825/nature-skills", "Thysrael/Horizon", "openclaw/openclaw",
+      "ai-job-search-dev/ai-job-search"}
 README = Path(__file__).with_name("README.md")
 MARK = '<img src="assets/ai.svg" width="24" align="absmiddle" alt="AI">'
 QUERY = """query($q: String!, $after: String) {
