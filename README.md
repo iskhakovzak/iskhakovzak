@@ -198,7 +198,7 @@ Beyond these: agents with tools and approvals, search over documents, voice call
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-source-dark.svg"><img src="assets/title-source-light.svg" width="217" alt="Open source"></picture></h2>
 
-So far <!-- count -->132<!-- /count --> of my pull requests are accepted in <!-- projects -->104<!-- /projects --> projects, <!-- ai -->26<!-- /ai --> of them in AI. <!-- waiting -->225<!-- /waiting --> more are in review now. Every project is a key here, pressed in the order in which my code was accepted. Small keys show a logo or the first letter:
+So far <!-- count -->132<!-- /count --> of my pull requests are accepted in <!-- projects -->104<!-- /projects --> projects, <!-- ai -->26<!-- /ai --> of them in AI. <!-- waiting -->226<!-- /waiting --> more are in review now. Every project is a key here, pressed in the order in which my code was accepted. Small keys show a logo or the first letter:
 
 <p>
 <picture>
@@ -378,4 +378,4 @@ Press it, submit the form that opens, and you are counted within a few minutes. 
   <img src="assets/3d/contact.webp" width="100%" alt="Write to me on Telegram: @ws_zr"></picture></a>
 </p>
 
-Apart from the screenshots and the logos, every picture here is made by <!-- lines -->2,459<!-- /lines --> lines of Python in [this repository](https://github.com/iskhakovzak/iskhakovzak): the 3D scenes in Blender, the flat ones as SVG. The numbers come from [GitHub search](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aiskhakovzak+-user%3Aiskhakovzak&type=pullrequests) every three hours. The logos belong to their owners.
+Apart from the screenshots and the logos, every picture here is made by <!-- lines -->2,460<!-- /lines --> lines of Python in [this repository](https://github.com/iskhakovzak/iskhakovzak): the 3D scenes in Blender, the flat ones as SVG. The numbers come from [GitHub search](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aiskhakovzak+-user%3Aiskhakovzak&type=pullrequests) every three hours. The logos belong to their owners.
