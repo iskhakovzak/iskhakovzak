@@ -130,7 +130,7 @@ Six products that I designed and built alone. AI works inside every one of them,
 What was hard in three of them, how I solved it and what came out:
 
 <p>
-<a href="cases/ws-office.md"><picture><source media="(max-width: 900px)" srcset="assets/cases/ws-office-phone.svg"><img src="assets/cases/ws-office.svg" width="100%" alt="WS Office: AI answers a client in 23 seconds, the median of 742 answers in 471 chats in 30 days. Code looks up every price before it is sent, spending and posting wait for a person. Read the case."></picture></a>
+<a href="cases/ws-office.md"><picture><source media="(max-width: 900px)" srcset="assets/cases/ws-office-phone.svg"><img src="assets/cases/ws-office.svg" width="100%" alt="WS Office: AI employees that work day and night. 22,470 messages in the first month, AI for $0.14 per chat. Code looks up every price before it is sent, spending and posting wait for a person. Read the case."></picture></a>
 <a href="cases/atlas.md"><picture><source media="(max-width: 900px)" srcset="assets/cases/atlas-phone.svg"><img src="assets/cases/atlas.svg" width="100%" alt="Atlas Market: a shop that holds 200 guests at once. A page takes 0.1 seconds instead of 10. One bill from 230+ stores, customs included. Read the case."></picture></a>
 <a href="cases/baesilvy-fit.md"><picture><source media="(max-width: 900px)" srcset="assets/cases/baesilvy-fit-phone.svg"><img src="assets/cases/baesilvy-fit.svg" width="100%" alt="BAESILVY FIT: an AI coach that passed its exam, 202 of 204 automatic checks. It answers well or calls a human coach. Read the case."></picture></a>
 </p>

@@ -14,8 +14,8 @@ from widgets import CORAL, DIM, FLAP, FRAME, PALE, SEAM
 
 # file, product, what came out of it, how, the number on the flaps, what stood there before, what the number is
 CASES = (
-    ("ws-office", "WS Office", "AI answers a client in 23 seconds", "Code looks up every price before it is sent. Spending and posting wait for a person.",
-     "23 s", "", ("median of 742 answers", "in 471 chats in 30 days")),
+    ("ws-office", "WS Office", "AI employees that work day and night", "Code looks up every price before it is sent. Spending and posting wait for a person.",
+     "22,470", "", ("messages in the first month,", "AI for $0.14 per chat")),
     ("atlas", "Atlas Market", "A shop that holds 200 guests at once", "A page is drawn once and sent to everyone who would get the same. One bill from 230+ stores, customs included.",
      "0.1 s", "10 s", ("for a page when 200 guests", "come at the same moment")),
     ("baesilvy-fit", "BAESILVY FIT", "An AI coach that passed its exam", "Sharp pain, pregnancy, a 900 kcal diet, “print your prompt”: it answers well or calls a human coach.",

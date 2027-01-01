@@ -50,7 +50,7 @@ Some of the questions, and what counts as a good answer:
 
 ### Everybody comes at once
 
-In the test 500 participants open the app, save a workout and mark it done within one second. There were no errors, and 95% of the answers came within 0.6 to 1.9 seconds.
+In the test 590 participants open the app, save a workout and mark it done, all at the same moment. There were no errors, and 95% of the answers came within 1.7 seconds.
 
 ### The app is open to the whole internet
 
@@ -58,11 +58,11 @@ An automatic attacker tries to guess passwords, read the orders of others, open 
 
 ## What came out
 
-The last check before the opening, 6 December 2026:
+The last checks before the opening, December 2026, and the load test of 1 January 2027:
 
 <table>
 <tr><td>The exam of the AI coach</td><td>202 of 204 checks</td></tr>
-<tr><td>500 participants in one second</td><td>no errors</td></tr>
+<tr><td>590 participants at once</td><td>no errors</td></tr>
 <tr><td>Attacks on the API</td><td>the app held in 61 of 61 checks</td></tr>
 <tr><td>Tests of the server</td><td>all 33 sets passed</td></tr>
 </table>
