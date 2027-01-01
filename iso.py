@@ -10,19 +10,12 @@ C, S = 3 ** .5 / 2, .5
 # matrices that lay a flat picture on a surface; add the position to them
 TOP = (C, S, -C, S)  # on the ground, along x
 LEFT = (C, S, 0, 1)  # on the front left side
-RIGHT = (C, -S, 0, 1)  # on the front right side
 
 
 def shade(color, k):
     """The colour with less light, or with more when k is above 1."""
     parts = (int(color.lstrip("#")[i:i + 2], 16) for i in (0, 2, 4))
     return "#" + "".join(f"{round(v * k if k <= 1 else 255 - (255 - v) * (2 - k)):02x}" for v in parts)
-
-
-def on(color):
-    """The colour of letters that can be read on this colour."""
-    r, g, b = (int(color.lstrip("#")[i:i + 2], 16) for i in (0, 2, 4))
-    return "#ffffff" if .299 * r + .587 * g + .114 * b < 165 else "#1f2328"
 
 
 def write(sheet, string, size, weight, fill, matrix, middle=False):

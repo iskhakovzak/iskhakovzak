@@ -14,11 +14,11 @@ from pathlib import Path
 
 import draw
 import keyboard
+import press
 import widgets
-from accepted_code import collect
 
 LOGIN = "iskhakovzak"
-VISIBLE = 8  # projects; the rest is folded
+VISIBLE = 5  # projects; the rest is folded
 # marked red on the keyboard and on the board; add new AI projects by hand
 AI = {"harry0703/MoneyPrinterTurbo", "thedotmack/claude-mem", "zhayujie/CowAgent", "linshenkx/prompt-optimizer",
       "Yeachan-Heo/oh-my-codex", "modelscope/FunASR", "jarrodwatts/claude-hud", "chidiwilliams/buzz",
@@ -26,7 +26,7 @@ AI = {"harry0703/MoneyPrinterTurbo", "thedotmack/claude-mem", "zhayujie/CowAgent
       "HKUDS/RAG-Anything", "w-okada/voice-changer", "harvard-edge/cs249r_book",
       "OthmanAdi/planning-with-files", "stablyai/orca", "ultraworkers/claw-code", "ollama/ollama",
       "Shubhamsaboo/awesome-llm-apps", "heygen-com/hyperframes", "CherryHQ/cherry-studio", "AlexsJones/llmfit",
-      "Yuan1z0825/nature-skills", "Thysrael/Horizon"}
+      "Yuan1z0825/nature-skills", "Thysrael/Horizon", "openclaw/openclaw"}
 README = Path(__file__).with_name("README.md")
 MARK = '<img src="assets/ai.svg" width="24" align="absmiddle" alt="AI">'
 QUERY = """query($q: String!, $after: String) {
@@ -112,8 +112,8 @@ def main():
         repo = group[0]["repository"]
         done = "<br>".join(f"{words.get(f'{full}#{p['number']}') or plain(p['title'])} [#{p['number']}]({p['url']})"
                            for p in group)
-        rows.append(f"- **{repo['name']}** ★ {stars(repo['stargazerCount'])}{f' {MARK}' if full in AI else ''}<br>{done}")
-        drawn.append((repo["name"], repo["stargazerCount"], full in AI, sorted(order[p["url"]] for p in group)))
+        rows.append(f"- **{draw.called(full)}** ★ {stars(repo['stargazerCount'])}{f' {MARK}' if full in AI else ''}<br>{done}")
+        drawn.append((full, repo["stargazerCount"], full in AI, sorted(order[p["url"]] for p in group)))
     text = put(text, "count", str(len(prs)))
     text = put(text, "projects", str(len(projects)))
     text = put(text, "ai", str(sum(ai for _, _, ai, _ in drawn)))
@@ -121,15 +121,14 @@ def main():
     text = put(text, "waiting", str(waiting))
     listed = "\n".join(rows[:VISIBLE])
     if rows[VISIBLE:]:
-        listed += (f"\n\n<details><summary>{len(rows) - VISIBLE} more projects</summary>\n\n"
+        listed += (f"\n\n<details>{draw.fold('more', f'{len(rows) - VISIBLE} more projects')}\n\n"
                    + "\n".join(rows[VISIBLE:]) + "\n\n</details>")
     text = put(text, "list", f"\n\n{listed}\n\n")
-    lines = sum(len(f.read_text(encoding="utf-8").splitlines()) for f in README.parent.glob("*.py"))
+    lines = sum(len(f.read_text(encoding="utf-8").splitlines()) for f in README.parent.rglob("*.py"))
     text = put(text, "lines", f"{lines:,}")
-    code = collect([f"{full}#{p['number']}" for full, group in ranked for p in group])
     total = sum(count for _, count, _, _ in drawn)
-    README.with_name("assets").joinpath("numbers.json").write_text(json.dumps({"stars": total}) + "\n", encoding="utf-8")
-    draw.everything(stars(total), len(projects), waiting, code)
+    press.draw(stars=total)
+    draw.numbers(len(prs), stars(total), len(projects), waiting)
     keyboard.everything(drawn, stars)
     newest = {}  # a project stands on the board once
     for p in sorted(prs, key=lambda p: p["closedAt"], reverse=True):
@@ -137,7 +136,7 @@ def main():
     spoken = Counter((r["primaryLanguage"]["name"], r["primaryLanguage"]["color"] or "#8c959f")
                      for r in newest.values() if r["primaryLanguage"])
     languages = [(name, color[1:], n) for (name, color), n in sorted(spoken.items(), key=lambda i: (-i[1], i[0]))]
-    widgets.everything([(r["name"], (r["primaryLanguage"] or {}).get("name"), r["stargazerCount"], r["nameWithOwner"] in AI)
+    widgets.everything([(draw.called(r["nameWithOwner"]), (r["primaryLanguage"] or {}).get("name"), r["stargazerCount"], r["nameWithOwner"] in AI)
                         for r in newest.values()], languages, stars)
     README.write_text(text, encoding="utf-8", newline="\n")
 

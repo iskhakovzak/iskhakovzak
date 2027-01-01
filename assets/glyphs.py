@@ -30,7 +30,7 @@ def outline(char, weight):
     return "".join(d)
 
 
-chars = [chr(n) for n in range(33, 127)]
+chars = [chr(n) for n in range(33, 127)] + list("“”’…")
 Path(__file__).with_name("glyphs.json").write_text(json.dumps(
     {name: {c: outline(c, weight) for c in chars} for name, weight in (("r", 400), ("b", 700))},
     separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")

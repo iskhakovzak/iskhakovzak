@@ -1,4 +1,9 @@
 {
+  "romkatv/powerlevel10k#2985": "Google Cloud account and project in a Zsh prompt that match the configuration chosen for that terminal.",
+  "TheAlgorithms/Java#7854": "Correct edit distance for words with repeated letters in the Damerau-Levenshtein algorithm.",
+  "vimeo/psalm#18899": "Static analysis of PHP arrays that remembers which keys may still be missing after a write.",
+  "openclaw/openclaw#237486": "Repair commands from the assistant’s built-in doctor that fix the profile you checked, not the default one.",
+  "koala73/worldmonitor#13236": "Calendar dates in search and two panels that keep their day in US time zones.",
   "harry0703/MoneyPrinterTurbo#2088": "Sentence segmentation for Whisper captions: abbreviations, decimals and times stay whole in English, Chinese and Japanese.",
   "thedotmack/claude-mem#8521": "Separating agent-written prompts from the owner’s by decoding serialized tool calls correctly, Windows paths and Unicode escapes included.",
   "zhayujie/CowAgent#4786": "Encoding detection in the agent’s web tool, so the model reads Shift_JIS and UTF-16 files as real text.",

@@ -1,11 +1,15 @@
-"""Collects the code of the accepted pull requests; the letters of the header are filled with it."""
+"""Collects the code of my accepted pull requests: its characters stand on the keys of the wall.
+
+Run before make.py to get the code of new ones too: python render/accepted_code.py
+"""
 import json
 import re
 import subprocess
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-STORE = Path(__file__).with_name("assets") / "code.json"
+ROOT = Path(__file__).resolve().parent.parent
+STORE = ROOT / "assets/code.json"
 LONGEST = 620  # characters kept from one pull request
 SKIP = re.compile(r"(^|/)(tests?|specs?|__tests__|testdata|docs?|dist|changelog|\.changeset|fixtures)(/|_|$)"
                   r"|[._-](test|spec)s?\.|(^|/)test_|tests?\.\w+$|_spec\.rb$|\.(md|rst|txt|qmd|ya?ml|json|lock|test)$|changes", re.I)
@@ -43,3 +47,7 @@ def collect(keys):
     known = {key: known[key] for key in keys}
     STORE.write_text(json.dumps(known, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     return known
+
+
+if __name__ == "__main__":
+    print(sum(map(len, collect(json.loads((ROOT / "fixes.json").read_text(encoding="utf-8"))).values())), "characters")

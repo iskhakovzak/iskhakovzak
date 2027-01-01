@@ -1,8 +1,8 @@
-"""Draws the board of the latest accepted pull requests, the towers of languages and the contact key."""
-import json
+"""Draws the board of the latest accepted pull requests and the towers of languages."""
 import random
+from math import ceil
 
-from draw import ADV, GLYPHS, OUT, THEMES, Sheet
+from draw import ADV, GLYPHS, THEMES, Sheet
 from iso import C, S, TOP, shade, write
 
 FLAP, SEAM, FRAME, PALE, DIM, CORAL = "#23282f", "#0d1117", "#14181d", "#f0f3f6", "#9198a1", "#ff6a55"
@@ -87,17 +87,16 @@ def board(theme, phone, latest, short):
 
 def towers(theme, phone, languages):
     """languages: (name, colour, projects), most projects first. One brick is one project."""
-    width, across, brick, size = (340, 6, 8, 10.5) if phone else (800, 12, 11, 13)
-    shown = languages[:12]
-    across = min(across, len(shown))
-    half = 23.8 if across > 6 else 20.5  # half of the width of a brick
+    width, most, brick, size = (340, 8, 8, 10.5) if phone else (800, 16, 11, 13)
+    across = ceil(len(languages) / ceil(len(languages) / most))
+    half = min(20.5 if phone else 23.8, width / across * .39)  # half of the width of a brick
     # the last towers end at the right edge, and so do their names if they are longer
-    ends = [len(name) * ADV * size * C - size * .7 for name, _, _ in shown[across - 1::across]]
+    ends = [len(name) * ADV * size * C - size * .7 for name, _, _ in languages[across - 1::across]]
     step = (width - 13 - max(2 * half, *ends)) / max(1, across - 1)
     p = Sheet(width, theme)
     y, order, deep = 0, 0, half * S / C
-    for at in range(0, len(shown), across):
-        row = shown[at:at + across]
+    for at in range(0, len(languages), across):
+        row = languages[at:at + across]
         base = y + max(n for _, _, n in row) * brick + deep * 2 + (24 if phone else 32)
         for i, (name, color, count) in enumerate(row):
             x = i * step + half + 9
@@ -123,37 +122,9 @@ def towers(theme, phone, languages):
     p.save(f"languages{'-phone' if phone else ''}-{theme}.svg", y, "Languages of the projects that accepted my code", css)
 
 
-def contact():
-    """One wide key that opens a chat; it looks the same in both themes. Run by hand: python widgets.py"""
-    telegram = json.loads((OUT / "logos.json").read_text(encoding="utf-8"))["Telegram"][1]
-    for phone in (False, True):
-        width, high, lip, icon, size = (340, 72, 7, 34, 18) if phone else (800, 104, 9, 52, 26)
-        p = Sheet(width, "light")
-        middle, left = (high - lip) / 2, 18 if phone else 32
-        first, apart, down, r = (18, 11, 15, 3.6) if phone else (27, 16, 22, 5)
-        dots = "".join(f'<circle class="d{i}" cx="{first + i * apart}" cy="{down}" r="{r}" fill="#229ed9"/>' for i in range(3))
-        w, h = (58, 30) if phone else (86, 44)
-        bubble = (f'<g transform="translate({width - w - (16 if phone else 32)} {middle - h / 2 - 2:.1f})">'
-                  f'<path fill="#fff" d="M12 0h{w - 24}a12 12 0 0 1 12 12v{h - 24}a12 12 0 0 1-12 12h-{w - 24}l-14 8 2-14v-{h - 18}a12 12 0 0 1 12-12z"/>{dots}</g>')
-        p.items.append(f'<rect width="{width}" height="{high}" rx="10" fill="#15658c"/>'
-                       f'<rect width="{width}" height="{high - lip}" rx="10" fill="#229ed9"/>'
-                       f'<path fill="#fff" transform="translate({left} {middle - icon / 2}) scale({icon / 24:.3f})" d="{telegram}"/>{bubble}')
-        x = left + icon + (14 if phone else 26)
-        for words, tall, weight, color, down in (("Write to me" if phone else "Write to me on Telegram", size, "b", "#ffffff", -2),
-                                                  ("@ws_zr", size * .8, "r", "#e3f4fc", size)):
-            p.items.append(write(p, words, tall, weight, color, (1, 0, 0, 1, x, middle + down)))
-        css = ("@media(prefers-reduced-motion:no-preference){" + "".join(f".d{i}{{animation:dot 1.5s {i * .18:.2f}s infinite}}" for i in range(3))
-               + "}@keyframes dot{0%,45%,100%{transform:none;opacity:.45}20%{transform:translateY(-5px);opacity:1}}")
-        p.save(f"contact{'-phone' if phone else ''}.svg", high, "Write to me on Telegram: @ws_zr", css)
-
-
 def everything(latest, languages, short):
     for theme in THEMES:
         THEMES[theme]["board"] = DIM
         for phone in (False, True):
             board(theme, phone, latest, short)
             towers(theme, phone, languages)
-
-
-if __name__ == "__main__":
-    contact()

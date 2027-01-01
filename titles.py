@@ -1,8 +1,8 @@
-"""Draws the headings: the title of a section with the red key of the name after it, and the products with their signs.
+"""Draws the headings: the title of a section with the red key of the name after it, the products with their signs, and their fold.
 
 They change only by hand. Run after a change: python titles.py
 """
-from draw import ADV, THEMES, Sheet
+from draw import ADV, THEMES, Sheet, fold
 from iso import shade, write
 
 SECTIONS = {"stack": "The whole stack", "products": "Products", "source": "Open source", "button": "The red button", "contact": "Contact"}
@@ -84,6 +84,7 @@ def ai():
 
 def everything():
     ai()
+    print(fold("details", "All five products in detail"))
     for theme in THEMES:
         sizes = {file: section(theme, file, words) for file, words in SECTIONS.items()}
         sizes |= {file: product(theme, file, *rest) for file, *rest in PRODUCTS}

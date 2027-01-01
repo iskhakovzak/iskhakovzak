@@ -1,9 +1,19 @@
 <p>
 <picture>
-  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/header-phone-dark.svg">
-  <source media="(max-width: 900px)" srcset="assets/header-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="WS_ZR, in letters made of code from my accepted pull requests. Senior Software Engineer, AI Expert">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="assets/3d/hero-phone-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/hero-still.webp">
+  <source media="(max-width: 900px)" type="image/heic" srcset="assets/3d/hero-phone.webp">
+  <source media="(max-width: 900px)" type="image/avif" srcset="assets/3d/hero-phone.avif">
+  <source media="(max-width: 900px)" srcset="assets/3d/hero-phone.webp">
+  <source type="image/heic" srcset="assets/3d/hero.webp">
+  <source type="image/avif" srcset="assets/3d/hero.avif">
+  <img src="assets/3d/hero.webp" width="100%" alt="WS_ZR, spelled by the raised keys of a wall. Every key carries a character of the code from my accepted pull requests. Two wide keys under the name: Senior Software Engineer, AI Expert."></picture>
+</p>
+
+<p>
+<picture>
+  <source media="(max-width: 900px)" srcset="assets/numbers-phone.svg">
+  <img src="assets/numbers.svg" width="100%" alt="9 years in software. 5 years in AI, ChatGPT beta tester since 2022. The other keys count my accepted pull requests, the stars on those projects and what is in review now.">
 </picture>
 </p>
 
@@ -22,24 +32,65 @@ Agents, data, backend, interface, servers: I take a product from the first schem
 
 On GitHub for 7 years. My first account is lost, so the history here starts in 2025.
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-stack-dark.svg"><img src="assets/title-stack-light.svg" width="288" alt="The whole stack"></picture></h2>
-
-A request comes in at the top and lands on every layer on its way down. I work on all five.
-
-<p>
-<picture>
-  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/stack-phone-dark.svg">
-  <source media="(max-width: 900px)" srcset="assets/stack-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" width="100%" alt="My technologies, a step for each layer. Interface: React, Next.js, TypeScript, JavaScript, Vite, Tailwind, Capacitor. Services: Python, FastAPI, Node.js, Hono, Express, Rust, Go, PHP. AI: Claude, OpenAI, MCP, LangChain, PyTorch, Hugging Face. Data: PostgreSQL, Redis, MongoDB, Drizzle. Cloud: Docker, Kubernetes, Terraform, Actions, AWS, Azure, Google Cloud, Cloudflare, Linux.">
-</picture>
-</p>
-
-Beyond these: agents with tools and approvals, search over documents, voice calls, Android and iOS, encrypted backups and health monitoring. Integrations with Telegram, WhatsApp, Instagram, telephony, Payme, Click, YooKassa and e‑invoicing.
-
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-products-dark.svg"><img src="assets/title-products-light.svg" width="165" alt="Products"></picture></h2>
 
-Five products, and AI works inside every one of them. In the drawings its part is red.
+Five products, and AI works inside every one of them. Its part is the red key.
+
+<p>
+<a href="https://app.atlasmarket.uz"><picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="assets/3d/office-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/office-wide-still.webp">
+  <source media="(max-width: 900px)" type="image/heic" srcset="assets/3d/office.webp">
+  <source media="(max-width: 900px)" type="image/avif" srcset="assets/3d/office.avif">
+  <source media="(max-width: 900px)" srcset="assets/3d/office.webp">
+  <source type="image/heic" srcset="assets/3d/office-wide.webp">
+  <source type="image/avif" srcset="assets/3d/office-wide.avif">
+  <img src="assets/3d/office-wide.webp" width="100%" alt="WS Office, AI employees for small businesses. AI answers clients in any messenger and by phone, books and sells, and waits for your yes to spend. The screens show demo data."></picture></a>
+<a href="https://atlasmarket.uz"><picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="assets/3d/atlas-still.webp" width="100%">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/atlas-still.webp">
+  <source media="(max-width: 900px)" type="image/heic" srcset="assets/3d/atlas.webp" width="100%">
+  <source media="(max-width: 900px)" type="image/avif" srcset="assets/3d/atlas.avif" width="100%">
+  <source media="(max-width: 900px)" srcset="assets/3d/atlas.webp" width="100%">
+  <source type="image/heic" srcset="assets/3d/atlas.webp">
+  <source media="(min-width: 1280px)" type="image/avif" srcset="assets/3d/atlas.avif" width="49.7%">
+  <source type="image/avif" srcset="assets/3d/atlas.avif">
+  <img src="assets/3d/atlas.webp" width="49.5%" alt="Atlas Market: 230+ foreign stores, one bill in soums. AI drafts support replies, and an open MCP server lets other AI assistants total up an order draft."></picture></a>
+<a href="https://baesilvy.com"><picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="assets/3d/baesilvy-still.webp" width="100%">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/baesilvy-still.webp">
+  <source media="(max-width: 900px)" type="image/heic" srcset="assets/3d/baesilvy.webp" width="100%">
+  <source media="(max-width: 900px)" type="image/avif" srcset="assets/3d/baesilvy.avif" width="100%">
+  <source media="(max-width: 900px)" srcset="assets/3d/baesilvy.webp" width="100%">
+  <source type="image/heic" srcset="assets/3d/baesilvy.webp">
+  <source media="(min-width: 1280px)" type="image/avif" srcset="assets/3d/baesilvy.avif" width="49.7%">
+  <source type="image/avif" srcset="assets/3d/baesilvy.avif">
+  <img src="assets/3d/baesilvy.webp" width="49.5%" alt="BAESILVY FIT, a fitness course with its own app. A coach on Claude answers around the clock, in 3 languages."></picture></a>
+<a href="https://github.com/iskhakovzak/WS_LEXX-public"><picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="assets/3d/lexx-still.webp" width="100%">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/lexx-still.webp">
+  <source media="(max-width: 900px)" type="image/heic" srcset="assets/3d/lexx.webp" width="100%">
+  <source media="(max-width: 900px)" type="image/avif" srcset="assets/3d/lexx.avif" width="100%">
+  <source media="(max-width: 900px)" srcset="assets/3d/lexx.webp" width="100%">
+  <source type="image/heic" srcset="assets/3d/lexx.webp">
+  <source media="(min-width: 1280px)" type="image/avif" srcset="assets/3d/lexx.avif" width="49.7%">
+  <source type="image/avif" srcset="assets/3d/lexx.avif">
+  <img src="assets/3d/lexx.webp" width="49.5%" alt="WS_LEXX, the platform of a prop trading desk. Claude grades every trade and says what to do next time."></picture></a>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="assets/3d/crm-still.webp" width="100%">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/crm-still.webp">
+  <source media="(max-width: 900px)" type="image/heic" srcset="assets/3d/crm.webp" width="100%">
+  <source media="(max-width: 900px)" type="image/avif" srcset="assets/3d/crm.avif" width="100%">
+  <source media="(max-width: 900px)" srcset="assets/3d/crm.webp" width="100%">
+  <source type="image/heic" srcset="assets/3d/crm.webp">
+  <source media="(min-width: 1280px)" type="image/avif" srcset="assets/3d/crm.avif" width="49.7%">
+  <source type="image/avif" srcset="assets/3d/crm.avif">
+  <img src="assets/3d/crm.webp" width="49.5%" alt="WS_CRM, from the request to the shipment. AI reads the message and makes it a deal, a task or an invoice."></picture>
+</p>
+
+Open them: [WS Office](https://app.atlasmarket.uz), [Atlas Market](https://atlasmarket.uz), [BAESILVY FIT](https://baesilvy.com) and its [Telegram app](https://t.me/baesilvy_fit_bot), [the source of WS_LEXX](https://github.com/iskhakovzak/WS_LEXX-public). WS_CRM is private.
+
+<details><summary><picture><source media="(max-width: 900px)" srcset="assets/details-phone.svg" width="93%"><img src="assets/details.svg" width="97%" align="middle" alt="All five products in detail"></picture></summary>
 
 <h3><a href="https://app.atlasmarket.uz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/name-ws-office-dark.svg"><img src="assets/name-ws-office-light.svg" width="237" alt="WS Office, app.atlasmarket.uz"></picture></a></h3>
 
@@ -125,9 +176,29 @@ A CRM for companies that sell, ship and manufacture. The request, the invoice, t
 </picture>
 </p>
 
+</details>
+
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-stack-dark.svg"><img src="assets/title-stack-light.svg" width="288" alt="The whole stack"></picture></h2>
+
+From the interface down to the cloud, I work on all five layers.
+
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="assets/3d/stack-phone-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/stack-still.webp">
+  <source media="(max-width: 900px)" type="image/heic" srcset="assets/3d/stack-phone.webp">
+  <source media="(max-width: 900px)" type="image/avif" srcset="assets/3d/stack-phone.avif">
+  <source media="(max-width: 900px)" srcset="assets/3d/stack-phone.webp">
+  <source type="image/heic" srcset="assets/3d/stack.webp">
+  <source type="image/avif" srcset="assets/3d/stack.avif">
+  <img src="assets/3d/stack.webp" width="100%" alt="My technologies as keys that shine in their own colours, a row for each layer. Interface: React, Next.js, TypeScript, JavaScript, Vite, Tailwind, Capacitor. Services: Python, FastAPI, Node.js, Hono, Express, Rust, Go, PHP. AI: Claude, OpenAI, MCP, LangChain, PyTorch, Hugging Face. Data: PostgreSQL, Redis, MongoDB, Drizzle. Cloud: Docker, Kubernetes, Terraform, Actions, AWS, Azure, Google Cloud, Cloudflare, Linux."></picture>
+</p>
+
+Beyond these: agents with tools and approvals, search over documents, voice calls, Android and iOS, encrypted backups and health monitoring. Integrations with Telegram, WhatsApp, Instagram, telephony, Payme, Click, YooKassa and e‑invoicing.
+
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-source-dark.svg"><img src="assets/title-source-light.svg" width="217" alt="Open source"></picture></h2>
 
-So far <!-- count -->127<!-- /count --> of my pull requests are accepted in <!-- projects -->99<!-- /projects --> projects, <!-- ai -->24<!-- /ai --> of them in AI. <!-- waiting -->226<!-- /waiting --> more are in review now. Every project is a key here, pressed in the order in which my code was accepted; small keys show just the first letter:
+So far <!-- count -->130<!-- /count --> of my pull requests are accepted in <!-- projects -->102<!-- /projects --> projects, <!-- ai -->25<!-- /ai --> of them in AI. <!-- waiting -->226<!-- /waiting --> more are in review now. Every project is a key here, pressed in the order in which my code was accepted. Small keys show a logo or the first letter:
 
 <p>
 <picture>
@@ -138,39 +209,41 @@ So far <!-- count -->127<!-- /count --> of my pull requests are accepted in <!--
 </picture>
 </p>
 
-And the languages they are written in:
+What the maintainers wrote about it:
 
 <p>
-<picture>
-  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/languages-phone-dark.svg">
-  <source media="(max-width: 900px)" srcset="assets/languages-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
-  <img src="assets/languages-light.svg" width="100%" alt="Towers of bricks, one tower for each programming language of the projects that accepted my code, a brick for each project.">
-</picture>
+<a href="https://github.com/ollama/ollama/pull/21176#issuecomment-8266887001"><picture><source media="(max-width: 900px)" srcset="assets/quotes/ollama-phone.svg" width="100%"><img src="assets/quotes/ollama.svg" width="34%" alt="“LGTM. Thanks!” Jeffrey Morgan, ollama"></picture></a>
+<a href="https://github.com/harvard-edge/cs249r_book/pull/2262#issuecomment-8251952324"><picture><source media="(max-width: 900px)" srcset="assets/quotes/cs249r-phone.svg" width="100%"><img src="assets/quotes/cs249r.svg" width="65%" alt="“Thank you, this was a real gap between what we told students and what we saved.” Vijay Janapa Reddi, Harvard’s cs249r_book"></picture></a>
+<a href="https://github.com/AlexsJones/llmfit/pull/1543#pullrequestreview-6571468089"><picture><source media="(max-width: 900px)" srcset="assets/quotes/llmfit-phone.svg" width="100%"><img src="assets/quotes/llmfit.svg" width="65%" alt="“…checking the numbers against the tensors in three real checkpoints is the best argument you could bring.” Alex Jones, llmfit"></picture></a>
+<a href="https://github.com/styled-components/styled-components/pull/5924#pullrequestreview-6570419687"><picture><source media="(max-width: 900px)" srcset="assets/quotes/styled-components-phone.svg" width="100%"><img src="assets/quotes/styled-components.svg" width="34%" alt="“Brilliant thank you!” Evan Jacobs, styled-components"></picture></a>
+<a href="https://github.com/dolanmiu/docx/pull/4186#pullrequestreview-6575401439"><picture><source media="(max-width: 900px)" srcset="assets/quotes/docx-phone.svg" width="100%"><img src="assets/quotes/docx.svg" width="34%" alt="“Thanks @iskhakovzak, this is a careful fix.” Dolan, docx"></picture></a>
+<a href="https://github.com/apache/hop/pull/10331#pullrequestreview-6573189138"><picture><source media="(max-width: 900px)" srcset="assets/quotes/hop-phone.svg" width="100%"><img src="assets/quotes/hop.svg" width="65%" alt="“This is a clear fix, and the PR says plainly what changes for existing pipelines.” Bart Maertens, Apache Hop"></picture></a>
 </p>
 
 <!-- list -->
 
-- **openclaw** ★ 397k<br>Keep Doctor's heartbeat repair command on the profile you checked [#237486](https://github.com/openclaw/openclaw/pull/237486)
+- **openclaw** ★ 397k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Repair commands from the assistant’s built-in doctor that fix the profile you checked, not the default one. [#237486](https://github.com/openclaw/openclaw/pull/237486)
 - **orca** ★ 229k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Bold italics from AI agents shown properly in Telegram and iMessage, without stray marks. [#99378](https://github.com/stablyai/orca/pull/99378)
 - **claw-code** ★ 194k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>An AI coding session that survives a failed request or command and keeps the work already done. [#4292](https://github.com/ultraworkers/claw-code/pull/4292)<br>Conversations with an AI coding agent exported under the file name you typed, `.md` and `.json` included. [#4283](https://github.com/ultraworkers/claw-code/pull/4283)
 - **ollama** ★ 192k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Chat titles written by local models that keep C#, .NET and people’s names intact. [#21176](https://github.com/ollama/ollama/pull/21176)
 - **MoneyPrinterTurbo** ★ 151k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Russian video captions split by sentence, not at the dot of every abbreviation. [#2115](https://github.com/harry0703/MoneyPrinterTurbo/pull/2115)<br>Sentence segmentation for Whisper captions: abbreviations, decimals and times stay whole in English, Chinese and Japanese. [#2088](https://github.com/harry0703/MoneyPrinterTurbo/pull/2088)
+
+<details><summary><picture><source media="(max-width: 900px)" srcset="assets/more-phone.svg" width="93%"><img src="assets/more.svg" width="97%" align="middle" alt="97 more projects"></picture></summary>
+
 - **awesome-llm-apps** ★ 150k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Matches between two AI models credited to the models that really played, even after a menu changes. [#1790](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1790)
 - **iptv** ★ 148k<br>Regional TV stations shown with their own logos in a public playlist of 11,202 channels. [#64491](https://github.com/iptv-org/iptv/pull/64491)
 - **claude-mem** ★ 124k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Archived Codex sessions included when the owner’s goals are collected. [#8713](https://github.com/thedotmack/claude-mem/pull/8713)<br>Separating agent-written prompts from the owner’s by decoding serialized tool calls correctly, Windows paths and Unicode escapes included. [#8521](https://github.com/thedotmack/claude-mem/pull/8521)
-
-<details><summary>91 more projects</summary>
-
 - **hyperframes** ★ 117k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Figma layers imported with the exact brand variable they are bound to, aliases told apart. [#11330](https://github.com/heygen-com/hyperframes/pull/11330)
 - **ragflow** ★ 97k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>BigQuery as a working data source for RAG: validation and row loading against the real Go client. [#24532](https://github.com/infiniflow/ragflow/pull/24532)
-- **worldmonitor** ★ 96k<br>Keep calendar dates on their day for viewers west of UTC [#13236](https://github.com/koala73/worldmonitor/pull/13236)
+- **worldmonitor** ★ 96k<br>Calendar dates in search and two panels that keep their day in US time zones. [#13236](https://github.com/koala73/worldmonitor/pull/13236)
 - **Mole** ★ 79k<br>Live disk speed on Windows, even with a virtual drive such as Google Drive connected. [#2858](https://github.com/tw93/Mole/pull/2858)
+- **TheAlgorithms/Java** ★ 67k<br>Correct edit distance for words with repeated letters in the Damerau-Levenshtein algorithm. [#7854](https://github.com/TheAlgorithms/Java/pull/7854)
 - **memos** ★ 65k<br>Tag filters that work with invisible Unicode characters, such as the joiners in Persian. [#6980](https://github.com/usememos/memos/pull/6980)
 - **Pake** ★ 64k<br>Custom tray icons packaged into the Windows installer. [#1499](https://github.com/tw93/Pake/pull/1499)
 - **Motrix** ★ 60k<br>Import of cURL commands with grouped options such as `-fsSL` and `-LO`. [#2692](https://github.com/agalwood/Motrix/pull/2692)
 - **nature-skills** ★ 58k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Full page ranges in the PubMed references that AI agents export for scientific papers. [#331](https://github.com/Yuan1z0825/nature-skills/pull/331)
 - **lx-music-desktop** ★ 57k<br>Playlists that keep their songs after being deleted and imported again. [#3129](https://github.com/lyswhut/lx-music-desktop/pull/3129)
+- **powerlevel10k** ★ 55k<br>Google Cloud account and project in a Zsh prompt that match the configuration chosen for that terminal. [#2985](https://github.com/romkatv/powerlevel10k/pull/2985)
 - **cherry-studio** ★ 55k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Word exports of AI chats with every paragraph of a list item under its own number. [#31580](https://github.com/CherryHQ/cherry-studio/pull/31580)
 - **3x-ui** ★ 52k<br>Client search by comment as well as e-mail, with a search box that fits all 14 languages. [#7913](https://github.com/MHSanaei/3x-ui/pull/7913)
 - **CowAgent** ★ 48k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Encoding detection in the agent’s web tool, so the model reads Shift_JIS and UTF-16 files as real text. [#4786](https://github.com/zhayujie/CowAgent/pull/4786)
@@ -187,7 +260,7 @@ And the languages they are written in:
 - **kitty** ★ 36k<br>Ignore patterns that match exactly as Git does, with literal hyphens and POSIX classes. [#11286](https://github.com/kovidgoyal/kitty/pull/11286)
 - **OCRmyPDF** ★ 35k<br>Isolated plugin options for every OCR run, so changed settings always take effect. [#1881](https://github.com/ocrmypdf/OCRmyPDF/pull/1881)
 - **k9s** ★ 35k<br>Saved views that survive any Kubernetes context name, AWS ARNs included. [#4530](https://github.com/derailed/k9s/pull/4530)
-- **C-Plus-Plus** ★ 35k<br>Overflow-safe dynamic programming for coin change in C++. [#3360](https://github.com/TheAlgorithms/C-Plus-Plus/pull/3360)
+- **TheAlgorithms/C-Plus-Plus** ★ 35k<br>Overflow-safe dynamic programming for coin change in C++. [#3360](https://github.com/TheAlgorithms/C-Plus-Plus/pull/3360)
 - **zxing** ★ 34k<br>QR codes for e-mail and SMS read with field names in any letter case, as the RFCs require. [#2265](https://github.com/zxing/zxing/pull/2265)
 - **learnGitBranching** ★ 34k<br>`git checkout -` that follows real Git after a rebase or a deleted branch. [#1570](https://github.com/pcottle/learnGitBranching/pull/1570)<br>Amending merge commits in the Git engine with every parent kept, as real Git does. [#1568](https://github.com/pcottle/learnGitBranching/pull/1568)
 - **glances** ★ 34k<br>Server list columns for Windows drives and Linux interface aliases. [#4059](https://github.com/nicolargo/glances/pull/4059)
@@ -207,8 +280,8 @@ And the languages they are written in:
 - **RAG-Anything** ★ 25k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Reasoning-model output handling: drafts inside `<think>` never reach the knowledge base. [#655](https://github.com/HKUDS/RAG-Anything/pull/655)
 - **nsq** ★ 25k<br>64-bit ids that survive JSON filtering between message queues, with every digit kept. [#1567](https://github.com/nsqio/nsq/pull/1567)
 - **homebridge** ★ 25k<br>Port validation for child bridges, so accessories never compete for the same port. [#4091](https://github.com/homebridge/homebridge/pull/4091)
-- **coc.nvim** ★ 25k<br>Snippet transforms that keep every regex flag and option when an update is cancelled. [#5844](https://github.com/neoclide/coc.nvim/pull/5844)
 - **Horizon** ★ 25k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Bluesky sources sorted into your own categories in an AI news digest. [#565](https://github.com/Thysrael/Horizon/pull/565)
+- **coc.nvim** ★ 25k<br>Snippet transforms that keep every regex flag and option when an update is cancelled. [#5844](https://github.com/neoclide/coc.nvim/pull/5844)
 - **skywalking** ★ 25k<br>OpenAPI endpoint grouping for paths that start with a variable. [#14587](https://github.com/apache/skywalking/pull/14587)
 - **MagicMirror** ★ 24k<br>Daily forecast from weather.gov that takes every period of the day into account. [#4464](https://github.com/MagicMirrorOrg/MagicMirror/pull/4464)<br>Wind direction handling across the weather providers, with unknown and true north told apart. [#4462](https://github.com/MagicMirrorOrg/MagicMirror/pull/4462)
 - **air** ★ 24k<br>File watching for build rules in directories outside the main walk. [#1016](https://github.com/air-verse/air/pull/1016)
@@ -223,8 +296,8 @@ And the languages they are written in:
 - **FunASR** ★ 21k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Correct digit mapping in the scoring of speech recognition for the Fun-ASR-Nano model. [#4496](https://github.com/modelscope/FunASR/pull/4496)
 - **grpc-gateway** ★ 20k<br>Complete query parameters in generated OpenAPI specs when the body is a nested field. [#7959](https://github.com/grpc-ecosystem/grpc-gateway/pull/7959)
 - **kivy** ★ 19k<br>Finger moves and releases that reach the page being touched, so drawing works inside a swipeable layout. [#9780](https://github.com/kivy/kivy/pull/9780)
-- **Nim** ★ 18k<br>Word wrapping in the standard library without a stray first line break. [#27190](https://github.com/nim-lang/Nim/pull/27190)
 - **openidea** ★ 18k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Full decoding of Go, Python and Ruby string escapes in the debugger. [#15282](https://github.com/l0ng-ai/openidea/pull/15282)
+- **Nim** ★ 18k<br>Word wrapping in the standard library without a stray first line break. [#27190](https://github.com/nim-lang/Nim/pull/27190)
 - **apprise** ★ 18k<br>HTML conversion for messages without a `<body>` tag, for ntfy, Gotify and Discord. [#2109](https://github.com/caronc/apprise/pull/2109)
 - **ImageMagick** ★ 18k<br>Correct color handling when a frame is added to a grayscale image, in the C core. [#9351](https://github.com/ImageMagick/ImageMagick/pull/9351)
 - **sweetalert2** ★ 18k<br>The same validation flow for the deny button as for confirm. [#2998](https://github.com/sweetalert2/sweetalert2/pull/2998)
@@ -249,6 +322,7 @@ And the languages they are written in:
 - **folium** ★ 7.4k<br>Plain text popups on GeoJson map layers. [#2574](https://github.com/python-visualization/folium/pull/2574)
 - **larastan** ★ 6.6k<br>Static analysis that understands conditional and bulk column changes in Laravel migrations. [#2726](https://github.com/larastan/larastan/pull/2726)<br>More precise static analysis of collection calls on Eloquent results. [#2725](https://github.com/larastan/larastan/pull/2725)
 - **docx** ★ 6k<br>Link underlines in HTML to Word conversion that match the browser, Tailwind pages included. [#4186](https://github.com/dolanmiu/docx/pull/4186)<br>Context-aware `\dots` in the LaTeX math parser, matching KaTeX and MathJax. [#4130](https://github.com/dolanmiu/docx/pull/4130)
+- **psalm** ★ 6k<br>Static analysis of PHP arrays that remembers which keys may still be missing after a write. [#18899](https://github.com/vimeo/psalm/pull/18899)
 - **opendal** ★ 5.6k<br>WebDAV listing for servers that escape paths differently, such as Nextcloud. [#10628](https://github.com/apache/opendal/pull/10628)
 - **gofakeit** ★ 5.4k<br>Java date patterns for weekdays, fractional seconds and time zones, mapped to exact Go layouts. [#513](https://github.com/brianvoe/gofakeit/pull/513)
 - **recast** ★ 5.3k<br>Valid output for bounded Flow type parameters in the code printer. [#1605](https://github.com/benjamn/recast/pull/1605)
@@ -258,18 +332,47 @@ And the languages they are written in:
 
 <!-- /list -->
 
+The languages of these projects:
+
+<p>
+<picture>
+  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/languages-phone-dark.svg">
+  <source media="(max-width: 900px)" srcset="assets/languages-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+  <img src="assets/languages-light.svg" width="100%" alt="Towers of bricks, one tower for each programming language of the projects that accepted my code, a brick for each project.">
+</picture>
+</p>
+
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-button-dark.svg"><img src="assets/title-button-light.svg" width="270" alt="The red button"></picture></h2>
 
 Press it, submit the form that opens, and you are counted within a few minutes. One press per person.
 
 <p>
-<a href="https://github.com/iskhakovzak/iskhakovzak/issues/new?title=Press%20the%20red%20button&body=Submit%20this%20form%20as%20it%20is%2C%20and%20your%20press%20is%20counted."><picture><source media="(max-width: 900px)" srcset="assets/press-phone.svg"><img src="assets/press.svg" width="100%" alt="A red button next to the exact number of stars on the projects with my code. Below: how many people have pressed the button."></picture></a>
+<a href="https://github.com/iskhakovzak/iskhakovzak/issues/new?title=Press%20the%20red%20button&body=Submit%20this%20form%20as%20it%20is%2C%20and%20your%20press%20is%20counted."><picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="assets/3d/button-still.webp" width="100%">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/button-still.webp">
+  <source media="(max-width: 900px)" type="image/heic" srcset="assets/3d/button.webp" width="100%">
+  <source media="(max-width: 900px)" type="image/avif" srcset="assets/3d/button.avif" width="100%">
+  <source media="(max-width: 900px)" srcset="assets/3d/button.webp" width="100%">
+  <source type="image/heic" srcset="assets/3d/button.webp">
+  <source media="(min-width: 1280px)" type="image/avif" srcset="assets/3d/button.avif" width="34.1%">
+  <source type="image/avif" srcset="assets/3d/button.avif">
+  <img src="assets/3d/button.webp" width="34%" alt="A red button on a steel ring."></picture></a>
+<a href="https://github.com/iskhakovzak/iskhakovzak/issues/new?title=Press%20the%20red%20button&body=Submit%20this%20form%20as%20it%20is%2C%20and%20your%20press%20is%20counted."><picture><source media="(max-width: 900px)" srcset="assets/press-phone.svg" width="100%"><img src="assets/press.svg" width="65%" alt="The exact number of stars on the projects with my code, and how many people have pressed the button."></picture></a>
 </p>
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-contact-dark.svg"><img src="assets/title-contact-light.svg" width="147" alt="Contact"></picture></h2>
 
 <p>
-<a href="https://t.me/ws_zr"><picture><source media="(max-width: 900px)" srcset="assets/contact-phone.svg"><img src="assets/contact.svg" width="100%" alt="Write to me on Telegram: @ws_zr"></picture></a>
+<a href="https://t.me/ws_zr"><picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="assets/3d/contact-phone-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/contact-still.webp">
+  <source media="(max-width: 900px)" type="image/heic" srcset="assets/3d/contact-phone.webp">
+  <source media="(max-width: 900px)" type="image/avif" srcset="assets/3d/contact-phone.avif">
+  <source media="(max-width: 900px)" srcset="assets/3d/contact-phone.webp">
+  <source type="image/heic" srcset="assets/3d/contact.webp">
+  <source type="image/avif" srcset="assets/3d/contact.avif">
+  <img src="assets/3d/contact.webp" width="100%" alt="Write to me on Telegram: @ws_zr"></picture></a>
 </p>
 
-Apart from the screenshots, every picture here is drawn by <!-- lines -->1,536<!-- /lines --> lines of Python in [this repository](https://github.com/iskhakovzak/iskhakovzak). The numbers come from [GitHub search](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aiskhakovzak+-user%3Aiskhakovzak&type=pullrequests) every three hours.
+Apart from the screenshots and the logos, every picture here is made by <!-- lines -->2,456<!-- /lines --> lines of Python in [this repository](https://github.com/iskhakovzak/iskhakovzak): the 3D scenes in Blender, the flat ones as SVG. The numbers come from [GitHub search](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aiskhakovzak+-user%3Aiskhakovzak&type=pullrequests) every three hours. The logos belong to their owners.
