@@ -1,4 +1,5 @@
 {
+  "QwikDev/qwik#9851": "Opacity of SVG shapes that works when a style gives it as a plain number.",
   "ai-job-search-dev/ai-job-search#1025": "An AI job search that keeps every vacancy with a Ukrainian, Russian, Chinese or Japanese title, not only the first from each employer.",
   "romkatv/powerlevel10k#2985": "Google Cloud account and project in a Zsh prompt that match the configuration chosen for that terminal.",
   "TheAlgorithms/Java#7854": "Correct edit distance for words with repeated letters in the Damerau-Levenshtein algorithm.",
