@@ -198,7 +198,7 @@ Beyond these: agents with tools and approvals, search over documents, voice call
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-source-dark.svg"><img src="assets/title-source-light.svg" width="217" alt="Open source"></picture></h2>
 
-So far <!-- count -->130<!-- /count --> of my pull requests are accepted in <!-- projects -->102<!-- /projects --> projects, <!-- ai -->25<!-- /ai --> of them in AI. <!-- waiting -->226<!-- /waiting --> more are in review now. Every project is a key here, pressed in the order in which my code was accepted. Small keys show a logo or the first letter:
+So far <!-- count -->131<!-- /count --> of my pull requests are accepted in <!-- projects -->103<!-- /projects --> projects, <!-- ai -->26<!-- /ai --> of them in AI. <!-- waiting -->226<!-- /waiting --> more are in review now. Every project is a key here, pressed in the order in which my code was accepted. Small keys show a logo or the first letter:
 
 <p>
 <picture>
@@ -228,7 +228,7 @@ What the maintainers wrote about it:
 - **ollama** ★ 192k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Chat titles written by local models that keep C#, .NET and people’s names intact. [#21176](https://github.com/ollama/ollama/pull/21176)
 - **MoneyPrinterTurbo** ★ 151k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Russian video captions split by sentence, not at the dot of every abbreviation. [#2115](https://github.com/harry0703/MoneyPrinterTurbo/pull/2115)<br>Sentence segmentation for Whisper captions: abbreviations, decimals and times stay whole in English, Chinese and Japanese. [#2088](https://github.com/harry0703/MoneyPrinterTurbo/pull/2088)
 
-<details><summary><picture><source media="(max-width: 900px)" srcset="assets/more-phone.svg" width="93%"><img src="assets/more.svg" width="97%" align="middle" alt="97 more projects"></picture></summary>
+<details><summary><picture><source media="(max-width: 900px)" srcset="assets/more-phone.svg" width="93%"><img src="assets/more.svg" width="97%" align="middle" alt="98 more projects"></picture></summary>
 
 - **awesome-llm-apps** ★ 150k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Matches between two AI models credited to the models that really played, even after a menu changes. [#1790](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1790)
 - **iptv** ★ 148k<br>Regional TV stations shown with their own logos in a public playlist of 11,202 channels. [#64491](https://github.com/iptv-org/iptv/pull/64491)
@@ -237,6 +237,7 @@ What the maintainers wrote about it:
 - **ragflow** ★ 97k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>BigQuery as a working data source for RAG: validation and row loading against the real Go client. [#24532](https://github.com/infiniflow/ragflow/pull/24532)
 - **worldmonitor** ★ 96k<br>Calendar dates in search and two panels that keep their day in US time zones. [#13236](https://github.com/koala73/worldmonitor/pull/13236)
 - **Mole** ★ 79k<br>Live disk speed on Windows, even with a virtual drive such as Google Drive connected. [#2858](https://github.com/tw93/Mole/pull/2858)
+- **ai-job-search** ★ 77k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>An AI job search that keeps every vacancy with a Ukrainian, Russian, Chinese or Japanese title, not only the first from each employer. [#1025](https://github.com/ai-job-search-dev/ai-job-search/pull/1025)
 - **TheAlgorithms/Java** ★ 67k<br>Correct edit distance for words with repeated letters in the Damerau-Levenshtein algorithm. [#7854](https://github.com/TheAlgorithms/Java/pull/7854)
 - **memos** ★ 65k<br>Tag filters that work with invisible Unicode characters, such as the joiners in Persian. [#6980](https://github.com/usememos/memos/pull/6980)
 - **Pake** ★ 64k<br>Custom tray icons packaged into the Windows installer. [#1499](https://github.com/tw93/Pake/pull/1499)
@@ -274,8 +275,8 @@ What the maintainers wrote about it:
 - **claude-hud** ★ 29k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Complete Git file counts in the status line of Claude Code, intent-to-add files and renames included. [#935](https://github.com/jarrodwatts/claude-hud/pull/935)
 - **planning-with-files** ★ 28k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Separate plans for tasks named in non-Latin scripts in the Hermes agent plugin. [#437](https://github.com/OthmanAdi/planning-with-files/pull/437)
 - **Wox** ★ 27k<br>Significant-digit formatting in the currency and unit converter, down to fractions of a bitcoin. [#4928](https://github.com/Wox-launcher/Wox/pull/4928)
-- **calibre** ★ 26k<br>Full identifier support when metadata is written to HTMLZ and TXTZ books, on par with EPUB. [#3713](https://github.com/kovidgoyal/calibre/pull/3713)
 - **Babylon.js** ★ 26k<br>OBJ model parsing that accepts any whitespace between values, tabs included. [#19648](https://github.com/BabylonJS/Babylon.js/pull/19648)
+- **calibre** ★ 26k<br>Full identifier support when metadata is written to HTMLZ and TXTZ books, on par with EPUB. [#3713](https://github.com/kovidgoyal/calibre/pull/3713)
 - **pulumi** ★ 26k<br>Unicode-safe truncation of long values in diffs and stack outputs. [#26390](https://github.com/pulumi/pulumi/pull/26390)
 - **RAG-Anything** ★ 25k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Reasoning-model output handling: drafts inside `<think>` never reach the knowledge base. [#655](https://github.com/HKUDS/RAG-Anything/pull/655)
 - **nsq** ★ 25k<br>64-bit ids that survive JSON filtering between message queues, with every digit kept. [#1567](https://github.com/nsqio/nsq/pull/1567)
@@ -312,8 +313,8 @@ What the maintainers wrote about it:
 - **prism** ★ 13k<br>JavaScript regular expressions highlighted correctly after a line comment. [#4371](https://github.com/PrismJS/prism/pull/4371)
 - **rubocop** ★ 12k<br>Editor quick fix that extends existing RuboCop directives correctly. [#16820](https://github.com/rubocop/rubocop/pull/16820)<br>Language server diagnostics for any file path, with spaces, brackets and non-ASCII letters included. [#16819](https://github.com/rubocop/rubocop/pull/16819)
 - **fq** ★ 10k<br>ASN.1 BER decoding of zero-length elements, so certificate requests are read to the end. [#1585](https://github.com/wader/fq/pull/1585)
-- **Humanizer** ★ 10k<br>Correct Ukrainian and Belarusian endings for the ordinals 12 and 13. [#2218](https://github.com/Humanizr/Humanizer/pull/2218)
 - **miller** ★ 10k<br>Milliseconds in timestamps printed exactly as they were recorded. [#2528](https://github.com/johnkerl/miller/pull/2528)
+- **Humanizer** ★ 10k<br>Correct Ukrainian and Belarusian endings for the ordinals 12 and 13. [#2218](https://github.com/Humanizr/Humanizer/pull/2218)
 - **violentmonkey** ★ 9.4k<br>Userscripts that run on addresses written with the default port, as Chrome’s own patterns do. [#2816](https://github.com/violentmonkey/violentmonkey/pull/2816)<br>Internationalized domain names in userscript match rules. [#2812](https://github.com/violentmonkey/violentmonkey/pull/2812)
 - **pyTelegramBotAPI** ★ 8.8k<br>Errors inside a Telegram bot’s state block reported instead of silently lost. [#2695](https://github.com/eternnoir/pyTelegramBotAPI/pull/2695)<br>Telegram bot filters that handle callback queries without data or a message. [#2692](https://github.com/eternnoir/pyTelegramBotAPI/pull/2692)<br>Serialization of button objects passed straight to the reply keyboard constructor. [#2691](https://github.com/eternnoir/pyTelegramBotAPI/pull/2691)
 - **cakephp** ★ 8.8k<br>Console options that accept 0 as a default and show it in the help. [#20142](https://github.com/cakephp/cakephp/pull/20142)<br>HTTP client sessions kept across subdomains, as RFC 6265 defines cookie domains. [#20125](https://github.com/cakephp/cakephp/pull/20125)
@@ -375,4 +376,4 @@ Press it, submit the form that opens, and you are counted within a few minutes. 
   <img src="assets/3d/contact.webp" width="100%" alt="Write to me on Telegram: @ws_zr"></picture></a>
 </p>
 
-Apart from the screenshots and the logos, every picture here is made by <!-- lines -->2,456<!-- /lines --> lines of Python in [this repository](https://github.com/iskhakovzak/iskhakovzak): the 3D scenes in Blender, the flat ones as SVG. The numbers come from [GitHub search](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aiskhakovzak+-user%3Aiskhakovzak&type=pullrequests) every three hours. The logos belong to their owners.
+Apart from the screenshots and the logos, every picture here is made by <!-- lines -->2,457<!-- /lines --> lines of Python in [this repository](https://github.com/iskhakovzak/iskhakovzak): the 3D scenes in Blender, the flat ones as SVG. The numbers come from [GitHub search](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aiskhakovzak+-user%3Aiskhakovzak&type=pullrequests) every three hours. The logos belong to their owners.
