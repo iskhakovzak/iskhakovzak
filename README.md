@@ -218,6 +218,7 @@ What the maintainers wrote about it:
 <a href="https://github.com/styled-components/styled-components/pull/5924#pullrequestreview-6570419687"><picture><source media="(max-width: 900px)" srcset="assets/quotes/styled-components-phone.svg" width="100%"><img src="assets/quotes/styled-components.svg" width="34%" alt="“Brilliant thank you!” Evan Jacobs, styled-components"></picture></a>
 <a href="https://github.com/dolanmiu/docx/pull/4186#pullrequestreview-6575401439"><picture><source media="(max-width: 900px)" srcset="assets/quotes/docx-phone.svg" width="100%"><img src="assets/quotes/docx.svg" width="34%" alt="“Thanks @iskhakovzak, this is a careful fix.” Dolan, docx"></picture></a>
 <a href="https://github.com/apache/hop/pull/10331#pullrequestreview-6573189138"><picture><source media="(max-width: 900px)" srcset="assets/quotes/hop-phone.svg" width="100%"><img src="assets/quotes/hop.svg" width="65%" alt="“This is a clear fix, and the PR says plainly what changes for existing pipelines.” Bart Maertens, Apache Hop"></picture></a>
+<a href="https://github.com/ai-job-search-dev/ai-job-search/pull/1025#pullrequestreview-6583664349"><picture><source media="(max-width: 900px)" srcset="assets/quotes/ai-job-search-phone.svg" width="100%"><img src="assets/quotes/ai-job-search.svg" width="99.5%" alt="“Thanks @iskhakovzak, this is a real bug and a good fix. I checked it with live web search results, and it did hide postings.” Mads Lorentzen, ai-job-search"></picture></a>
 </p>
 
 <!-- list -->
