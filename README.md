@@ -198,7 +198,7 @@ Beyond these: agents with tools and approvals, search over documents, voice call
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-source-dark.svg"><img src="assets/title-source-light.svg" width="217" alt="Open source"></picture></h2>
 
-So far <!-- count -->131<!-- /count --> of my pull requests are accepted in <!-- projects -->103<!-- /projects --> projects, <!-- ai -->26<!-- /ai --> of them in AI. <!-- waiting -->225<!-- /waiting --> more are in review now. Every project is a key here, pressed in the order in which my code was accepted. Small keys show a logo or the first letter:
+So far <!-- count -->132<!-- /count --> of my pull requests are accepted in <!-- projects -->104<!-- /projects --> projects, <!-- ai -->26<!-- /ai --> of them in AI. <!-- waiting -->225<!-- /waiting --> more are in review now. Every project is a key here, pressed in the order in which my code was accepted. Small keys show a logo or the first letter:
 
 <p>
 <picture>
@@ -228,7 +228,7 @@ What the maintainers wrote about it:
 - **ollama** ★ 192k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Chat titles written by local models that keep C#, .NET and people’s names intact. [#21176](https://github.com/ollama/ollama/pull/21176)
 - **MoneyPrinterTurbo** ★ 151k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Russian video captions split by sentence, not at the dot of every abbreviation. [#2115](https://github.com/harry0703/MoneyPrinterTurbo/pull/2115)<br>Sentence segmentation for Whisper captions: abbreviations, decimals and times stay whole in English, Chinese and Japanese. [#2088](https://github.com/harry0703/MoneyPrinterTurbo/pull/2088)
 
-<details><summary><picture><source media="(max-width: 900px)" srcset="assets/more-phone.svg" width="93%"><img src="assets/more.svg" width="97%" align="middle" alt="98 more projects"></picture></summary>
+<details><summary><picture><source media="(max-width: 900px)" srcset="assets/more-phone.svg" width="93%"><img src="assets/more.svg" width="97%" align="middle" alt="99 more projects"></picture></summary>
 
 - **awesome-llm-apps** ★ 150k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Matches between two AI models credited to the models that really played, even after a menu changes. [#1790](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1790)
 - **iptv** ★ 148k<br>Regional TV stations shown with their own logos in a public playlist of 11,202 channels. [#64491](https://github.com/iptv-org/iptv/pull/64491)
@@ -293,6 +293,7 @@ What the maintainers wrote about it:
 - **SingleFile** ★ 23k<br>Exact file names for uploads to Google Drive, Dropbox, S3 and MCP servers. [#2115](https://github.com/gildas-lormeau/SingleFile/pull/2115)<br>Fault isolation in the rules engine, so one invalid pattern cannot stop every save. [#2114](https://github.com/gildas-lormeau/SingleFile/pull/2114)
 - **go-micro** ★ 23k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Consistent config state across sync, load and live source changes. [#5167](https://github.com/micro/go-micro/pull/5167)
 - **PHPMailer** ★ 22k<br>Safe encoding of calendar invitations with long lines. [#3464](https://github.com/PHPMailer/PHPMailer/pull/3464)<br>Case-insensitive selection of the headers signed with DKIM. [#3463](https://github.com/PHPMailer/PHPMailer/pull/3463)<br>SMTPUTF8 negotiated for each message on a reused SMTP connection. [#3462](https://github.com/PHPMailer/PHPMailer/pull/3462)
+- **qwik** ★ 22k<br>Opacity of SVG shapes that works when a style gives it as a plain number. [#9851](https://github.com/QwikDev/qwik/pull/9851)
 - **voice-changer** ★ 21k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Model identity in the voice engine: a new model never inherits the voice of a deleted one. [#1714](https://github.com/w-okada/voice-changer/pull/1714)
 - **FunASR** ★ 21k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Correct digit mapping in the scoring of speech recognition for the Fun-ASR-Nano model. [#4496](https://github.com/modelscope/FunASR/pull/4496)
 - **grpc-gateway** ★ 20k<br>Complete query parameters in generated OpenAPI specs when the body is a nested field. [#7959](https://github.com/grpc-ecosystem/grpc-gateway/pull/7959)
