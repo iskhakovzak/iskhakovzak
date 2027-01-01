@@ -1,4 +1,4 @@
-"""Draws the board of the latest accepted pull requests and the towers of languages."""
+"""Draws the board of the largest projects and the towers of languages."""
 import random
 from math import ceil
 
@@ -8,25 +8,25 @@ from iso import C, S, TOP, shade, write
 FLAP, SEAM, FRAME, PALE, DIM, CORAL = "#23282f", "#0d1117", "#14181d", "#f0f3f6", "#9198a1", "#ff6a55"
 
 
-def board(theme, phone, latest, short):
+def board(theme, phone, projects, short):
     """A split-flap board as in an old station: three pages of six projects, the letters flip from page to page.
 
-    latest: (project, language, stars, is it an AI project), the newest first. The names of AI projects are red.
+    projects: (name, language, stars, is it an AI project), most stars first. The names of AI projects are red.
     """
-    columns = ((20, "Accepted my code last"), (6, "Stars")) if phone else ((21, "Accepted my code last"), (13, "Language"), (6, "Stars"))
+    columns = ((20, "Projects with my code"), (6, "Stars")) if phone else ((21, "Projects with my code"), (13, "Language"), (6, "Stars"))
     width = 340 if phone else 800
     pad, gap = (8, 4) if phone else (20, 16)
     cells = sum(n for n, _ in columns)
     pitch = (width - 2 * pad - gap * (len(columns) - 1)) / cells
     high, size = pitch * 1.75, pitch * 1.22
     rows, pages, page = 6, 3, 8  # a page stays for so many seconds
-    pages = max(1, min(pages, len(latest) // rows))
+    pages = max(1, min(pages, len(projects) // rows))
     p = Sheet(width, theme)
     top = pad + (16 if phone else 24)
     height = top + rows * (high + 4) + pad - 4
     p.items.append(f'<rect width="{width}" height="{height + 7:.1f}" rx="10" fill="#05070a"/>'
                    f'<rect width="{width}" height="{height:.1f}" rx="10" fill="{FRAME}"/>')
-    dice = random.Random(len(latest))  # the same picture for the same data
+    dice = random.Random(len(projects))  # the same picture for the same data
     flaps, seams, letters = [], [], {}
 
     def letter(ch, x, y, kind, delay, color):
@@ -40,14 +40,19 @@ def board(theme, phone, latest, short):
     left = pad
     for c, (count, title) in enumerate(columns):
         end = title == "Stars"
-        p.text(title, left + (count * pitch - 2 if end else 1), top - (7 if phone else 11), 9.5 if phone else 13, "board",
-               anchor="end" if end else "start")
+        line, small = top - (7 if phone else 11), 9.5 if phone else 13
+        p.text(title, left + (count * pitch - 2 if end else 1), line, small, "board", anchor="end" if end else "start")
+        if c == 0:  # what the red names mean
+            x = left + count * pitch - 2
+            p.text("AI project", x, line, small, "board", anchor="end")
+            p.items.append(f'<rect x="{x - small * 7.1:.1f}" y="{line - small * .71:.1f}" width="{small * .78:.1f}" height="{small * .78:.1f}" '
+                           f'rx="{small * .15:.1f}" fill="{CORAL}"/>')
         for r in range(rows):
             y = top + r * (high + 4)
             words, inks = [], []
             for n in range(pages):
-                name, language, stars, ai = latest[n * rows + r]
-                value, ink = {"Accepted my code last": (name, CORAL if ai else PALE), "Language": (language or "", DIM),
+                name, language, stars, ai = projects[n * rows + r]
+                value, ink = {"Projects with my code": (name, CORAL if ai else PALE), "Language": (language or "", DIM),
                               "Stars": (short(stars), PALE)}[title]
                 words.append(value[:count].rjust(count) if end else value[:count].ljust(count))
                 inks.append(ink)
@@ -82,7 +87,7 @@ def board(theme, phone, latest, short):
         names = [f"p{n}" for n in range(pages)] + ["f0", "f1"]
         css += ("@media(prefers-reduced-motion:no-preference){" + "".join(
             f".{n}{{animation:{n} {whole}s steps(1) infinite both}}" for n in names) + "}" + frames)
-    p.save(f"board{'-phone' if phone else ''}-{theme}.svg", height + 7, "The latest open-source projects that accepted my code", css)
+    p.save(f"board{'-phone' if phone else ''}-{theme}.svg", height + 7, "The open-source projects with the most stars that accepted my code", css)
 
 
 def towers(theme, phone, languages):
@@ -122,9 +127,9 @@ def towers(theme, phone, languages):
     p.save(f"languages{'-phone' if phone else ''}-{theme}.svg", y, "Languages of the projects that accepted my code", css)
 
 
-def everything(latest, languages, short):
+def everything(projects, languages, short):
     for theme in THEMES:
         THEMES[theme]["board"] = DIM
         for phone in (False, True):
-            board(theme, phone, latest, short)
+            board(theme, phone, projects, short)
             towers(theme, phone, languages)

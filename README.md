@@ -22,7 +22,7 @@
   <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/board-phone-dark.svg">
   <source media="(max-width: 900px)" srcset="assets/board-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/board-dark.svg">
-  <img src="assets/board-light.svg" width="100%" alt="A split-flap board with the projects that accepted my code last: name, language and stars. All of them are in the list below.">
+  <img src="assets/board-light.svg" width="100%" alt="A split-flap board with the largest projects that accepted my code: name, language and stars. All of them are in the list below.">
 </picture>
 </p>
 
@@ -376,4 +376,4 @@ Press it, submit the form that opens, and you are counted within a few minutes. 
   <img src="assets/3d/contact.webp" width="100%" alt="Write to me on Telegram: @ws_zr"></picture></a>
 </p>
 
-Apart from the screenshots and the logos, every picture here is made by <!-- lines -->2,457<!-- /lines --> lines of Python in [this repository](https://github.com/iskhakovzak/iskhakovzak): the 3D scenes in Blender, the flat ones as SVG. The numbers come from [GitHub search](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aiskhakovzak+-user%3Aiskhakovzak&type=pullrequests) every three hours. The logos belong to their owners.
+Apart from the screenshots and the logos, every picture here is made by <!-- lines -->2,459<!-- /lines --> lines of Python in [this repository](https://github.com/iskhakovzak/iskhakovzak): the 3D scenes in Blender, the flat ones as SVG. The numbers come from [GitHub search](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aiskhakovzak+-user%3Aiskhakovzak&type=pullrequests) every three hours. The logos belong to their owners.

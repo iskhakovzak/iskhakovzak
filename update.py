@@ -131,14 +131,11 @@ def main():
     press.draw(stars=total)
     draw.numbers(len(prs), stars(total), len(projects), waiting)
     keyboard.everything(drawn, stars)
-    newest = {}  # a project stands on the board once
-    for p in sorted(prs, key=lambda p: p["closedAt"], reverse=True):
-        newest.setdefault(p["repository"]["nameWithOwner"], p["repository"])
-    spoken = Counter((r["primaryLanguage"]["name"], r["primaryLanguage"]["color"] or "#8c959f")
-                     for r in newest.values() if r["primaryLanguage"])
+    repos = [group[0]["repository"] for _, group in ranked]
+    spoken = Counter((r["primaryLanguage"]["name"], r["primaryLanguage"]["color"] or "#8c959f") for r in repos if r["primaryLanguage"])
     languages = [(name, color[1:], n) for (name, color), n in sorted(spoken.items(), key=lambda i: (-i[1], i[0]))]
     widgets.everything([(draw.called(r["nameWithOwner"]), (r["primaryLanguage"] or {}).get("name"), r["stargazerCount"], r["nameWithOwner"] in AI)
-                        for r in newest.values()], languages, stars)
+                        for r in repos], languages, stars)
     README.write_text(text, encoding="utf-8", newline="\n")
 
 
