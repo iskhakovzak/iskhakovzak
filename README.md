@@ -127,7 +127,7 @@ A CRM for companies that sell, ship and manufacture. The request, the invoice, t
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-source-dark.svg"><img src="assets/title-source-light.svg" width="217" alt="Open source"></picture></h2>
 
-So far <!-- count -->125<!-- /count --> of my pull requests are accepted in <!-- projects -->97<!-- /projects --> projects, <!-- ai -->24<!-- /ai --> of them in AI. <!-- waiting -->226<!-- /waiting --> more are in review now. Every project is a key here, pressed in the order in which my code was accepted; small keys show just the first letter:
+So far <!-- count -->127<!-- /count --> of my pull requests are accepted in <!-- projects -->99<!-- /projects --> projects, <!-- ai -->24<!-- /ai --> of them in AI. <!-- waiting -->226<!-- /waiting --> more are in review now. Every project is a key here, pressed in the order in which my code was accepted; small keys show just the first letter:
 
 <p>
 <picture>
@@ -151,18 +151,20 @@ And the languages they are written in:
 
 <!-- list -->
 
-- **orca** ★ 228k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Bold italics from AI agents shown properly in Telegram and iMessage, without stray marks. [#99378](https://github.com/stablyai/orca/pull/99378)
+- **openclaw** ★ 397k<br>Keep Doctor's heartbeat repair command on the profile you checked [#237486](https://github.com/openclaw/openclaw/pull/237486)
+- **orca** ★ 229k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Bold italics from AI agents shown properly in Telegram and iMessage, without stray marks. [#99378](https://github.com/stablyai/orca/pull/99378)
 - **claw-code** ★ 194k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>An AI coding session that survives a failed request or command and keeps the work already done. [#4292](https://github.com/ultraworkers/claw-code/pull/4292)<br>Conversations with an AI coding agent exported under the file name you typed, `.md` and `.json` included. [#4283](https://github.com/ultraworkers/claw-code/pull/4283)
 - **ollama** ★ 192k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Chat titles written by local models that keep C#, .NET and people’s names intact. [#21176](https://github.com/ollama/ollama/pull/21176)
 - **MoneyPrinterTurbo** ★ 151k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Russian video captions split by sentence, not at the dot of every abbreviation. [#2115](https://github.com/harry0703/MoneyPrinterTurbo/pull/2115)<br>Sentence segmentation for Whisper captions: abbreviations, decimals and times stay whole in English, Chinese and Japanese. [#2088](https://github.com/harry0703/MoneyPrinterTurbo/pull/2088)
 - **awesome-llm-apps** ★ 150k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Matches between two AI models credited to the models that really played, even after a menu changes. [#1790](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1790)
 - **iptv** ★ 148k<br>Regional TV stations shown with their own logos in a public playlist of 11,202 channels. [#64491](https://github.com/iptv-org/iptv/pull/64491)
 - **claude-mem** ★ 124k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Archived Codex sessions included when the owner’s goals are collected. [#8713](https://github.com/thedotmack/claude-mem/pull/8713)<br>Separating agent-written prompts from the owner’s by decoding serialized tool calls correctly, Windows paths and Unicode escapes included. [#8521](https://github.com/thedotmack/claude-mem/pull/8521)
+
+<details><summary>91 more projects</summary>
+
 - **hyperframes** ★ 117k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Figma layers imported with the exact brand variable they are bound to, aliases told apart. [#11330](https://github.com/heygen-com/hyperframes/pull/11330)
-
-<details><summary>89 more projects</summary>
-
 - **ragflow** ★ 97k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>BigQuery as a working data source for RAG: validation and row loading against the real Go client. [#24532](https://github.com/infiniflow/ragflow/pull/24532)
+- **worldmonitor** ★ 96k<br>Keep calendar dates on their day for viewers west of UTC [#13236](https://github.com/koala73/worldmonitor/pull/13236)
 - **Mole** ★ 79k<br>Live disk speed on Windows, even with a virtual drive such as Google Drive connected. [#2858](https://github.com/tw93/Mole/pull/2858)
 - **memos** ★ 65k<br>Tag filters that work with invisible Unicode characters, such as the joiners in Persian. [#6980](https://github.com/usememos/memos/pull/6980)
 - **Pake** ★ 64k<br>Custom tray icons packaged into the Windows installer. [#1499](https://github.com/tw93/Pake/pull/1499)
@@ -206,8 +208,8 @@ And the languages they are written in:
 - **nsq** ★ 25k<br>64-bit ids that survive JSON filtering between message queues, with every digit kept. [#1567](https://github.com/nsqio/nsq/pull/1567)
 - **homebridge** ★ 25k<br>Port validation for child bridges, so accessories never compete for the same port. [#4091](https://github.com/homebridge/homebridge/pull/4091)
 - **coc.nvim** ★ 25k<br>Snippet transforms that keep every regex flag and option when an update is cancelled. [#5844](https://github.com/neoclide/coc.nvim/pull/5844)
-- **skywalking** ★ 25k<br>OpenAPI endpoint grouping for paths that start with a variable. [#14587](https://github.com/apache/skywalking/pull/14587)
 - **Horizon** ★ 25k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Bluesky sources sorted into your own categories in an AI news digest. [#565](https://github.com/Thysrael/Horizon/pull/565)
+- **skywalking** ★ 25k<br>OpenAPI endpoint grouping for paths that start with a variable. [#14587](https://github.com/apache/skywalking/pull/14587)
 - **MagicMirror** ★ 24k<br>Daily forecast from weather.gov that takes every period of the day into account. [#4464](https://github.com/MagicMirrorOrg/MagicMirror/pull/4464)<br>Wind direction handling across the weather providers, with unknown and true north told apart. [#4462](https://github.com/MagicMirrorOrg/MagicMirror/pull/4462)
 - **air** ★ 24k<br>File watching for build rules in directories outside the main walk. [#1016](https://github.com/air-verse/air/pull/1016)
 - **akshare** ★ 24k<br>Correct trading dates for the Shanghai gold and silver benchmark prices. [#7553](https://github.com/akfamily/akshare/pull/7553)
