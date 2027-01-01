@@ -236,7 +236,7 @@ Beyond these: agents with tools and approvals, search over documents, voice call
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-source-dark.svg"><img src="assets/title-source-light.svg" width="217" alt="Open source"></picture></h2>
 
-So far <!-- count -->132<!-- /count --> of my pull requests are accepted in <!-- projects -->104<!-- /projects --> projects, <!-- ai -->26<!-- /ai --> of them in AI. <!-- waiting -->226<!-- /waiting --> more are in review now. Every project is a key here, pressed in the order in which my code was accepted. Small keys show a logo or the first letter:
+So far <!-- count -->134<!-- /count --> of my pull requests are accepted in <!-- projects -->106<!-- /projects --> projects, <!-- ai -->27<!-- /ai --> of them in AI. <!-- waiting -->225<!-- /waiting --> more are in review now. Every project is a key here, pressed in the order in which my code was accepted. Small keys show a logo or the first letter:
 
 <p>
 <picture>
@@ -267,7 +267,7 @@ What the maintainers wrote about it:
 - **ollama** ★ 192k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Chat titles written by local models that keep C#, .NET and people’s names intact. [#21176](https://github.com/ollama/ollama/pull/21176)
 - **MoneyPrinterTurbo** ★ 151k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Russian video captions split by sentence, not at the dot of every abbreviation. [#2115](https://github.com/harry0703/MoneyPrinterTurbo/pull/2115)<br>Sentence segmentation for Whisper captions: abbreviations, decimals and times stay whole in English, Chinese and Japanese. [#2088](https://github.com/harry0703/MoneyPrinterTurbo/pull/2088)
 
-<details><summary><picture><source media="(max-width: 900px)" srcset="assets/more-phone.svg" width="93%"><img src="assets/more.svg" width="97%" align="middle" alt="99 more projects"></picture></summary>
+<details><summary><picture><source media="(max-width: 900px)" srcset="assets/more-phone.svg" width="93%"><img src="assets/more.svg" width="97%" align="middle" alt="101 more projects"></picture></summary>
 
 - **awesome-llm-apps** ★ 150k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Matches between two AI models credited to the models that really played, even after a menu changes. [#1790](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1790)
 - **iptv** ★ 148k<br>Regional TV stations shown with their own logos in a public playlist of 11,202 channels. [#64491](https://github.com/iptv-org/iptv/pull/64491)
@@ -275,6 +275,7 @@ What the maintainers wrote about it:
 - **hyperframes** ★ 118k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Figma layers imported with the exact brand variable they are bound to, aliases told apart. [#11330](https://github.com/heygen-com/hyperframes/pull/11330)
 - **ragflow** ★ 97k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>BigQuery as a working data source for RAG: validation and row loading against the real Go client. [#24532](https://github.com/infiniflow/ragflow/pull/24532)
 - **worldmonitor** ★ 96k<br>Calendar dates in search and two panels that keep their day in US time zones. [#13236](https://github.com/koala73/worldmonitor/pull/13236)
+- **ruflo** ★ 85k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>A spending limit for Claude Code that still holds after the agent moves to another folder. [#5640](https://github.com/ruvnet/ruflo/pull/5640)
 - **Mole** ★ 79k<br>Live disk speed on Windows, even with a virtual drive such as Google Drive connected. [#2858](https://github.com/tw93/Mole/pull/2858)
 - **ai-job-search** ★ 77k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>An AI job search that keeps every vacancy with a Ukrainian, Russian, Chinese or Japanese title, not only the first from each employer. [#1025](https://github.com/ai-job-search-dev/ai-job-search/pull/1025)
 - **TheAlgorithms/Java** ★ 67k<br>Correct edit distance for words with repeated letters in the Damerau-Levenshtein algorithm. [#7854](https://github.com/TheAlgorithms/Java/pull/7854)
@@ -296,6 +297,7 @@ What the maintainers wrote about it:
 - **fiber** ★ 41k<br>Separate `Set-Cookie` lines in `Append`, so clients keep every cookie. [#5319](https://github.com/gofiber/fiber/pull/5319)
 - **vuetify** ★ 41k<br>Text composition in `VOtpInput`, so one-time codes submit from mobile keyboards. [#23590](https://github.com/vuetifyjs/vuetify/pull/23590)
 - **styled-components** ★ 40k<br>Right-to-left mirroring of the inset, border-radius and scroll shorthands. [#5924](https://github.com/styled-components/styled-components/pull/5924)
+- **glance** ★ 38k<br>Posts on a self-hosted dashboard sorted by engagement even while none of them has a comment. [#1213](https://github.com/glanceapp/glance/pull/1213)
 - **seaweedfs** ★ 36k<br>Safe `fs.mv` and `fs.mkdir` for paths with a trailing slash, so no file is lost in a move. [#15053](https://github.com/seaweedfs/seaweedfs/pull/15053)
 - **kitty** ★ 36k<br>Ignore patterns that match exactly as Git does, with literal hyphens and POSIX classes. [#11286](https://github.com/kovidgoyal/kitty/pull/11286)
 - **OCRmyPDF** ★ 35k<br>Isolated plugin options for every OCR run, so changed settings always take effect. [#1881](https://github.com/ocrmypdf/OCRmyPDF/pull/1881)
@@ -418,4 +420,4 @@ Press it, submit the form that opens, and you are counted within a few minutes. 
 
 Or by email: [zakir@atlasmarket.uz](mailto:zakir@atlasmarket.uz). There is also [my LinkedIn](https://www.linkedin.com/in/zakir-isx/) and [my CV](assets/cv/Zakir-Iskhakov-CV.pdf), one page to pass on.
 
-Apart from the screenshots and the logos, every picture here is made by <!-- lines -->2,809<!-- /lines --> lines of Python in [this repository](https://github.com/iskhakovzak/iskhakovzak): the 3D scenes in Blender, the flat ones as SVG. The open-source numbers come from [GitHub search](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aiskhakovzak+-user%3Aiskhakovzak&type=pullrequests) every three hours. The logos belong to their owners.
+Apart from the screenshots and the logos, every picture here is made by <!-- lines -->2,818<!-- /lines --> lines of Python in [this repository](https://github.com/iskhakovzak/iskhakovzak): the 3D scenes in Blender, the flat ones as SVG. The open-source numbers come from [GitHub search](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aiskhakovzak+-user%3Aiskhakovzak&type=pullrequests) every three hours. The logos belong to their owners.
