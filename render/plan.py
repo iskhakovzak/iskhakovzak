@@ -1,11 +1,12 @@
 """Describes the rendered pictures: what lies where on the wall of keys, what is printed on it and when it moves.
 
 field: columns and rows of the wall. size: pixels. wide, lens, look, rise and middle: the camera. lamps: how far the light reaches.
-wides and caps: large keys (the red one sends the wave). slabs: screens. boxes, bells: things that lie on the wall.
+wides and caps: large keys (the red one sends the wave). slabs: screens. boxes, bells, fruits: things that lie on the wall.
 waves and hits: seconds of a loop that lasts as long as "long". The words are HTML, one em is the width of a small key.
 The signs in assets/logos.json come from Simple Icons (CC0); the brands belong to their owners.
 """
 import json
+import random
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -79,6 +80,30 @@ def screen(file):
     return f'<img src="{(HERE / "screens" / file).as_uri()}" style="width:100%;height:100%;object-fit:cover;object-position:top;display:block">'
 
 
+def cut():
+    """The cut face of a lime: six segments of juice sacs, one of them blue, as in the sign of Funded Lime."""
+    dice, parts = random.Random(4), []
+    for i in range(6):
+        sky = i == 5
+        shades = ("#2349dd", "#2f5bff", "#4a72ff", "#6a8bff") if sky else ("#a8d515", "#bde726", "#d0f445", "#e6fd8c")
+        sacs = []
+        for _ in range(230):
+            far, angle, long = dice.uniform(5, 19), dice.uniform(-29, 29), dice.uniform(3.4, 6.2)
+            wide = .42 + far * .028
+            sacs.append((far, f'<path transform="rotate({angle:.1f}) translate(0 {-far:.1f})" fill="{dice.choice(shades)}" '
+                              f'd="M0 {long:.1f}C{-wide:.2f} {long * .4:.1f} {-wide:.2f} {-wide:.2f} 0 {-wide:.2f}S{wide:.2f} {long * .4:.1f} 0 {long:.1f}Z"/>'))
+        inside = "".join(path for _, path in sorted(sacs, reverse=True))
+        parts.append(f'<g transform="rotate({30 + i * 60})"><g clip-path="url(#part)"><path d="{PART}" fill="{shades[0]}"/>{inside}'
+                     f'<path d="{PART}" fill="none" stroke="{shades[0]}" stroke-width="1.1"/></g></g>')
+    return ('<svg viewBox="-23 -23 46 46" style="width:100%;height:100%;display:block"><defs><clipPath id="part">'
+            f'<path d="{PART}"/></clipPath><radialGradient id="pith"><stop offset=".8" stop-color="#f2fbc8"/><stop offset=".93" stop-color="#dff08a"/>'
+            '<stop offset=".985" stop-color="#8fc31f"/><stop offset="1" stop-color="#5d9410"/></radialGradient></defs>'
+            f'<circle r="23" fill="url(#pith)"/>{"".join(parts)}<circle r="1.5" fill="#e6f5a8"/></svg>')
+
+
+PART = "M-1.5-4.3Q0-3.2 1.5-4.3L9.2-16.1Q10.100-17.5 8.600-18.2Q0-21.800-8.600-18.2Q-10.100-17.5-9.200-16.1Z"  # a segment that points up
+
+
 def product(name, what, where, does, link=True, **more):
     """A nearly square picture: the scene, then the white key and the red one under it."""
     base = dict(field=(-9, 34, -13, 36), lens=50, wide=26.2, size=(900, 926), look=-11.9, seed=len(name) * 7, middle=12, long=4.0, waves=[.5],
@@ -130,10 +155,21 @@ def flow():
         boxes=[dict(on="step4", x=parcel[0], y=parcel[1] + .1, z=parcel[2] - .42, w=2.5, d=2.2, h=1.8, turn=12)])
 
 
+def markets(x, y, w, d):
+    """Three dark keys that shine in the colour of Funded Lime, one for each kind of market."""
+    def face(name, note):
+        return centred(f'<b style="font-size:1.5em;line-height:1.2">{name}</b><span style="font-size:.92em;font-weight:600;color:#a9b4c0">{note}</span>',
+                       "color:#d4ff24;align-content:center;gap:.1em")
+    return [dict(id=name.lower(), x=x + i * (w + .05), y=y, w=w, d=d, paper="#1d2228", glow=1.0, face=face(name, note))
+            for i, (name, note) in enumerate((("Crypto", "24/7"), ("FX", "and CFD"), ("Futures", "CME")))]
+
+
 # the third line of a name key with an arrow is a link in README.md
 OFFICE = ("WS Office", "AI employees for small businesses", "app.atlasmarket.uz")
 OFFICE_MOMENTS = dict(waves=[.45, 1.95, 3.45, 4.95], reach=24, power=.7, long=6.0,
                       hits=[["telegram", .15], ["whatsapp", 1.65], ["instagram", 3.15], ["call", 4.65]])
+LIME = ("Funded Lime", "trading challenges on a simulated desk", "fundedlime.com")
+JUICE = dict(drops=14)
 SCENES = {
     "office": product(*OFFICE, ("answers clients in any messenger", "and by phone, books and sells"),
                       slabs=[part | dict(y=part["y"] + .3) for part in site_and_app("office.webp", "office-phone.webp")],
@@ -153,6 +189,18 @@ SCENES = {
     "baesilvy": product("BAESILVY FIT", "a fitness course with its own app", "baesilvy.com",
                         ("a coach on Claude answers", "around the clock, in 3 languages"), slabs=site_and_app("baesilvy.webp", "baesilvy-phone.webp", 10.2),
                         bells=[dict(x=4.9, y=-11.7, turn=24), dict(x=9.6, y=-13.0, turn=-16)]),
+    "lime": product(*LIME, ("a mentor reviews your trades", "and never tells you what to buy"), slabs=site_and_app("lime.webp", "lime-phone.webp"),
+                    fruits=[dict(x=4.9, y=-12.9, r=2.75, tilt=-4, turn=-14, cut=True), dict(x=11.0, y=-13.3, r=1.85, tilt=78, turn=52)], **JUICE),
+    "lime-wide": dict(
+        field=(-17, 70, -17, 31), lens=50, wide=58.6, size=(1692, 780), look=-5.9, seed=77, middle=26.6, long=5.0, waves=[.5],
+        hits=[["crypto", 1.9], ["fx", 2.3], ["futures", 2.7]], **JUICE,
+        wides=[dict(id="name", x=0, w=21.8, y=-6.0, d=5.6, paper=WHITE, face=about(*LIME, size=1.7, small=.84)),
+               dict(id="ai", x=0, w=21.8, y=-12.6, d=6.4, paper=RED, red=True,
+                    face=ai("a mentor reviews your trades", "and shows what to fix.", "It never says what to buy", size=2.1, small=.84))],
+        slabs=[dict(id="site", x=35.7, y=-4.2, w=25.4, h=15.88, z=1.7, tilt=8, turn=3, r=.7, face=screen("lime.webp")),
+               dict(id="app", x=48.3, y=-6.9, w=9.3, h=20.1, z=2.9, tilt=8, turn=-5, r=1.5, face=screen("lime-phone.webp"))],
+        caps=markets(0, 1.0, 7.23, 5.0),
+        fruits=[dict(x=29.6, y=-14.3, r=3.3, tilt=-2, turn=-16, cut=True), dict(x=36.9, y=-15.2, r=2.2, tilt=78, turn=52)]),
     "lexx": product("WS_LEXX", "the platform of a prop trading desk", "source", ("Claude grades every trade", "and says what to do next time"),
                     cells=chart(), caps=[dict(id="grade", x=1.0, y=-2.1, w=5.6, d=5.6, paper=RED, glow=.25, up=.5, high=1.5, face=GRADE)],
                     waves=[3.0], hits=[["grade", 3.22]], long=4.8),

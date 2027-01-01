@@ -3,6 +3,7 @@
 blender -b --factory-startup -P render/scene.py -- <scene> <scale> <samples> <first frame> <last frame>
 """
 import math
+import random
 import sys
 from pathlib import Path
 
@@ -109,11 +110,11 @@ def round_button(x, y, w):
 loose = []  # what lies on the wall and jumps when the key under it or the wave hits it
 
 
-def lay(objects, place, x, y, on=None, hop=0.0, swing=0.0):
+def lay(objects, place, x, y, on=None, hop=0.0, swing=0.0, squash=0.0):
     for o, inner in objects:
         o.matrix_world = place @ inner
     bpy.context.view_layer.update()
-    loose.append(dict(objects=[(o, o.matrix_world.copy()) for o, _ in objects], x=x, y=y, on=on, hop=hop, swing=swing))
+    loose.append(dict(objects=[(o, o.matrix_world.copy()) for o, _ in objects], x=x, y=y, on=on, hop=hop, swing=swing, squash=squash))
 
 
 def slab(p):
@@ -159,6 +160,88 @@ def dumbbell(p):
     lay(parts, up(p["x"], p["y"], 1.75) @ turned(p["turn"]) @ turned(90, "Y"), p["x"], p["y"], None, .9, -6)
 
 
+def lathe(name, profile, steps=72):
+    """A body that is round when you look at it from above. profile: (radius, height) from the top down."""
+    bm = bmesh.new()
+    rings = [[bm.verts.new((r * math.cos(a), r * math.sin(a), z)) for a in (math.tau * i / steps for i in range(steps))] for r, z in profile]
+    for a, b in zip(rings, rings[1:]):
+        for i in range(steps):
+            bm.faces.new((a[i], b[i], b[i - steps + 1], a[i - steps + 1]))
+    mesh = bpy.data.meshes.new(name)
+    bm.normal_update()
+    bm.to_mesh(mesh)
+    bm.free()
+    mesh.polygons.foreach_set("use_smooth", [True] * len(mesh.polygons))
+    return mesh
+
+
+def peel():
+    """Green skin with yellow spots and pores."""
+    m = plastic("rind", rough=.4, coat=.18)
+    n, l = m.node_tree.nodes, m.node_tree.links
+    place, spots, pores, mixed, bump = (n.new("ShaderNode" + kind) for kind in ("TexCoord", "TexNoise", "TexVoronoi", "MixRGB", "Bump"))
+    spots.inputs["Scale"].default_value, pores.inputs["Scale"].default_value = .55, 5.2
+    mixed.inputs[1].default_value, mixed.inputs[2].default_value = linear("#2f6b0a"), linear("#9ccb28")
+    bump.inputs["Strength"].default_value, bump.inputs["Distance"].default_value = .55, .05
+    for node in (spots, pores):
+        l.new(place.outputs["Object"], node.inputs["Vector"])
+    l.new(spots.outputs["Fac"], mixed.inputs[0])
+    l.new(mixed.outputs[0], body(m).inputs["Base Color"])
+    l.new(pores.outputs["Distance"], bump.inputs["Height"])
+    l.new(bump.outputs["Normal"], body(m).inputs["Normal"])
+    return m
+
+
+def fruit(p):
+    """A lime: whole, or cut in half with its juicy side up."""
+    r, cut = p["r"], p.get("cut")
+    rind = peel()
+    angles = [math.radians(v) for v in range(0 if cut else -90, 91, 3)]
+    long = 1.06 if cut else 1.16
+    shape = [(r * max(math.cos(a), .004), -r * long * math.sin(a) - .2 * r * math.exp(-((math.degrees(a) - 90) / 11) ** 2)
+              + (0 if cut else .07 * r * math.exp(-((math.degrees(a) + 90) / 9) ** 2))) for a in angles]
+    parts = [(put("rind", lathe("rind", ([(r - .05, .02)] if cut else []) + shape), material=rind), Matrix())]
+    if cut:
+        bm = bmesh.new()
+        face = bm.faces.new([bm.verts.new((x, y, 0)) for x, y in outline(2 * r - .04, 2 * r - .04, r, 24)])
+        uv = bm.loops.layers.uv.new("UV")
+        for loop in face.loops:
+            loop[uv].uv = loop.vert.co.x / (2 * r) + .5, loop.vert.co.y / (2 * r) + .5
+        mesh = bpy.data.meshes.new("cut")
+        bm.to_mesh(mesh)
+        bm.free()
+        m = plastic("cut", "#ffffff", rough=.2, coat=.8)
+        n, l = m.node_tree.nodes, m.node_tree.links
+        image, bump = n.new("ShaderNodeTexImage"), n.new("ShaderNodeBump")
+        image.image = bpy.data.images.load(str(OUT / f"{NAME}-cut.png"))
+        bump.inputs["Strength"].default_value, bump.inputs["Distance"].default_value = .5, .06
+        l.new(image.outputs["Color"], bump.inputs["Height"])
+        l.new(bump.outputs["Normal"], body(m).inputs["Normal"])
+        l.new(image.outputs["Color"], body(m).inputs["Base Color"])
+        l.new(image.outputs["Color"], body(m).inputs["Emission Color"])
+        body(m).inputs["Emission Strength"].default_value = .1
+        parts.append((put("cut", mesh, material=m), up(0, 0, .025)))
+    rest = .5 + r * (1.02 if cut else .98)
+    lay(parts, up(p["x"], p["y"], rest) @ turned(p["turn"]) @ turned(p["tilt"], "X"), p["x"], p["y"], None, .5, 5, .22 if cut else .08)
+    if cut:
+        area("lime", (p["x"] + .6, p["y"] - 1.5, rest + 5), (p["x"], p["y"], 0), 3.5, 210, "#c8ff1e")
+
+
+drops = []
+
+
+def juice(p, number):
+    """Drops that the lime loses when the wave squeezes it. They fly up and fall back on the keys."""
+    m = plastic("juice", "#d4ff24", rough=.08, coat=1, glow=.35)
+    ball = lathe("drop", [(max(math.sin(math.radians(v)), .01), math.cos(math.radians(v))) for v in range(0, 181, 12)], 20)
+    dice = random.Random(8)
+    for i in range(number):
+        a, v = dice.uniform(0, math.tau), dice.uniform(3.0, 7.0)
+        o = put("drop", ball, material=m)
+        drops.append(dict(o=o, size=dice.uniform(.09, .22), start=(p["x"] + math.cos(a) * p["r"] * .7, p["y"] + math.sin(a) * p["r"] * .7, p["r"] * 1.1 + .8),
+                          speed=(math.cos(a) * v, math.sin(a) * v, dice.uniform(9, 15)), late=dice.uniform(0, .08), x=p["x"], y=p["y"]))
+
+
 def light_and_camera():
     middle, look, k = S["middle"], S["look"], S.get("lamps", S["wide"]) / 57
     dy = look + 7.2 * k  # the lamps move with the picture, so that all of them are lit alike
@@ -191,6 +274,10 @@ for p in S.get("boxes", []):
     parcel(p)
 for p in S.get("bells", []):
     dumbbell(p)
+for p in S.get("fruits", []):
+    fruit(p)
+    if p.get("cut"):
+        juice(p, S["drops"])
 light_and_camera()
 bloom(scene, 1.0, .3)
 
@@ -229,17 +316,28 @@ def pose_keys(time):
 def pose_loose(time):
     for thing in loose:
         x, y, on = thing["x"], thing["y"], thing["on"]
-        z = angle = 0
+        z = angle = flat = 0
         for at in [at for id, at in HITS if id == on] if on else [at + wave.far(x, y) / wave.speed for at in S["waves"]]:
             since = wave.since(time, at)
             if on:
                 z -= press(since) * .5
+            flat += thing["squash"] * press(since * .7)
             u = (since - .12) / (.5 if thing["hop"] > .5 else .8)
             if 0 < u < 1:
                 z += thing["hop"] * 4 * u * (1 - u)
                 angle += thing["swing"] * math.sin(math.pi * 2 * u) * (1 - u)
         for o, home in thing["objects"]:
-            o.matrix_world = up(x, y, z) @ turned(angle) @ up(-x, -y) @ home
+            o.matrix_world = up(x, y, z) @ turned(angle) @ Matrix.Diagonal((1 + flat * .5, 1 + flat * .5, 1 - flat, 1)) @ up(-x, -y) @ home
+
+
+def pose_drops(time):
+    for drop in drops:
+        since = max(wave.since(time, at + wave.far(drop["x"], drop["y"]) / wave.speed) for at in S["waves"]) - .07 - drop["late"]
+        x, y, z = (a + v * since for a, v in zip(drop["start"], drop["speed"]))
+        z -= 17 * since * since
+        flies = since > 0 and z > .55
+        drop["o"].location = (x, y, z) if flies else (0, 0, -9)
+        drop["o"].scale = [drop["size"] * min(since / .06, 1) if flies else .001] * 3
 
 
 for frame in range(FIRST, LAST + 1):
@@ -248,4 +346,5 @@ for frame in range(FIRST, LAST + 1):
         m.node_tree.nodes["time"].outputs[0].default_value = now
     pose_keys(now)
     pose_loose(now)
+    pose_drops(now)
     shoot(OUT / NAME / f"{frame:03d}.png")

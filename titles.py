@@ -8,7 +8,7 @@ from iso import shade, write
 SECTIONS = {"hire": "Hire me", "stack": "The whole stack", "products": "Products", "source": "Open source", "button": "The red button", "contact": "Contact"}
 # file, name, line under it, is that line an address
 PRODUCTS = (("ws-office", "WS Office", "app.atlasmarket.uz", True), ("atlas", "Atlas Market", "atlasmarket.uz", True),
-            ("baesilvy", "BAESILVY FIT", "baesilvy.com", True), ("lexx", "WS_LEXX", "source on GitHub", True),
+            ("baesilvy", "BAESILVY FIT", "baesilvy.com", True), ("lime", "Funded Lime", "fundedlime.com", True), ("lexx", "WS_LEXX", "source on GitHub", True),
             ("crm", "WS_CRM", "private repository", False))
 
 LETTER = ("M41.3 48.6L42.2 47.1Q48 47.1 52.3 48.9Q56.5 50.8 58.9 54Q61.2 57.2 61.2 61.5Q61.2 65.9 58.7 69.4Q56.2 72.9 51.8 75Q47.4 77 41.8 "
@@ -50,6 +50,11 @@ def sign(file, theme):
     if file == "baesilvy":
         return (key("#5e1f28", shade("#5e1f28", .6)) + '<path fill="none" stroke="#f6f0e8" stroke-width="2" d="M17.5 9h13l5 5v20l-5 5h-13l-5-5V14z"/>'
                 f'<g transform="translate(9.8 6.2) scale(.355)"><path fill="#f6f0e8" fill-rule="evenodd" d="{LETTER}"/></g>')
+    if file == "lime":  # a slice of lime, one of its six segments is blue
+        slices = "".join(f'<path transform="rotate({i * 60})" fill="{"#2f5bff" if i == 5 else "#e9ff8a"}" d="M1.17-16.76A16.8 16.8 0 0 1 13.93-9.39L3.73-2.52A4.5 4.5 0 0 0 .31-4.49Z"/>'
+                         for i in range(6))
+        return (key("#05070a", "#000000", ' stroke="#3d444d" stroke-width=".8"')
+                + f'<g transform="translate(24 24) scale(.8)"><circle r="21" fill="none" stroke="#d4ff24" stroke-width="4"/>{slices}</g>')
     if file == "lexx":
         return (key("#14181d", "#05070a", ' stroke="#3d444d" stroke-width=".8"')
                 + "".join(f'<path fill="{c}" d="M{x + 2.2} {a}h1.6v{b - a}h-1.6z"/><rect x="{x}" y="{t}" width="6" height="{h}" rx="1" fill="{c}"/>'
@@ -93,7 +98,7 @@ def everything():
     ai()
     for file, *_ in PRODUCTS:
         cv(file)
-    print(fold("details", "All five products in detail"))
+    print(fold("details", "All six products in detail"))
     for theme in THEMES:
         sizes = {file: section(theme, file, words) for file, words in SECTIONS.items()}
         sizes |= {file: product(theme, file, *rest) for file, *rest in PRODUCTS}

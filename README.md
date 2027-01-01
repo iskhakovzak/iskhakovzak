@@ -64,7 +64,7 @@ What I take on:
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-products-dark.svg"><img src="assets/title-products-light.svg" width="165" alt="Products"></picture></h2>
 
-Five products that I designed and built alone. AI works inside every one of them, and its part is the red key.
+Six products that I designed and built alone. AI works inside every one of them, and its part is the red key.
 
 <p>
 <a href="https://app.atlasmarket.uz"><picture>
@@ -96,6 +96,15 @@ Five products that I designed and built alone. AI works inside every one of them
   <source media="(min-width: 1280px)" type="image/avif" srcset="assets/3d/baesilvy.avif" width="49.7%">
   <source type="image/avif" srcset="assets/3d/baesilvy.avif">
   <img src="assets/3d/baesilvy.webp" width="49.5%" alt="BAESILVY FIT, a fitness course with its own app. A coach on Claude answers around the clock, in 3 languages."></picture></a>
+<a href="https://fundedlime.com"><picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="assets/3d/lime-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/lime-wide-still.webp">
+  <source media="(max-width: 900px)" type="image/heic" srcset="assets/3d/lime.webp">
+  <source media="(max-width: 900px)" type="image/avif" srcset="assets/3d/lime.avif">
+  <source media="(max-width: 900px)" srcset="assets/3d/lime.webp">
+  <source type="image/heic" srcset="assets/3d/lime-wide.webp">
+  <source type="image/avif" srcset="assets/3d/lime-wide.avif">
+  <img src="assets/3d/lime-wide.webp" width="100%" alt="Funded Lime, trading challenges on a simulated desk: crypto, FX and futures. An AI mentor reviews your trades and shows what to fix. It never says what to buy. The terminal shows a practice account."></picture></a>
 <a href="https://github.com/iskhakovzak/WS_LEXX-public"><picture>
   <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="assets/3d/lexx-still.webp" width="100%">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/lexx-still.webp">
@@ -126,9 +135,9 @@ What was hard in three of them, how I solved it and what came out:
 <a href="cases/baesilvy-fit.md"><picture><source media="(max-width: 900px)" srcset="assets/cases/baesilvy-fit-phone.svg"><img src="assets/cases/baesilvy-fit.svg" width="100%" alt="BAESILVY FIT: an AI coach that passed its exam, 202 of 204 automatic checks. It answers well or calls a human coach. Read the case."></picture></a>
 </p>
 
-Open them: [WS Office](https://app.atlasmarket.uz), [Atlas Market](https://atlasmarket.uz), [BAESILVY FIT](https://baesilvy.com) and its [Telegram app](https://t.me/baesilvy_fit_bot), [the source of WS_LEXX](https://github.com/iskhakovzak/WS_LEXX-public). WS_CRM is private.
+Open them: [WS Office](https://app.atlasmarket.uz), [Atlas Market](https://atlasmarket.uz), [BAESILVY FIT](https://baesilvy.com) and its [Telegram app](https://t.me/baesilvy_fit_bot), [Funded Lime](https://fundedlime.com), [the source of WS_LEXX](https://github.com/iskhakovzak/WS_LEXX-public). WS_CRM is private.
 
-<details><summary><picture><source media="(max-width: 900px)" srcset="assets/details-phone.svg" width="93%"><img src="assets/details.svg" width="97%" align="middle" alt="All five products in detail"></picture></summary>
+<details><summary><picture><source media="(max-width: 900px)" srcset="assets/details-phone.svg" width="93%"><img src="assets/details.svg" width="97%" align="middle" alt="All six products in detail"></picture></summary>
 
 <h3><a href="https://app.atlasmarket.uz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/name-ws-office-dark.svg"><img src="assets/name-ws-office-light.svg" width="237" alt="WS Office, app.atlasmarket.uz"></picture></a></h3>
 
@@ -183,6 +192,21 @@ An online fitness course with its own storefront and its own app. The site sells
 </p>
 
 A second Mini App of the brand, [for fans](https://t.me/baesilvy_bot), opens soon: gifts, a wishlist and a monthly rating.
+
+<h3><a href="https://fundedlime.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/name-lime-dark.svg"><img src="assets/name-lime-light.svg" width="227" alt="Funded Lime, fundedlime.com"></picture></a></h3>
+
+Trading challenges on a simulated desk. A trader picks crypto, FX or futures and has to reach a target at live market prices without breaking a rule. Who passes gets a funded account, simulated as well, and a share of its profit in real money. In English, Russian and Spanish.
+
+The terminal, the execution engine, the risk rules and the ledger are my own. Each order meets the live order book, and each fill keeps a receipt: the book, the price, the delay. The rules are frozen by their hash on the day of purchase. A replay of the journal, 25,579 events, gave every account the same balance.
+
+<img src="assets/ai.svg" width="34" align="absmiddle" alt="AI inside:"> A mentor on Claude goes over the trader’s results: a brief before the session, a debrief after it, a review every week. It works only with the trader’s own numbers. An answer that suggests a trade never reaches them.
+
+<p>
+<a href="https://fundedlime.com"><picture>
+  <source media="(max-width: 900px)" srcset="assets/lime-phone.webp">
+  <img src="assets/lime.webp" width="100%" alt="Funded Lime: the terminal with chart, order book and order ticket on a practice account, the receipt of a fill under it, and the home page on a phone">
+</picture></a>
+</p>
 
 <h3><a href="https://github.com/iskhakovzak/WS_LEXX-public"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/name-lexx-dark.svg"><img src="assets/name-lexx-light.svg" width="220" alt="WS_LEXX, source on GitHub"></picture></a></h3>
 

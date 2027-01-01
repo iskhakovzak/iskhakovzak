@@ -8,7 +8,7 @@ from PIL import Image, ImageDraw, ImageFont
 from playwright.sync_api import sync_playwright
 
 from letters import cells
-from plan import FIELD, HERE, HEADERS, RED, SCENES, WHITE, WORDS, header_keys
+from plan import FIELD, HERE, HEADERS, RED, SCENES, WHITE, WORDS, cut, header_keys
 
 OUT = HERE / "out"
 CELL = 52  # pixels of a small key
@@ -78,6 +78,8 @@ def everything(names):
         for part in s["wides"] + s.get("caps", []):
             if "face" in part:
                 jobs[f"{name}-{part['id']}.png"] = part["face"], part["w"], part["d"], part["paper"], 44
+        if s.get("fruits"):
+            jobs[f"{name}-cut.png"] = cut(), 10, 10, "#5d9410", 110
         for part in s.get("slabs", []):
             jobs[f"{name}-{part['id']}.png"] = part["face"], part["w"], part["h"], part.get("paper", "#000"), 110 if part["w"] < 12 else 84
     html(jobs)
