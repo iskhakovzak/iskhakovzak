@@ -260,7 +260,7 @@ Beyond these: agents with tools and approvals, search over documents, voice call
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-source-dark.svg"><img src="assets/title-source-light.svg" width="217" alt="Open source"></picture></h2>
 
-So far <!-- count -->150<!-- /count --> of my pull requests are accepted in <!-- projects -->122<!-- /projects --> projects, <!-- ai -->32<!-- /ai --> of them in AI. <!-- waiting -->209<!-- /waiting --> more are in review now. Every project is a key here, pressed in the order in which my code was accepted. Small keys show a logo or the first letter:
+So far <!-- count -->151<!-- /count --> of my pull requests are accepted in <!-- projects -->123<!-- /projects --> projects, <!-- ai -->32<!-- /ai --> of them in AI. <!-- waiting -->206<!-- /waiting --> more are in review now. Every project is a key here, pressed in the order in which my code was accepted. Small keys show a logo or the first letter:
 
 <p>
 <picture>
@@ -286,12 +286,12 @@ What the maintainers wrote about it:
 <!-- list -->
 
 - **openclaw** ★ 397k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Repair commands from the assistant’s built-in doctor that fix the profile you checked, not the default one. [#237486](https://github.com/openclaw/openclaw/pull/237486)
-- **orca** ★ 230k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Bold italics from AI agents shown properly in Telegram and iMessage, without stray marks. [#99378](https://github.com/stablyai/orca/pull/99378)
+- **orca** ★ 231k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Bold italics from AI agents shown properly in Telegram and iMessage, without stray marks. [#99378](https://github.com/stablyai/orca/pull/99378)
 - **claw-code** ★ 194k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>An AI coding session that survives a failed request or command and keeps the work already done. [#4292](https://github.com/ultraworkers/claw-code/pull/4292)<br>Conversations with an AI coding agent exported under the file name you typed, `.md` and `.json` included. [#4283](https://github.com/ultraworkers/claw-code/pull/4283)
 - **ollama** ★ 192k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Chat titles written by local models that keep C#, .NET and people’s names intact. [#21176](https://github.com/ollama/ollama/pull/21176)
 - **MoneyPrinterTurbo** ★ 151k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Russian video captions split by sentence, not at the dot of every abbreviation. [#2115](https://github.com/harry0703/MoneyPrinterTurbo/pull/2115)<br>Sentence segmentation for Whisper captions: abbreviations, decimals and times stay whole in English, Chinese and Japanese. [#2088](https://github.com/harry0703/MoneyPrinterTurbo/pull/2088)
 
-<details><summary><picture><source media="(max-width: 900px)" srcset="assets/more-phone.svg" width="93%"><img src="assets/more.svg" width="97%" align="middle" alt="117 more projects"></picture></summary>
+<details><summary><picture><source media="(max-width: 900px)" srcset="assets/more-phone.svg" width="93%"><img src="assets/more.svg" width="97%" align="middle" alt="118 more projects"></picture></summary>
 
 - **awesome-llm-apps** ★ 150k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Matches between two AI models credited to the models that really played, even after a menu changes. [#1790](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1790)
 - **iptv** ★ 148k<br>Regional TV stations shown with their own logos in a public playlist of 11,202 channels. [#64491](https://github.com/iptv-org/iptv/pull/64491)
@@ -301,11 +301,12 @@ What the maintainers wrote about it:
 - **ragflow** ★ 97k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>BigQuery as a working data source for RAG: validation and row loading against the real Go client. [#24532](https://github.com/infiniflow/ragflow/pull/24532)
 - **worldmonitor** ★ 96k<br>Calendar dates in search and two panels that keep their day in US time zones. [#13236](https://github.com/koala73/worldmonitor/pull/13236)
 - **career-ops** ★ 92k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>An AI job search agent that reads monthly pay in Portuguese, French and Italian ads as monthly, not as the pay for a year. [#10760](https://github.com/career-ops-hq/career-ops/pull/10760)
-- **ruflo** ★ 85k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>A spending limit for Claude Code that still holds after the agent moves to another folder. [#5640](https://github.com/ruvnet/ruflo/pull/5640)
+- **ruflo** ★ 86k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>A spending limit for Claude Code that still holds after the agent moves to another folder. [#5640](https://github.com/ruvnet/ruflo/pull/5640)
 - **ai-agents-for-beginners** ★ 84k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Microsoft’s course on AI agents: the agents of the lesson on memory get the search tools they are told to use. [#838](https://github.com/microsoft/ai-agents-for-beginners/pull/838)
 - **Mole** ★ 79k<br>Live disk speed on Windows, even with a virtual drive such as Google Drive connected. [#2858](https://github.com/tw93/Mole/pull/2858)
 - **ai-job-search** ★ 77k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>An AI job search that keeps every vacancy with a Ukrainian, Russian, Chinese or Japanese title, not only the first from each employer. [#1025](https://github.com/ai-job-search-dev/ai-job-search/pull/1025)
 - **DeepTutor** ★ 70k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Formulas in an AI tutor that stay intact when Markdown, a Word file or an AI answer becomes a page. [#4235](https://github.com/HKUDS/DeepTutor/pull/4235)
+- **cleanyourtv** ★ 68k<br>Disable.ps1 and theme.ps1 read a list and a theme as UTF-8 in Windows PowerShell 5.1 [#5407](https://github.com/Gathin23/cleanyourtv/pull/5407)
 - **TheAlgorithms/Java** ★ 67k<br>Correct edit distance for words with repeated letters in the Damerau-Levenshtein algorithm. [#7854](https://github.com/TheAlgorithms/Java/pull/7854)
 - **memos** ★ 65k<br>Tag filters that work with invisible Unicode characters, such as the joiners in Persian. [#6980](https://github.com/usememos/memos/pull/6980)
 - **Pake** ★ 64k<br>Custom tray icons packaged into the Windows installer. [#1499](https://github.com/tw93/Pake/pull/1499)
