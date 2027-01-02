@@ -260,7 +260,7 @@ Beyond these: agents with tools and approvals, search over documents, voice call
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-source-dark.svg"><img src="assets/title-source-light.svg" width="217" alt="Open source"></picture></h2>
 
-So far <!-- count -->138<!-- /count --> of my pull requests are accepted in <!-- projects -->110<!-- /projects --> projects, <!-- ai -->27<!-- /ai --> of them in AI. <!-- waiting -->221<!-- /waiting --> more are in review now. Every project is a key here, pressed in the order in which my code was accepted. Small keys show a logo or the first letter:
+So far <!-- count -->140<!-- /count --> of my pull requests are accepted in <!-- projects -->112<!-- /projects --> projects, <!-- ai -->27<!-- /ai --> of them in AI. <!-- waiting -->219<!-- /waiting --> more are in review now. Every project is a key here, pressed in the order in which my code was accepted. Small keys show a logo or the first letter:
 
 <p>
 <picture>
@@ -291,7 +291,7 @@ What the maintainers wrote about it:
 - **ollama** ★ 192k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Chat titles written by local models that keep C#, .NET and people’s names intact. [#21176](https://github.com/ollama/ollama/pull/21176)
 - **MoneyPrinterTurbo** ★ 151k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Russian video captions split by sentence, not at the dot of every abbreviation. [#2115](https://github.com/harry0703/MoneyPrinterTurbo/pull/2115)<br>Sentence segmentation for Whisper captions: abbreviations, decimals and times stay whole in English, Chinese and Japanese. [#2088](https://github.com/harry0703/MoneyPrinterTurbo/pull/2088)
 
-<details><summary><picture><source media="(max-width: 900px)" srcset="assets/more-phone.svg" width="93%"><img src="assets/more.svg" width="97%" align="middle" alt="105 more projects"></picture></summary>
+<details><summary><picture><source media="(max-width: 900px)" srcset="assets/more-phone.svg" width="93%"><img src="assets/more.svg" width="97%" align="middle" alt="107 more projects"></picture></summary>
 
 - **awesome-llm-apps** ★ 150k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Matches between two AI models credited to the models that really played, even after a menu changes. [#1790](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1790)
 - **iptv** ★ 148k<br>Regional TV stations shown with their own logos in a public playlist of 11,202 channels. [#64491](https://github.com/iptv-org/iptv/pull/64491)
@@ -302,6 +302,7 @@ What the maintainers wrote about it:
 - **ruflo** ★ 85k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>A spending limit for Claude Code that still holds after the agent moves to another folder. [#5640](https://github.com/ruvnet/ruflo/pull/5640)
 - **Mole** ★ 79k<br>Live disk speed on Windows, even with a virtual drive such as Google Drive connected. [#2858](https://github.com/tw93/Mole/pull/2858)
 - **ai-job-search** ★ 77k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>An AI job search that keeps every vacancy with a Ukrainian, Russian, Chinese or Japanese title, not only the first from each employer. [#1025](https://github.com/ai-job-search-dev/ai-job-search/pull/1025)
+- **DeepTutor** ★ 70k<br>Keep formulas intact when Markdown becomes a page [#4235](https://github.com/HKUDS/DeepTutor/pull/4235)
 - **TheAlgorithms/Java** ★ 67k<br>Correct edit distance for words with repeated letters in the Damerau-Levenshtein algorithm. [#7854](https://github.com/TheAlgorithms/Java/pull/7854)
 - **memos** ★ 65k<br>Tag filters that work with invisible Unicode characters, such as the joiners in Persian. [#6980](https://github.com/usememos/memos/pull/6980)
 - **Pake** ★ 64k<br>Custom tray icons packaged into the Windows installer. [#1499](https://github.com/tw93/Pake/pull/1499)
@@ -312,6 +313,7 @@ What the maintainers wrote about it:
 - **cherry-studio** ★ 55k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Word exports of AI chats with every paragraph of a list item under its own number. [#31580](https://github.com/CherryHQ/cherry-studio/pull/31580)
 - **jadx** ★ 52k<br>Keep parentheses in float and double 'a + (b + c)' and 'a \* (b \* c)' [#3289](https://github.com/skylot/jadx/pull/3289)
 - **3x-ui** ★ 52k<br>Client search by comment as well as e-mail, with a search box that fits all 14 languages. [#7913](https://github.com/MHSanaei/3x-ui/pull/7913)
+- **codebase-memory-mcp** ★ 50k<br>Page relationship searches without repeats or gaps [#3768](https://github.com/DeusData/codebase-memory-mcp/pull/3768)
 - **CowAgent** ★ 48k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Encoding detection in the agent’s web tool, so the model reads Shift_JIS and UTF-16 files as real text. [#4786](https://github.com/zhayujie/CowAgent/pull/4786)
 - **jest** ★ 45k<br>Aligned output of tables, objects and stacks inside `console.group()`. [#16955](https://github.com/jestjs/jest/pull/16955)
 - **react-hook-form** ★ 44k<br>Option resolution in the core of `useForm`, so wrappers can forward optional props and keep the defaults. [#14304](https://github.com/react-hook-form/react-hook-form/pull/14304)
