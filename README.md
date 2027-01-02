@@ -260,7 +260,7 @@ Beyond these: agents with tools and approvals, search over documents, voice call
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-source-dark.svg"><img src="assets/title-source-light.svg" width="217" alt="Open source"></picture></h2>
 
-So far <!-- count -->140<!-- /count --> of my pull requests are accepted in <!-- projects -->112<!-- /projects --> projects, <!-- ai -->27<!-- /ai --> of them in AI. <!-- waiting -->219<!-- /waiting --> more are in review now. Every project is a key here, pressed in the order in which my code was accepted. Small keys show a logo or the first letter:
+So far <!-- count -->150<!-- /count --> of my pull requests are accepted in <!-- projects -->122<!-- /projects --> projects, <!-- ai -->27<!-- /ai --> of them in AI. <!-- waiting -->209<!-- /waiting --> more are in review now. Every project is a key here, pressed in the order in which my code was accepted. Small keys show a logo or the first letter:
 
 <p>
 <picture>
@@ -286,20 +286,23 @@ What the maintainers wrote about it:
 <!-- list -->
 
 - **openclaw** ★ 397k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Repair commands from the assistant’s built-in doctor that fix the profile you checked, not the default one. [#237486](https://github.com/openclaw/openclaw/pull/237486)
-- **orca** ★ 229k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Bold italics from AI agents shown properly in Telegram and iMessage, without stray marks. [#99378](https://github.com/stablyai/orca/pull/99378)
+- **orca** ★ 230k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Bold italics from AI agents shown properly in Telegram and iMessage, without stray marks. [#99378](https://github.com/stablyai/orca/pull/99378)
 - **claw-code** ★ 194k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>An AI coding session that survives a failed request or command and keeps the work already done. [#4292](https://github.com/ultraworkers/claw-code/pull/4292)<br>Conversations with an AI coding agent exported under the file name you typed, `.md` and `.json` included. [#4283](https://github.com/ultraworkers/claw-code/pull/4283)
 - **ollama** ★ 192k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Chat titles written by local models that keep C#, .NET and people’s names intact. [#21176](https://github.com/ollama/ollama/pull/21176)
 - **MoneyPrinterTurbo** ★ 151k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Russian video captions split by sentence, not at the dot of every abbreviation. [#2115](https://github.com/harry0703/MoneyPrinterTurbo/pull/2115)<br>Sentence segmentation for Whisper captions: abbreviations, decimals and times stay whole in English, Chinese and Japanese. [#2088](https://github.com/harry0703/MoneyPrinterTurbo/pull/2088)
 
-<details><summary><picture><source media="(max-width: 900px)" srcset="assets/more-phone.svg" width="93%"><img src="assets/more.svg" width="97%" align="middle" alt="107 more projects"></picture></summary>
+<details><summary><picture><source media="(max-width: 900px)" srcset="assets/more-phone.svg" width="93%"><img src="assets/more.svg" width="97%" align="middle" alt="117 more projects"></picture></summary>
 
 - **awesome-llm-apps** ★ 150k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Matches between two AI models credited to the models that really played, even after a menu changes. [#1790](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1790)
 - **iptv** ★ 148k<br>Regional TV stations shown with their own logos in a public playlist of 11,202 channels. [#64491](https://github.com/iptv-org/iptv/pull/64491)
 - **claude-mem** ★ 124k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Archived Codex sessions included when the owner’s goals are collected. [#8713](https://github.com/thedotmack/claude-mem/pull/8713)<br>Separating agent-written prompts from the owner’s by decoding serialized tool calls correctly, Windows paths and Unicode escapes included. [#8521](https://github.com/thedotmack/claude-mem/pull/8521)
+- **v2rayN** ★ 124k<br>Do not remove different servers as duplicates [#11023](https://github.com/2dust/v2rayN/pull/11023)
 - **hyperframes** ★ 118k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Figma layers imported with the exact brand variable they are bound to, aliases told apart. [#11330](https://github.com/heygen-com/hyperframes/pull/11330)
 - **ragflow** ★ 97k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>BigQuery as a working data source for RAG: validation and row loading against the real Go client. [#24532](https://github.com/infiniflow/ragflow/pull/24532)
 - **worldmonitor** ★ 96k<br>Calendar dates in search and two panels that keep their day in US time zones. [#13236](https://github.com/koala73/worldmonitor/pull/13236)
+- **career-ops** ★ 92k<br>Read "mensais", "mensuels" and "mensili" as monthly pay [#10760](https://github.com/career-ops-hq/career-ops/pull/10760)
 - **ruflo** ★ 85k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>A spending limit for Claude Code that still holds after the agent moves to another folder. [#5640](https://github.com/ruvnet/ruflo/pull/5640)
+- **ai-agents-for-beginners** ★ 84k<br>\[Lesson-13\] Give the memory agents the search tools they are told to use [#838](https://github.com/microsoft/ai-agents-for-beginners/pull/838)
 - **Mole** ★ 79k<br>Live disk speed on Windows, even with a virtual drive such as Google Drive connected. [#2858](https://github.com/tw93/Mole/pull/2858)
 - **ai-job-search** ★ 77k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>An AI job search that keeps every vacancy with a Ukrainian, Russian, Chinese or Japanese title, not only the first from each employer. [#1025](https://github.com/ai-job-search-dev/ai-job-search/pull/1025)
 - **DeepTutor** ★ 70k<br>Keep formulas intact when Markdown becomes a page [#4235](https://github.com/HKUDS/DeepTutor/pull/4235)
@@ -326,6 +329,7 @@ What the maintainers wrote about it:
 - **styled-components** ★ 40k<br>Right-to-left mirroring of the inset, border-radius and scroll shorthands. [#5924](https://github.com/styled-components/styled-components/pull/5924)
 - **glance** ★ 38k<br>Posts on a self-hosted dashboard sorted by engagement even while none of them has a comment. [#1213](https://github.com/glanceapp/glance/pull/1213)
 - **seaweedfs** ★ 36k<br>Safe `fs.mv` and `fs.mkdir` for paths with a trailing slash, so no file is lost in a move. [#15053](https://github.com/seaweedfs/seaweedfs/pull/15053)
+- **jq** ★ 36k<br>Do not cut off the message of an uncaught error at a NUL [#3935](https://github.com/jqlang/jq/pull/3935)
 - **kitty** ★ 36k<br>Ignore patterns that match exactly as Git does, with literal hyphens and POSIX classes. [#11286](https://github.com/kovidgoyal/kitty/pull/11286)
 - **OCRmyPDF** ★ 35k<br>Isolated plugin options for every OCR run, so changed settings always take effect. [#1881](https://github.com/ocrmypdf/OCRmyPDF/pull/1881)
 - **k9s** ★ 35k<br>Saved views that survive any Kubernetes context name, AWS ARNs included. [#4530](https://github.com/derailed/k9s/pull/4530)
@@ -340,9 +344,11 @@ What the maintainers wrote about it:
 - **symfony** ★ 31k<br>Console table titles whose style ends with the title, even when it is cut to fit. [#71169](https://github.com/symfony/symfony/pull/71169)<br>Money fields that survive page encodings without the currency’s characters. [#71157](https://github.com/symfony/symfony/pull/71157)<br>Currency symbols with a space inside, such as `F CFA`, shown in money fields. [#71151](https://github.com/symfony/symfony/pull/71151)<br>Trailing slashes matched the same way for required route parameters such as `{!path}`. [#71150](https://github.com/symfony/symfony/pull/71150)<br>More accurate English, French and Spanish plurals in the String component. [#71049](https://github.com/symfony/symfony/pull/71049)<br>Lossless export of exception chains in VarExporter, used by the file caches. [#71038](https://github.com/symfony/symfony/pull/71038)<br>Complete ASCII transliteration of Serbian, Thai and Urdu letters for slugs. [#71035](https://github.com/symfony/symfony/pull/71035)<br>Case-insensitive `startsWith()` and `endsWith()` that compare by code points, not bytes. [#71033](https://github.com/symfony/symfony/pull/71033)<br>Unicode-aware word boundaries in `title()`. [#71031](https://github.com/symfony/symfony/pull/71031)<br>Correct void elements in the HTML output of the pseudo-localization translator. [#71029](https://github.com/symfony/symfony/pull/71029)<br>Unicode-aware `camel()`, `pascal()`, `snake()` and `kebab()` in the String component. [#71027](https://github.com/symfony/symfony/pull/71027)<br>URL validation for scripts with combining marks, such as Thai, Hindi and Arabic. [#71018](https://github.com/symfony/symfony/pull/71018)
 - **cs249r_book** ★ 30k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Completion dates for course modules, recorded and synced in Harvard’s TinyTorch. [#2262](https://github.com/harvard-edge/cs249r_book/pull/2262)
 - **gopeed** ★ 30k<br>Download names decoded from GBK, Shift_JIS and other charsets. [#1894](https://github.com/GopeedLab/gopeed/pull/1894)
+- **xstate** ★ 30k<br>Keep changes made before hydrating an event-persisted store [#6140](https://github.com/statelyai/xstate/pull/6140)
 - **claude-hud** ★ 29k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Complete Git file counts in the status line of Claude Code, intent-to-add files and renames included. [#935](https://github.com/jarrodwatts/claude-hud/pull/935)
 - **planning-with-files** ★ 28k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Separate plans for tasks named in non-Latin scripts in the Hermes agent plugin. [#437](https://github.com/OthmanAdi/planning-with-files/pull/437)
 - **Wox** ★ 27k<br>Significant-digit formatting in the currency and unit converter, down to fractions of a bitcoin. [#4928](https://github.com/Wox-launcher/Wox/pull/4928)
+- **PicGo** ★ 27k<br>Fix(gui): keep existing escapes when encoding the output URL [#1486](https://github.com/Molunerfinn/PicGo/pull/1486)
 - **Babylon.js** ★ 26k<br>OBJ model parsing that accepts any whitespace between values, tabs included. [#19648](https://github.com/BabylonJS/Babylon.js/pull/19648)
 - **calibre** ★ 26k<br>Full identifier support when metadata is written to HTMLZ and TXTZ books, on par with EPUB. [#3713](https://github.com/kovidgoyal/calibre/pull/3713)
 - **pulumi** ★ 26k<br>Unicode-safe truncation of long values in diffs and stack outputs. [#26390](https://github.com/pulumi/pulumi/pull/26390)
@@ -353,6 +359,7 @@ What the maintainers wrote about it:
 - **coc.nvim** ★ 25k<br>Snippet transforms that keep every regex flag and option when an update is cancelled. [#5844](https://github.com/neoclide/coc.nvim/pull/5844)
 - **skywalking** ★ 25k<br>OpenAPI endpoint grouping for paths that start with a variable. [#14587](https://github.com/apache/skywalking/pull/14587)
 - **MagicMirror** ★ 24k<br>Daily forecast from weather.gov that takes every period of the day into account. [#4464](https://github.com/MagicMirrorOrg/MagicMirror/pull/4464)<br>Wind direction handling across the weather providers, with unknown and true north told apart. [#4462](https://github.com/MagicMirrorOrg/MagicMirror/pull/4462)
+- **cli** ★ 24k<br>Read each element of a list source as one pair of a map flag [#2728](https://github.com/urfave/cli/pull/2728)
 - **air** ★ 24k<br>File watching for build rules in directories outside the main walk. [#1016](https://github.com/air-verse/air/pull/1016)
 - **akshare** ★ 24k<br>Correct trading dates for the Shanghai gold and silver benchmark prices. [#7553](https://github.com/akfamily/akshare/pull/7553)
 - **witr** ★ 23k<br>Process tracing that recognizes Nushell, Elvish, Xonsh, mksh and PowerShell. [#304](https://github.com/pranshuparmar/witr/pull/304)
@@ -371,6 +378,7 @@ What the maintainers wrote about it:
 - **openidea** ★ 18k <img src="assets/ai.svg" width="24" align="absmiddle" alt="AI"><br>Full decoding of Go, Python and Ruby string escapes in the debugger. [#15282](https://github.com/l0ng-ai/openidea/pull/15282)
 - **Nim** ★ 18k<br>Word wrapping in the standard library without a stray first line break. [#27190](https://github.com/nim-lang/Nim/pull/27190)
 - **apprise** ★ 18k<br>HTML conversion for messages without a `<body>` tag, for ntfy, Gotify and Discord. [#2109](https://github.com/caronc/apprise/pull/2109)
+- **OpenWA** ★ 18k<br>Show the WhatsApp number of a shared contact [#2504](https://github.com/rmyndharis/OpenWA/pull/2504)
 - **ImageMagick** ★ 18k<br>Correct color handling when a frame is added to a grayscale image, in the C core. [#9351](https://github.com/ImageMagick/ImageMagick/pull/9351)
 - **sweetalert2** ★ 18k<br>The same validation flow for the deny button as for confirm. [#2998](https://github.com/sweetalert2/sweetalert2/pull/2998)
 - **ddns-go** ★ 17k<br>Webhook reporting of successful DNS updates for the name.com provider. [#1804](https://github.com/jeessy2/ddns-go/pull/1804)
@@ -385,8 +393,8 @@ What the maintainers wrote about it:
 - **prism** ★ 13k<br>JavaScript regular expressions highlighted correctly after a line comment. [#4371](https://github.com/PrismJS/prism/pull/4371)
 - **rubocop** ★ 12k<br>Editor quick fix that extends existing RuboCop directives correctly. [#16820](https://github.com/rubocop/rubocop/pull/16820)<br>Language server diagnostics for any file path, with spaces, brackets and non-ASCII letters included. [#16819](https://github.com/rubocop/rubocop/pull/16819)
 - **fq** ★ 10k<br>ASN.1 BER decoding of zero-length elements, so certificate requests are read to the end. [#1585](https://github.com/wader/fq/pull/1585)
-- **miller** ★ 10k<br>Milliseconds in timestamps printed exactly as they were recorded. [#2528](https://github.com/johnkerl/miller/pull/2528)
 - **Humanizer** ★ 10k<br>Correct Ukrainian and Belarusian endings for the ordinals 12 and 13. [#2218](https://github.com/Humanizr/Humanizer/pull/2218)
+- **miller** ★ 10k<br>Milliseconds in timestamps printed exactly as they were recorded. [#2528](https://github.com/johnkerl/miller/pull/2528)
 - **violentmonkey** ★ 9.4k<br>Userscripts that run on addresses written with the default port, as Chrome’s own patterns do. [#2816](https://github.com/violentmonkey/violentmonkey/pull/2816)<br>Internationalized domain names in userscript match rules. [#2812](https://github.com/violentmonkey/violentmonkey/pull/2812)
 - **pyTelegramBotAPI** ★ 8.8k<br>Errors inside a Telegram bot’s state block reported instead of silently lost. [#2695](https://github.com/eternnoir/pyTelegramBotAPI/pull/2695)<br>Telegram bot filters that handle callback queries without data or a message. [#2692](https://github.com/eternnoir/pyTelegramBotAPI/pull/2692)<br>Serialization of button objects passed straight to the reply keyboard constructor. [#2691](https://github.com/eternnoir/pyTelegramBotAPI/pull/2691)
 - **cakephp** ★ 8.8k<br>Console options that accept 0 as a default and show it in the help. [#20142](https://github.com/cakephp/cakephp/pull/20142)<br>HTTP client sessions kept across subdomains, as RFC 6265 defines cookie domains. [#20125](https://github.com/cakephp/cakephp/pull/20125)
@@ -396,9 +404,11 @@ What the maintainers wrote about it:
 - **larastan** ★ 6.6k<br>Static analysis that understands conditional and bulk column changes in Laravel migrations. [#2726](https://github.com/larastan/larastan/pull/2726)<br>More precise static analysis of collection calls on Eloquent results. [#2725](https://github.com/larastan/larastan/pull/2725)
 - **docx** ★ 6k<br>Link underlines in HTML to Word conversion that match the browser, Tailwind pages included. [#4186](https://github.com/dolanmiu/docx/pull/4186)<br>Context-aware `\dots` in the LaTeX math parser, matching KaTeX and MathJax. [#4130](https://github.com/dolanmiu/docx/pull/4130)
 - **psalm** ★ 6k<br>Static analysis of PHP arrays that remembers which keys may still be missing after a write. [#18899](https://github.com/vimeo/psalm/pull/18899)
+- **tortoise-orm** ★ 5.7k<br>Raise the same exceptions as asyncpg for SQL errors [#2558](https://github.com/tortoise/tortoise-orm/pull/2558)
 - **opendal** ★ 5.6k<br>WebDAV listing for servers that escape paths differently, such as Nextcloud. [#10628](https://github.com/apache/opendal/pull/10628)
 - **gofakeit** ★ 5.4k<br>Java date patterns for weekdays, fractional seconds and time zones, mapped to exact Go layouts. [#513](https://github.com/brianvoe/gofakeit/pull/513)
 - **recast** ★ 5.3k<br>Valid output for bounded Flow type parameters in the code printer. [#1605](https://github.com/benjamn/recast/pull/1605)
+- **helmfile** ★ 5.3k<br>Keep unquoted dates in values as written [#3026](https://github.com/helmfile/helmfile/pull/3026)
 - **hop** ★ 1.6k<br>Exact products of large decimal numbers in data pipelines, with every digit kept. [#10331](https://github.com/apache/hop/pull/10331)
 
 </details>
