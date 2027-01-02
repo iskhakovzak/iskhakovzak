@@ -6,7 +6,7 @@ WS Office is the office of a small business: chats, sales, booking and social ne
 
 <table>
 <tr><td>In use</td><td>since December 2026, every day in my own office</td></tr>
-<tr><td>Size</td><td>33 modules on one database, 5,751 tests</td></tr>
+<tr><td>Size</td><td>33 modules on one database, 5,752 tests</td></tr>
 <tr><td>Built with</td><td>TypeScript, Node.js, Hono, PostgreSQL, Drizzle, Claude, MCP</td></tr>
 <tr><td>Open it</td><td><a href="https://app.atlasmarket.uz">app.atlasmarket.uz</a></td></tr>
 </table>
@@ -69,12 +69,12 @@ When its instructions change, it takes an exam. Up to 15 questions of real clien
 
 ## What came out
 
-My own office from 1 December 2026 to 1 January 2027:
+My own office from 1 December 2026 to 2 January 2027:
 
 <table>
-<tr><td>Messages</td><td>22,470: 14,127 from clients, 8,343 back from AI, bots and people</td></tr>
-<tr><td>Handed over to a person</td><td>447 times: the client asked for one, complained, or the AI could not help</td></tr>
-<tr><td>Cost of the AI</td><td>$67.85 in total, $0.14 per chat</td></tr>
+<tr><td>Messages</td><td>22,987: 14,474 from clients, 8,513 back from AI, bots and people</td></tr>
+<tr><td>Handed over to a person</td><td>460 times: the client asked for one, complained, or the AI could not help</td></tr>
+<tr><td>Cost of the AI</td><td>$70.16 in total, $0.14 per chat</td></tr>
 </table>
 
 ## Next

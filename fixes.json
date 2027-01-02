@@ -132,5 +132,21 @@
   "johnkerl/miller#2528": "Milliseconds in timestamps printed exactly as they were recorded.",
   "violentmonkey/violentmonkey#2816": "Userscripts that run on addresses written with the default port, as Chrome’s own patterns do.",
   "glanceapp/glance#1213": "Posts on a self-hosted dashboard sorted by engagement even while none of them has a comment.",
-  "ruvnet/ruflo#5640": "A spending limit for Claude Code that still holds after the agent moves to another folder."
+  "ruvnet/ruflo#5640": "A spending limit for Claude Code that still holds after the agent moves to another folder.",
+  "DeusData/codebase-memory-mcp#3768": "Paging through a code graph without repeats or gaps, so an AI agent gets all 6,637 results from Django instead of 5,223.",
+  "HKUDS/DeepTutor#4235": "Formulas in an AI tutor that stay intact when Markdown, a Word file or an AI answer becomes a page.",
+  "microsoft/ai-agents-for-beginners#838": "Microsoft’s course on AI agents: the agents of the lesson on memory get the search tools they are told to use.",
+  "career-ops-hq/career-ops#10760": "An AI job search agent that reads monthly pay in Portuguese, French and Italian ads as monthly, not as the pay for a year.",
+  "2dust/v2rayN#11023": "Duplicate removal that also compares keys, protocols and port ranges, so different servers on one address are kept.",
+  "helmfile/helmfile#3026": "Dates in Kubernetes release values that reach the chart as written, so an image tagged by date keeps its tag.",
+  "whyour/qinglong#3170": "Notifications from scheduled tasks that arrive even when the random quote added to them cannot be fetched.",
+  "skylot/jadx#3289": "Decompiled Java that computes the same result: parentheses stay where they matter for `float` and `double`.",
+  "rmyndharis/OpenWA#2504": "Shared contacts in a WhatsApp dashboard that show the number registered in WhatsApp, not just the first one.",
+  "Molunerfinn/PicGo#1486": "Links to uploaded images that open when the file name has `@` or `#`, because nothing is encoded twice.",
+  "PHPOffice/PhpSpreadsheet#5360": "HTML import into spreadsheets that keeps the spaces around bold text and links.",
+  "microsoft/SkillOpt#618": "Test runs of AI agents that resume without repeating finished tasks when the results file ends without a line break.",
+  "urfave/cli#2728": "Lists in a config file read as one pair per element by a map flag, whatever separator the command line uses.",
+  "tortoise/tortoise-orm#2558": "The same exceptions for SQL errors from both PostgreSQL drivers of an async Python ORM.",
+  "jqlang/jq#3935": "Error messages that are printed in full, even when the text contains a NUL character.",
+  "statelyai/xstate#6140": "Changes made before the saved history of a store has loaded that are still there after a reload."
 }

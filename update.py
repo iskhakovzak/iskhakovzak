@@ -28,7 +28,8 @@ AI = {"harry0703/MoneyPrinterTurbo", "thedotmack/claude-mem", "zhayujie/CowAgent
       "OthmanAdi/planning-with-files", "stablyai/orca", "ultraworkers/claw-code", "ollama/ollama",
       "Shubhamsaboo/awesome-llm-apps", "heygen-com/hyperframes", "CherryHQ/cherry-studio", "AlexsJones/llmfit",
       "Yuan1z0825/nature-skills", "Thysrael/Horizon", "openclaw/openclaw",
-      "ai-job-search-dev/ai-job-search", "ruvnet/ruflo"}
+      "ai-job-search-dev/ai-job-search", "ruvnet/ruflo", "DeusData/codebase-memory-mcp", "HKUDS/DeepTutor",
+      "microsoft/ai-agents-for-beginners", "career-ops-hq/career-ops", "microsoft/SkillOpt"}
 README = Path(__file__).with_name("README.md")
 MARK = '<img src="assets/ai.svg" width="24" align="absmiddle" alt="AI">'
 QUERY = """query($q: String!, $after: String) {
@@ -144,7 +145,8 @@ def main():
         listed += (f"\n\n<details>{draw.fold('more', f'{len(rows) - VISIBLE} more projects')}\n\n"
                    + "\n".join(rows[VISIBLE:]) + "\n\n</details>")
     text = put(text, "list", f"\n\n{listed}\n\n")
-    lines = sum(len(f.read_text(encoding="utf-8").splitlines()) for f in README.parent.rglob("*.py"))
+    ours = subprocess.run(["git", "ls-files", "*.py"], check=True, capture_output=True, encoding="utf-8", cwd=README.parent).stdout.split()
+    lines = sum(len((README.parent / f).read_text(encoding="utf-8").splitlines()) for f in ours)
     text = put(text, "lines", f"{lines:,}")
     total = sum(count for _, count, _, _ in drawn)
     press.draw(stars=total)
